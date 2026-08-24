@@ -13,6 +13,14 @@ The core idea: a local model (LC) handles reasoning and privacy filtering on-dev
 a cloud model (CLM) handles expensive search and generation. The system prevents
 unnecessary personal data from reaching the cloud.
 
+**On the `pipeline-v2` branch**: `pipeline_v2/` is a self-contained redesign
+area (LangGraph orchestration, new metrics, a WebArena Shopping case study) —
+independent of everything described below, which stays untouched as a working
+reference. If `pipeline_v2/` exists in this checkout, **read
+`pipeline_v2/README.md` first** before doing anything with it — it has its
+own setup steps (Ollama, Docker, WebArena) and design notes that this file
+does not cover.
+
 Run everything from the project root (`agent_gpt/`) using `uv run python ...`.
 See `FILES.md` for a full file reference with standalone run commands.
 
