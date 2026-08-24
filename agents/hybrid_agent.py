@@ -582,7 +582,6 @@ CLOUD QUERY: <natural-language search query for the cloud>"""
 
             s1  = ps_trace.get("stage1",  {})
             s2  = ps_trace.get("stage2",  {})
-            s3a = ps_trace.get("stage3a", {})
             s3b = ps_trace.get("stage3b", {})
 
             _box("Stage 1 — Span Extraction", [
@@ -592,23 +591,16 @@ CLOUD QUERY: <natural-language search query for the cloud>"""
                 + ", ".join(_trunc(s["text"], 25) for s in s1.get("u_med", [])[:5]),
             ])
 
+            kept    = s2.get("kept", [])
             dropped = s2.get("dropped", [])
-            retained = s2.get("retained", [])
             scope_lines = [
                 f"  task frame : {_trunc(s2.get('task_frame', ''), 50)}",
-                f"  ρ_low={s2.get('rho_low', '?')}  γ={s2.get('gamma', '?')}",
-                f"  retained ({len(retained)}): " + ", ".join(_trunc(r, 20) for r in retained[:5]),
-                f"  dropped  ({len(dropped)}): "
+                f"  method     : {s2.get('method', '?')}",
+                f"  kept    ({len(kept)}): " + ", ".join(_trunc(t, 20) for t in kept[:5]),
+                f"  dropped ({len(dropped)}): "
                 + ", ".join(f"{_trunc(d['text'], 18)} [{d['reason']}]" for d in dropped[:3]),
             ]
-            _box("Stage 2 — Scope Control", scope_lines)
-
-            pth = s3a.get("passthrough", [])
-            css = s3a.get("context_sensitive", [])
-            _box("Stage 3a — Sensitivity Classification", [
-                f"  PTH ({len(pth)}): " + ", ".join(_trunc(v, 20) for v in pth[:5]),
-                f"  CSS ({len(css)}): " + ", ".join(_trunc(v, 20) for v in css[:5]),
-            ])
+            _box("Stage 2 — Carryover Control", scope_lines)
 
             decisions = s3b.get("decisions", [])
             abs_lines = [
@@ -747,24 +739,5 @@ CLOUD QUERY: <natural-language search query for the cloud>"""
         for entry in (location_entry, search_entry, trace_entry):
             self.state.setdefault("memory_traces", []).append(entry)
             append_trace(entry)   # writes only to working_trace.json
-
-        # ── Log task result for evaluation ────────────────────────────────────
-        task_id = append_task(
-            prompt=task,
-            mode=mode,
-            payloads={
-                "naive":        cloud_query,
-                "privacyscope": sanitized_query,
-                "pep":          pep_query,
-                "presidio":     ner_query,
-            },
-            clm_responses={
-                "naive":        clm_response,
-                "privacyscope": clm_response_sanitized,
-                "pep":          clm_pep_resp,
-                "presidio":     clm_ner_resp,
-            },
-        )
-        print(f"\n  [Logged as task #{task_id} → results/task_results.json]")
 
         return workflow["result"]
