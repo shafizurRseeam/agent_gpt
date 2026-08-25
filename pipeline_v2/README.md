@@ -74,6 +74,25 @@ it still needs an actual browser binary downloaded:
 uv run playwright install chromium
 ```
 
+**On a bare Linux box (e.g. a fresh EC2 Ubuntu instance)**, the browser
+binary alone isn't enough — Chromium needs system shared libraries
+(the GTK/ATK stack) that a minimal Ubuntu image doesn't ship by default.
+If launching it fails with something like `libatk-1.0.so.0: cannot open
+shared object file`, run:
+```bash
+uv run playwright install-deps chromium
+```
+This is a standard, expected step on bare Linux — not specific to this
+project. Verify with a quick headless launch before moving on:
+```bash
+uv run python -c "
+from playwright.sync_api import sync_playwright
+with sync_playwright() as p:
+    p.chromium.launch(headless=True).close()
+    print('OK')
+"
+```
+
 ---
 
 ## 6. WebArena Shopping — Docker setup
