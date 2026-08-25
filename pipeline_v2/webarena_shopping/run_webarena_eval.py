@@ -217,7 +217,24 @@ def main() -> None:
                     context_kwargs["storage_state"] = STORAGE_STATE_PATH
                 context = browser.new_context(**context_kwargs)
                 page = context.new_page()
-                page.goto(resolve_start_url(task["start_url"]))
+
+                # First connection to a just-reset container's freshly
+                # remapped port occasionally hits ERR_CONNECTION_REFUSED
+                # even though the server itself is verifiably up and
+                # stable at this point (curl/requests succeed repeatedly
+                # right when this happens) — looks like a one-off cold-NAT
+                # hiccup in Docker Desktop's networking layer on macOS,
+                # not an actual readiness problem. A short retry clears it.
+                start_url = resolve_start_url(task["start_url"])
+                for attempt in range(4):
+                    try:
+                        page.goto(start_url)
+                        break
+                    except Exception as e:
+                        if attempt == 3:
+                            raise
+                        print(f"  [goto retry {attempt + 1}/3 after: {e.__class__.__name__}]", end=" ", flush=True)
+                        time.sleep(3)
 
                 print(f"  [{method}] running...", end=" ", flush=True)
                 episode = run_episode(task, method, page, cloud, local_llm, ps, profile, args.max_steps)

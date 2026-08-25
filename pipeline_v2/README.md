@@ -78,9 +78,22 @@ uv run playwright install chromium
 
 ## 6. WebArena Shopping — Docker setup
 
-This is the part that actually needs Windows's disk headroom. Full
-design rationale (why 57 tasks, what's real WebArena code vs. new code,
-metric definitions) lives in `webarena_shopping/README.md` — this
+**Read this before following the rest of this section.** Both a Mac
+(Docker Desktop's virtualization layer) and a managed/corporate Windows
+machine (endpoint security policy) were tried and hit the *same* symptom
+— Playwright-driven browser connections to the local Docker port getting
+refused, even though `curl`/plain HTTP requests to the identical URL
+worked fine. Two different root causes, same failure. **The reliable
+path is a plain Linux box — see `webarena_shopping/AWS_SETUP.md`** for a
+full EC2 runbook; native Linux Docker has no VM boundary for Playwright
+to cross, and a personal cloud account has no corporate security agent
+in the way. The rest of this section (steps 6a-6e) is kept for reference
+and still applies to the *mechanics* of the Docker setup regardless of
+which OS you're on — just expect the actual browser-driven eval run
+itself to need Linux to work reliably.
+
+Full design rationale (why 57 tasks, what's real WebArena code vs. new
+code, metric definitions) lives in `webarena_shopping/README.md` — this
 section is just the mechanical setup steps, plus **everything that went
 wrong getting this running the first time**, so you don't have to
 rediscover it.

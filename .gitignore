@@ -25,5 +25,8 @@ Thumbs.db
 # Environment variables
 .env
 
+# WebArena session cookies (real auth state, not a secret to publish)
+pipeline_v2/webarena_shopping/.auth/
+
 # Misnamed venv
 vevn/

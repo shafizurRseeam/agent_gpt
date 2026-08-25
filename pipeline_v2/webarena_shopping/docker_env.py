@@ -52,17 +52,45 @@ def _stop_and_remove_container() -> None:
     _run(["docker", "rm", _CONTAINER_NAME], check=False, capture=True)
 
 
-def _wait_until_responsive(timeout_s: int = 180) -> None:
+def _wait_until_responsive(timeout_s: int = 240, settle_s: int = 30,
+                            stable_checks: int = 6, check_interval: int = 5) -> None:
+    """Magento's root URL redirects (302) before the base-url config is
+    applied, and continues to redirect/respond non-200 in normal
+    operation too — any response under 500 means nginx/PHP-FPM are up.
+
+    Two layers of caution here, both found necessary the hard way:
+
+    1. A flat `settle_s` delay before polling starts at all. Right after
+       container start, supervisord is still sequencing
+       mysql/elasticsearch/php-fpm/nginx — checking too early just wastes
+       poll attempts during a window that's going to fail anyway.
+
+    2. Even after that, a single successful check (or a short run of 2-3)
+       isn't reliable: elasticsearch can still be mid-bootstrap
+       (cluster health RED -> YELLOW) for a while after nginx starts
+       answering, and nginx/php-fpm can flap during that window — a
+       lucky short streak of successes can pass while the site is still
+       genuinely unstable. Observed a caller's page.goto() hit
+       ERR_CONNECTION_REFUSED immediately after this returned on what
+       turned out to be a 3-checks/5s-apart false positive. Requiring
+       6 consecutive successes (30s of continuous stability) is the
+       fix — the site was reliably up well within that bar once actually
+       ready.
+    """
     url = require_shopping_url()
+    time.sleep(settle_s)
     deadline = time.time() + timeout_s
+    consecutive_ok = 0
     while time.time() < deadline:
         try:
-            if requests.get(url, timeout=5).status_code == 200:
-                return
+            ok = requests.get(url, timeout=5, allow_redirects=False).status_code < 500
         except requests.RequestException:
-            pass
-        time.sleep(3)
-    raise RuntimeError(f"Shopping site never became responsive at {url} within {timeout_s}s")
+            ok = False
+        consecutive_ok = consecutive_ok + 1 if ok else 0
+        if consecutive_ok >= stable_checks:
+            return
+        time.sleep(check_interval)
+    raise RuntimeError(f"Shopping site never became stably responsive at {url} within {timeout_s}s")
 
 
 def _apply_base_url_config() -> None:
