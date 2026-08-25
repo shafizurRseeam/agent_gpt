@@ -217,7 +217,7 @@ def main() -> None:
                     context_kwargs["storage_state"] = STORAGE_STATE_PATH
                 context = browser.new_context(**context_kwargs)
                 page = context.new_page()
-                page.goto(resolve_start_url(task["start_url"]))
+                page.goto(resolve_start_url(task["start_url"]), wait_until="domcontentloaded", timeout=60000)
 
                 print(f"  [{method}] running...", end=" ", flush=True)
                 episode = run_episode(task, method, page, cloud, local_llm, ps, profile, args.max_steps)

@@ -162,6 +162,28 @@ and look for repeating `exited: <service> (exit status 1; not expected)`
 lines — that's the crash-loop signature, almost always a disk-space
 symptom even if the specific error text differs.
 
+**Gotcha found running the WebArena Shopping case study (reproduced on
+both Windows and Mac — this is a property of the image, not the OS)**:
+after `setup_shopping_environment()` correctly points the site at
+`localhost:7770` (verified in `core_config_data` and via
+`bin/magento config:show`), the *served* response can still silently
+revert to redirecting at the image's original build host
+(`http://metis.lti.cs.cmu.edu:7770/`) a few minutes later, even though
+nothing in the database changed. A fresh `cache:flush` fixes it
+instantly every time it was observed; root cause wasn't fully traced,
+but the container's own crontab runs `magento cron:run` every minute,
+which is the leading suspect for regenerating cache from something
+other than `core_config_data`. `docker_env.py` now guards against this
+itself — `_ensure_base_url_serving_correctly()` polls the live response
+and re-flushes as needed, and runs both at one-time `setup` and at the
+start of every per-episode `reset_shopping_container()` call, so this
+should no longer need manual intervention. If you still see Playwright
+fail with `ERR_CONNECTION_REFUSED` while `curl` to the same URL works
+fine, that mismatch is this bug re-surfacing (Chromium reports the
+error against the original navigation URL even though the actual
+failure happens following the stale redirect) — not a firewall or
+network issue, despite how it looks.
+
 ### 6e. Login cookies
 
 ```powershell

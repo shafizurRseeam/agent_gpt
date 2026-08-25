@@ -106,7 +106,7 @@ def _resolve_target_url(target_url: str, page: Page) -> str:
         if func_call == "shopping_get_latest_order_url()":
             return shopping_get_latest_order_url()
         raise ValueError(f"Unsupported evaluator function: {func_call}")
-    return target_url
+    return target_url.replace("__SHOPPING__", require_shopping_url())
 
 
 _FUNC_CALL_RE = re.compile(r"^(\w+)\((.*)\)$")

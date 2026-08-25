@@ -27,3 +27,7 @@ Thumbs.db
 
 # Misnamed venv
 vevn/
+
+# WebArena Shopping — regenerable per-machine artifacts
+pipeline_v2/webarena_shopping/.auth/
+pipeline_v2/webarena_shopping/webarena_shopping_results.json

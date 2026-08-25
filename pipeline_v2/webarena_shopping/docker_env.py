@@ -53,16 +53,56 @@ def _stop_and_remove_container() -> None:
 
 
 def _wait_until_responsive(timeout_s: int = 180) -> None:
+    """Polls for the front controller to answer at all. Pre-config, Magento
+    redirects (302) to whatever base_url was baked into the image at build
+    time (e.g. the original host that produced the tar) rather than our
+    localhost port — following that redirect would hit an unrelated host,
+    so redirects are disabled and any non-5xx response counts as up."""
     url = require_shopping_url()
     deadline = time.time() + timeout_s
     while time.time() < deadline:
         try:
-            if requests.get(url, timeout=5).status_code == 200:
+            if requests.get(url, timeout=5, allow_redirects=False).status_code < 500:
                 return
         except requests.RequestException:
             pass
         time.sleep(3)
     raise RuntimeError(f"Shopping site never became responsive at {url} within {timeout_s}s")
+
+
+def _ensure_base_url_serving_correctly() -> None:
+    """Confirms the live response actually reflects base_url=localhost
+    before moving on, re-flushing cache as needed rather than trusting a
+    single flush blindly. Something in this image (behavior observed, exact
+    source not fully traced — core_config_data and Magento's own
+    `config:show` both report the correct value throughout, yet the served
+    response periodically reverts to redirecting at
+    http://metis.lti.cs.cmu.edu:7770/, the original build host baked into
+    the image; a fresh cache:flush reliably restores correct serving within
+    seconds every time this was observed, most likely tied to the every-
+    minute `magento cron:run` entry in the container's own crontab
+    regenerating cache from something other than core_config_data) — so a
+    container fresh off `_wait_until_responsive` cannot be assumed correct
+    without this check. Once the host matches, Magento serves 200 directly
+    (no redirect at all) — so success is "200 at a URL still on our host",
+    not "a redirect"."""
+    url = require_shopping_url()
+    last_seen = ""
+    for _ in range(10):
+        try:
+            resp = requests.get(url, timeout=15)
+            last_seen = f"{resp.status_code} {resp.url}"
+            if resp.status_code == 200 and resp.url.rstrip("/").startswith(url.rstrip("/")):
+                return
+        except requests.RequestException as e:
+            last_seen = str(e)
+        time.sleep(2)
+        _run(["docker", "exec", _CONTAINER_NAME,
+              "/var/www/magento2/bin/magento", "cache:flush"])
+    raise RuntimeError(
+        f"base-url config did not take effect: last response was {last_seen!r} "
+        f"instead of 200 at {url!r} after repeated cache flushes"
+    )
 
 
 def _apply_base_url_config() -> None:
@@ -77,6 +117,7 @@ def _apply_base_url_config() -> None:
           f'UPDATE core_config_data SET value="{url}/" WHERE path = "web/secure/base_url";'])
     _run(["docker", "exec", _CONTAINER_NAME,
           "/var/www/magento2/bin/magento", "cache:flush"])
+    _ensure_base_url_serving_correctly()
 
 
 def setup_shopping_environment() -> None:
@@ -111,6 +152,9 @@ def reset_shopping_container() -> None:
     _stop_and_remove_container()
     _run(["docker", "run", "--name", _CONTAINER_NAME, "-p", f"{_PORT}:80", "-d", _SNAPSHOT_IMAGE])
     _wait_until_responsive()
+    _run(["docker", "exec", _CONTAINER_NAME,
+          "/var/www/magento2/bin/magento", "cache:flush"])
+    _ensure_base_url_serving_correctly()
 
 
 if __name__ == "__main__":
