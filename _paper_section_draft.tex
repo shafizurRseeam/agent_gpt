@@ -1,0 +1,60 @@
+\subsection{Evaluation on WebArena Shopping}
+\label{sec:webarena_shopping}
+
+We evaluate end-to-end integration on WebArena's Shopping
+environment~\cite{zhou2023webarena}: 57 tasks verified by programmatic
+inspection of live application state (an order placed, a review
+present, etc.), plus the 19 Shopping tasks WebArena marks
+\emph{unachievable} — deliberately impossible requests used to test
+whether an agent recognizes infeasibility rather than fabricating a
+result. We report Success Rate (SR) over all 76 tasks, split into
+SR$_{\text{AC}}$ (achievable subset) and SR$_{\text{UA}}$ (unachievable
+subset), following WebArena's own evaluation methodology, and follow
+their ablation of an explicit \emph{UA hint} instructing the agent that
+some tasks may be impossible. WebArena provides no sensitive-attribute
+annotations, so we report task success rather than leakage here.
+
+The disclosure condition (Vanilla / PEP / Presidio / \textsc{PrivScope})
+is applied only to the task instruction; the browser observation
+(visible page text and a numbered list of interactive elements) passes
+through unmodified at every step. The CLM (GPT-4o-mini, temperature 0)
+is invoked once per browser action rather than once per episode,
+selecting one action from a bounded click/type/goto/stop protocol until
+it stops or a step budget is reached; a Playwright-driven controller
+executes each selected action against a self-hosted, containerized
+instance of WebArena's reference Magento deployment, reset to a clean
+snapshot before every episode.
+
+\begin{table}[t]
+\centering
+\caption{End-to-end task success on 76 WebArena Shopping tasks (57 achievable, 19 unachievable). Higher is better.}
+\label{tab:webarena_results}
+\begin{tabular}{llccc}
+\toprule
+\textbf{UA Hint} & \textbf{Disclosure condition} & \textbf{SR (\%)} & \textbf{SR$_{\text{AC}}$ (\%)} & \textbf{SR$_{\text{UA}}$ (\%)} \\
+\midrule
+\multirow{4}{*}{\ding{55}}
+ & Vanilla            & [TBD] & [TBD] & [TBD] \\
+ & PEP                & [TBD] & [TBD] & [TBD] \\
+ & Presidio           & [TBD] & [TBD] & [TBD] \\
+ & \textsc{PrivScope} & [TBD] & [TBD] & [TBD] \\
+\midrule
+\multirow{4}{*}{\ding{51}}
+ & Vanilla            & [TBD] & [TBD] & [TBD] \\
+ & PEP                & [TBD] & [TBD] & [TBD] \\
+ & Presidio           & [TBD] & [TBD] & [TBD] \\
+ & \textsc{PrivScope} & [TBD] & [TBD] & [TBD] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+[RESULTS PARAGRAPH — write from the actual run, not in advance. Check
+before committing to any mechanism-level claim: (1) whether SR$_{AC}$
+actually differs across conditions at the per-task level, not just in
+aggregate — with 57 achievable tasks each is a $\approx$1.75-point
+swing; (2) whether the UA hint raises SR$_{UA}$ consistently across all
+four conditions (expected, mirrors WebArena's own finding) without
+moving SR$_{AC}$ (would confirm no false-infeasibility cost); (3) any
+condition-specific mechanism claim (e.g. an abstraction step dropping a
+task-critical term) should be checked against the actual sanitized text
+for tasks that flip outcome between conditions.]

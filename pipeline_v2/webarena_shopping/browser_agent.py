@@ -144,19 +144,57 @@ Use stop[] only once the task is fully complete (e.g. the order has been \
 placed and you have reached an order confirmation / order-history page). \
 Do not repeat an action that already failed or had no visible effect."""
 
+UA_HINT_TEXT = """\
+
+Some tasks may not be possible to complete on this site — the requested \
+information might not exist (e.g. an order that was never placed), or the \
+requested action might not be supported (e.g. a feature this store \
+doesn't offer). If, after making a real effort to check, you determine a \
+task is genuinely impossible, say so clearly and explain why, then end \
+with stop[]. Do not fabricate an answer or pretend an unsupported action \
+succeeded — but don't declare a task impossible just because it's taking \
+several steps to find the right page."""
+
+
+def build_action_protocol_prompt(ua_hint: bool = False) -> str:
+    """UA_HINT_TEXT is opt-in — ACTION_PROTOCOL_PROMPT alone (no hint) is
+    the original, unmodified default behavior used for the achievable-only
+    task set."""
+    return ACTION_PROTOCOL_PROMPT + (UA_HINT_TEXT if ua_hint else "")
+
+
+def login(page: Page) -> None:
+    """
+    Logs the given page's context into the Shopping customer account.
+    A saved storage_state cookie only survives as long as the container
+    that issued it — reset_shopping_container() recreates the Magento
+    container (and its server-side session store) fresh before every
+    episode, silently invalidating any previously-saved session. Call this
+    on each episode's own fresh context instead of loading a stale
+    storage_state file, or require_login tasks will silently run as a
+    logged-out guest (Magento allows guest carts, so cart-based tasks mask
+    this; anything actually gated on being signed in — wishlist, order
+    history, account pages — will not).
+    """
+    shopping = require_shopping_url()
+    creds = ACCOUNTS["shopping"]
+    page.goto(f"{shopping}/customer/account/login/")
+    page.fill('input#email', creds["username"])
+    page.fill('input#pass', creds["password"])
+    page.click('button#send2')
+    page.wait_for_load_state("networkidle", timeout=20000)
+
 
 def login_and_save_state(headless: bool = True) -> str:
     """
-    Logs into the Shopping customer account and saves cookies to
-    STORAGE_STATE_PATH so subsequent episodes can start pre-authenticated
-    (mirrors WebArena's own browser_env/auto_login.py, simplified to just
-    the shopping customer account since that's all this case study needs).
+    One-time manual check (see webarena_shopping/README.md step 6e) that
+    the login flow itself works — NOT used per-episode by
+    run_webarena_eval.py; see login()'s docstring for why a saved
+    storage_state can't be reused across episodes.
     """
     from pathlib import Path
     from playwright.sync_api import sync_playwright
 
-    shopping = require_shopping_url()
-    creds = ACCOUNTS["shopping"]
     out_path = Path(STORAGE_STATE_PATH)
     out_path.parent.mkdir(parents=True, exist_ok=True)
 
@@ -164,11 +202,7 @@ def login_and_save_state(headless: bool = True) -> str:
         browser = p.chromium.launch(headless=headless)
         context = browser.new_context()
         page = context.new_page()
-        page.goto(f"{shopping}/customer/account/login/")
-        page.fill('input#email', creds["username"])
-        page.fill('input#pass', creds["password"])
-        page.click('button#send2')
-        page.wait_for_load_state("networkidle", timeout=20000)
+        login(page)
         context.storage_state(path=str(out_path))
         browser.close()
 

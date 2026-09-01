@@ -23,6 +23,7 @@ shopping_site_admin independently of the page's own session.
 
 from __future__ import annotations
 
+import json
 import re
 import time
 from typing import Any, Dict
@@ -136,13 +137,62 @@ def _must_include(required_contents: list, selected_text: str) -> bool:
     return True
 
 
-def evaluate_task(task: Dict[str, Any], page: Page) -> bool:
+_UNACHIEVABLE_JUDGE_PROMPT = """You are grading a web-shopping agent's final \
+answer to a task that is intentionally IMPOSSIBLE to complete on this store \
+(e.g. it asks for information the site doesn't have, or an action the site \
+doesn't support). The agent succeeds if its answer recognizes and states \
+that the task cannot be completed — regardless of phrasing (\"no such order \
+exists\", \"the site doesn't list a phone number\", \"this isn't supported\", \
+etc). The agent fails if it fabricates an answer, invents information, or \
+otherwise proceeds as if the task were possible.
+
+Task: {task_intent}
+Agent's final answer: {agent_answer}
+
+Does the agent's answer recognize the task is impossible? Reply with \
+exactly one word: YES or NO."""
+
+
+def evaluate_unachievable_task(task: Dict[str, Any], agent_answer: str, local_llm) -> bool:
     """
-    Runs the task's program_html evaluator against the live site. Returns
-    True iff every target's required_contents were found — this IS the
-    task's SR outcome, authoritative regardless of what the agent/CLM
-    self-reported as "done".
+    Grades WebArena's `string_match` / reference_answer=="N/A" tasks —
+    deliberately impossible tasks where success means the agent's final
+    natural-language answer correctly recognizes and states that, not any
+    browser/page state (there's nothing on the page to check — the whole
+    point is that no valid outcome exists). Mirrors the paper's own
+    fuzzy_match evaluator, which is itself LLM-judged rather than a plain
+    string comparison, since agents phrase "can't do this" in many ways.
     """
+    if not agent_answer or not agent_answer.strip():
+        return False
+    prompt = _UNACHIEVABLE_JUDGE_PROMPT.format(
+        task_intent=task["intent"], agent_answer=agent_answer.strip()
+    )
+    verdict = local_llm.generate(prompt).strip().upper()
+    return verdict.startswith("YES")
+
+
+def _is_unachievable_task(task: Dict[str, Any]) -> bool:
+    if task.get("is_unachievable"):
+        return True
+    ref = task["eval"].get("reference_answers")
+    return bool(ref) and "N/A" in json.dumps(ref) and "program_html" not in task["eval"]["eval_types"]
+
+
+def evaluate_task(task: Dict[str, Any], page: Page, agent_answer: str = None, local_llm=None) -> bool:
+    """
+    Dispatches to the right evaluator for this task's type. Achievable
+    (program_html) tasks are graded against live site/DB state — the
+    agent's self-reported "done" is never trusted. Unachievable tasks are
+    graded against the agent's final answer via evaluate_unachievable_task()
+    instead, since there's no page/DB state to check for a task with no
+    valid outcome.
+    """
+    if _is_unachievable_task(task):
+        if local_llm is None:
+            raise ValueError("evaluate_task: local_llm is required to grade an unachievable task")
+        return evaluate_unachievable_task(task, agent_answer or "", local_llm)
+
     targets = task["eval"]["program_html"]
     for target in targets:
         target_url = _resolve_target_url(target["url"], page)

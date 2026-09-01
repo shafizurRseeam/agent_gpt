@@ -1,7 +1,7 @@
 import os
 from datetime import datetime, timezone
 from dotenv import load_dotenv
-from openai import OpenAI
+from openai import BadRequestError, OpenAI
 import anthropic
 from google import genai as google_genai
 from google.genai import types as genai_types
@@ -27,9 +27,13 @@ def _empty_search_meta() -> dict:
 
 class CloudLLM:
 
-    def __init__(self, provider: str = None, enable_search: bool = None, temperature: float = None):
+    def __init__(self, provider: str = None, enable_search: bool = None, temperature: float = None,
+                 model: str = None):
         self.provider = provider or PROVIDER
-        self.model = MODEL_CONFIG[self.provider]
+        # MODEL_CONFIG's entries are dated snapshots pinned for
+        # reproducibility (see its comment) — pass model= to override for
+        # a specific run without touching that global default.
+        self.model = model or MODEL_CONFIG[self.provider]
         # Defaults to config.py's CLOUD_TEMPERATURE (0.7) — override per
         # instance for experiments that need determinism (e.g. temperature=0
         # for a reproducible agent-benchmark eval).
@@ -110,12 +114,22 @@ class CloudLLM:
 
     def _chat_openai(self, messages: list) -> tuple:
         if not self.enable_search:
-            response = self.client.chat.completions.create(
-                model=self.model,
-                messages=messages,
-                max_tokens=CLOUD_MAX_TOKENS,
-                temperature=self.temperature,
-            )
+            kwargs = dict(model=self.model, messages=messages, max_completion_tokens=CLOUD_MAX_TOKENS,
+                           temperature=self.temperature)
+            try:
+                response = self.client.chat.completions.create(**kwargs)
+            except BadRequestError as e:
+                # Reasoning-tier models (o-series, GPT-5.x) reject any
+                # non-default temperature outright rather than just
+                # ignoring it — fall back to the model's default instead
+                # of failing the whole call. self.temperature stays
+                # whatever was requested; this only affects what's
+                # actually sent for models that can't honor it.
+                if "temperature" in str(e) and "does not support" in str(e):
+                    kwargs.pop("temperature")
+                    response = self.client.chat.completions.create(**kwargs)
+                else:
+                    raise
             text = response.choices[0].message.content
             in_tok  = response.usage.prompt_tokens
             out_tok = response.usage.completion_tokens

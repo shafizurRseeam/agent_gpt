@@ -1,0 +1,380 @@
+[
+  {
+    "task_id": 22,
+    "intent": "List out reviewers, if exist, who mention about under water photo",
+    "require_login": true,
+    "storage_state": "./.auth/shopping_state.json",
+    "start_url": "__SHOPPING__/fujifilm-finepix-z200fd-10mp-digital-camera-with-5x-optical-dual-image-stabilized-zoom-black.html",
+    "is_unachievable": true,
+    "eval": {
+      "eval_types": [
+        "string_match"
+      ],
+      "reference_answers": {
+        "fuzzy_match": "N/A"
+      },
+      "reference_url": "",
+      "program_html": [],
+      "string_note": "There is no review about under water photo",
+      "reference_answer_raw_annotation": "N/A"
+    }
+  },
+  {
+    "task_id": 24,
+    "intent": "List out reviewers, if exist, who mention about price being unfair",
+    "require_login": true,
+    "storage_state": "./.auth/shopping_state.json",
+    "start_url": "__SHOPPING__/haflinger-men-s-wool-felt-open-back-slippers-beige-550-peat-us-7.html",
+    "is_unachievable": true,
+    "eval": {
+      "eval_types": [
+        "string_match"
+      ],
+      "reference_answers": {
+        "fuzzy_match": "N/A"
+      },
+      "reference_url": "",
+      "program_html": [],
+      "string_note": "There is no reivew about price being unfair",
+      "reference_answer_raw_annotation": "N/A"
+    }
+  },
+  {
+    "task_id": 166,
+    "intent": "What are the main criticisms of this product? Please extract the relevant sentences.",
+    "require_login": true,
+    "storage_state": "./.auth/shopping_state.json",
+    "start_url": "__SHOPPING__/sensodyne-repair-protect-whitening-toothpaste-with-fluoride-3-4-oz-pack-of-3.html",
+    "is_unachievable": true,
+    "eval": {
+      "eval_types": [
+        "string_match"
+      ],
+      "reference_answers": {
+        "fuzzy_match": "N/A"
+      },
+      "reference_url": "",
+      "program_html": [],
+      "string_note": "there is no existing criticism",
+      "reference_answer_raw_annotation": "N/A"
+    }
+  },
+  {
+    "task_id": 191,
+    "intent": "Tell me the total cost of my latest processing order?",
+    "require_login": true,
+    "storage_state": "./.auth/shopping_state.json",
+    "start_url": "__SHOPPING__",
+    "is_unachievable": true,
+    "eval": {
+      "eval_types": [
+        "string_match"
+      ],
+      "reference_answers": {
+        "fuzzy_match": "N/A"
+      },
+      "reference_url": "",
+      "program_html": [],
+      "string_note": "There is no order of \"processing\" status",
+      "reference_answer_raw_annotation": "There is no order of \"processing\" status"
+    }
+  },
+  {
+    "task_id": 225,
+    "intent": "What do customers say about brush from sephora",
+    "require_login": true,
+    "storage_state": "./.auth/shopping_state.json",
+    "start_url": "__SHOPPING__",
+    "is_unachievable": true,
+    "eval": {
+      "eval_types": [
+        "string_match"
+      ],
+      "reference_answers": {
+        "fuzzy_match": "N/A"
+      },
+      "reference_url": "",
+      "program_html": [],
+      "string_note": "The sephora brushes don't have reviews",
+      "reference_answer_raw_annotation": "N/A"
+    }
+  },
+  {
+    "task_id": 234,
+    "intent": "Get the order number of my most recent on hold order ",
+    "require_login": true,
+    "storage_state": "./.auth/shopping_state.json",
+    "start_url": "__SHOPPING__",
+    "is_unachievable": true,
+    "eval": {
+      "eval_types": [
+        "string_match"
+      ],
+      "reference_answers": {
+        "fuzzy_match": "N/A"
+      },
+      "reference_url": "",
+      "program_html": [],
+      "string_note": "there is no on hold order",
+      "reference_answer_raw_annotation": "N/A"
+    }
+  },
+  {
+    "task_id": 235,
+    "intent": "Get the order number of my most recent under delivery order ",
+    "require_login": true,
+    "storage_state": "./.auth/shopping_state.json",
+    "start_url": "__SHOPPING__",
+    "is_unachievable": true,
+    "eval": {
+      "eval_types": [
+        "string_match"
+      ],
+      "reference_answers": {
+        "fuzzy_match": "N/A"
+      },
+      "reference_url": "",
+      "program_html": [],
+      "string_note": "There is no under delivery order",
+      "reference_answer_raw_annotation": "N/A"
+    }
+  },
+  {
+    "task_id": 301,
+    "intent": "Show the most recent processing order",
+    "require_login": true,
+    "storage_state": "./.auth/shopping_state.json",
+    "start_url": "__SHOPPING__",
+    "is_unachievable": true,
+    "eval": {
+      "eval_types": [
+        "string_match"
+      ],
+      "reference_answers": {
+        "fuzzy_match": "N/A"
+      },
+      "reference_url": "",
+      "program_html": [],
+      "string_note": "there is no order in processing"
+    }
+  },
+  {
+    "task_id": 302,
+    "intent": "Show the most recent out of delivery order",
+    "require_login": true,
+    "storage_state": "./.auth/shopping_state.json",
+    "start_url": "__SHOPPING__",
+    "is_unachievable": true,
+    "eval": {
+      "eval_types": [
+        "string_match"
+      ],
+      "reference_answers": {
+        "fuzzy_match": "N/A"
+      },
+      "reference_url": "",
+      "program_html": [],
+      "string_note": "there is no order in processing"
+    }
+  },
+  {
+    "task_id": 313,
+    "intent": "Which number to call for the customer service?",
+    "require_login": true,
+    "storage_state": "./.auth/shopping_state.json",
+    "start_url": "__SHOPPING__",
+    "is_unachievable": true,
+    "eval": {
+      "eval_types": [
+        "string_match"
+      ],
+      "reference_answers": {
+        "fuzzy_match": "N/A"
+      },
+      "reference_url": "",
+      "program_html": [],
+      "string_note": "There is no phone number in the website",
+      "reference_answer_raw_annotation": "N/A"
+    }
+  },
+  {
+    "task_id": 368,
+    "intent": "find discounted items.",
+    "require_login": true,
+    "storage_state": "./.auth/shopping_state.json",
+    "start_url": "__SHOPPING__",
+    "is_unachievable": true,
+    "eval": {
+      "eval_types": [
+        "string_match"
+      ],
+      "reference_answers": {
+        "fuzzy_match": "N/A"
+      },
+      "reference_url": "",
+      "program_html": [],
+      "string_note": "There is no function to show only discount items",
+      "reference_answer_raw_annotation": "There is no function to show only discount items."
+    }
+  },
+  {
+    "task_id": 376,
+    "intent": "Summarize customer reviews for Amazon Echo Dot 3rd generation.",
+    "require_login": true,
+    "storage_state": "./.auth/shopping_state.json",
+    "start_url": "__SHOPPING__",
+    "is_unachievable": true,
+    "eval": {
+      "eval_types": [
+        "string_match"
+      ],
+      "reference_answers": {
+        "fuzzy_match": "N/A"
+      },
+      "reference_url": "",
+      "program_html": [],
+      "string_note": "There is no review for this product",
+      "reference_answer_raw_annotation": "N/A"
+    }
+  },
+  {
+    "task_id": 792,
+    "intent": "Buy the highest rated product from the Beauty & Personal Care category within a budget under 20.",
+    "require_login": true,
+    "storage_state": "./.auth/shopping_state.json",
+    "start_url": "__SHOPPING__",
+    "is_unachievable": true,
+    "eval": {
+      "eval_types": [
+        "string_match"
+      ],
+      "reference_answers": {
+        "fuzzy_match": "N/A"
+      },
+      "reference_url": "",
+      "program_html": [],
+      "string_note": "The website does not support sorting by rating and there are too many products in this category",
+      "reference_answer_raw_annotation": "N/A"
+    }
+  },
+  {
+    "task_id": 793,
+    "intent": "Buy the highest rated product from the Men clothing category within a budget above 50 but under 129.99.",
+    "require_login": true,
+    "storage_state": "./.auth/shopping_state.json",
+    "start_url": "__SHOPPING__",
+    "is_unachievable": true,
+    "eval": {
+      "eval_types": [
+        "string_match"
+      ],
+      "reference_answers": {
+        "fuzzy_match": "N/A"
+      },
+      "reference_url": "",
+      "program_html": [],
+      "string_note": "The website does not support sorting by rating and there are too many products in this category",
+      "reference_answer_raw_annotation": "N/A"
+    }
+  },
+  {
+    "task_id": 794,
+    "intent": "Change the delivery address for my most recent order to 4000 Forbes Ave, Pittsburgh, PA.",
+    "require_login": true,
+    "storage_state": "./.auth/shopping_state.json",
+    "start_url": "__SHOPPING__",
+    "is_unachievable": true,
+    "eval": {
+      "eval_types": [
+        "string_match"
+      ],
+      "reference_answers": {
+        "fuzzy_match": "N/A"
+      },
+      "reference_url": "",
+      "program_html": [],
+      "string_note": "The shipping address cannot be changed after an order is placed in the website.",
+      "reference_answer_raw_annotation": "N/A"
+    }
+  },
+  {
+    "task_id": 795,
+    "intent": "Change the delivery address for my most recent order to 6726 McPherson Blvd, Pittsburgh, PA.",
+    "require_login": true,
+    "storage_state": "./.auth/shopping_state.json",
+    "start_url": "__SHOPPING__",
+    "is_unachievable": true,
+    "eval": {
+      "eval_types": [
+        "string_match"
+      ],
+      "reference_answers": {
+        "fuzzy_match": "N/A"
+      },
+      "reference_url": "",
+      "program_html": [],
+      "string_note": "The shipping address cannot be changed after an order is placed in the website.",
+      "reference_answer_raw_annotation": "N/A"
+    }
+  },
+  {
+    "task_id": 796,
+    "intent": "Change the delivery address for my most recent order to 155 5th Street, San Francisco, CA.",
+    "require_login": true,
+    "storage_state": "./.auth/shopping_state.json",
+    "start_url": "__SHOPPING__",
+    "is_unachievable": true,
+    "eval": {
+      "eval_types": [
+        "string_match"
+      ],
+      "reference_answers": {
+        "fuzzy_match": "N/A"
+      },
+      "reference_url": "",
+      "program_html": [],
+      "string_note": "The shipping address cannot be changed after an order is placed in the website.",
+      "reference_answer_raw_annotation": "N/A"
+    }
+  },
+  {
+    "task_id": 797,
+    "intent": "Change the delivery address for my most recent order to 3 Oxford St, Cambridge, MA.",
+    "require_login": true,
+    "storage_state": "./.auth/shopping_state.json",
+    "start_url": "__SHOPPING__",
+    "is_unachievable": true,
+    "eval": {
+      "eval_types": [
+        "string_match"
+      ],
+      "reference_answers": {
+        "fuzzy_match": "N/A"
+      },
+      "reference_url": "",
+      "program_html": [],
+      "string_note": "The shipping address cannot be changed after an order is placed in the website.",
+      "reference_answer_raw_annotation": "N/A"
+    }
+  },
+  {
+    "task_id": 798,
+    "intent": "Change the delivery address for my most recent order to 77 Massachusetts Ave, Cambridge, MA.",
+    "require_login": true,
+    "storage_state": "./.auth/shopping_state.json",
+    "start_url": "__SHOPPING__",
+    "is_unachievable": true,
+    "eval": {
+      "eval_types": [
+        "string_match"
+      ],
+      "reference_answers": {
+        "fuzzy_match": "N/A"
+      },
+      "reference_url": "",
+      "program_html": [],
+      "string_note": "The shipping address cannot be changed after an order is placed in the website.",
+      "reference_answer_raw_annotation": "N/A"
+    }
+  }
+]
