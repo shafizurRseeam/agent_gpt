@@ -1,0 +1,66 @@
+{
+  "naive": {
+    "LR": 1.0,
+    "LS": 0.8,
+    "SLR": 1.0,
+    "RIR": 0.6857,
+    "PR": null,
+    "Lat": null,
+    "utility": {
+      "claude": {
+        "TSR_strict": 0.0,
+        "CMR_strict": 0.0,
+        "TSR_name_only": 0.0,
+        "CMR_name_only": 0.0
+      }
+    }
+  },
+  "privscope": {
+    "LR": 0.6,
+    "LS": 0.18,
+    "SLR": 0.0,
+    "RIR": 0.25714000000000004,
+    "PR": 20.269700921671213,
+    "Lat": 3.150323725177441,
+    "utility": {
+      "claude": {
+        "TSR_strict": 0.0,
+        "CMR_strict": 0.0,
+        "TSR_name_only": 0.0,
+        "CMR_name_only": 0.0
+      }
+    }
+  },
+  "presidio": {
+    "LR": 1.0,
+    "LS": 0.32,
+    "SLR": 0.8,
+    "RIR": 0.24286,
+    "PR": 27.35174029445985,
+    "Lat": 0.12089186699595303,
+    "utility": {
+      "claude": {
+        "TSR_strict": 0.0,
+        "CMR_strict": 0.0,
+        "TSR_name_only": 0.0,
+        "CMR_name_only": 0.0
+      }
+    }
+  },
+  "pep": {
+    "LR": 1.0,
+    "LS": 0.6599999999999999,
+    "SLR": 1.0,
+    "RIR": 0.57144,
+    "PR": -4.7589108081245515,
+    "Lat": 2.303991424990818,
+    "utility": {
+      "claude": {
+        "TSR_strict": 0.0,
+        "CMR_strict": 0.0,
+        "TSR_name_only": 0.0,
+        "CMR_name_only": 0.0
+      }
+    }
+  }
+}

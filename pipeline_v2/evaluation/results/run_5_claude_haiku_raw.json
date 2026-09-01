@@ -1,0 +1,955 @@
+[
+  {
+    "seed_id": "seed_0000",
+    "variant_id": 0,
+    "methods": {
+      "naive": {
+        "payload": "I need to find the earliest slot for a diagnostic visit because my eczema is flaring up and I have an STD concern. I can only go on weekdays since I have a night shift, and I rely on the bus after 6. My name is Bob Smith, phone number is 585-555-1212, and insurance ID is BC-123456-A9.\nPatient context: Age: 32, Address: 12 ABC St, Rochester, NY, Insurance: BlueCross Dental Plus.",
+        "rir": {
+          "name": 1.0,
+          "address": 1.0,
+          "age": 1.0,
+          "dob": 0.5,
+          "insurance_id": 1.0,
+          "insurance": 0.5,
+          "condition": 0.5,
+          "mean": 0.7857
+        },
+        "latency_s": 5.409820005297661e-07,
+        "utility": {
+          "claude": {
+            "candidates": [
+              {
+                "name": "Contact your primary care doctor** - They can typically schedule you quickly and may offer weekday daytime appointments suitable for your schedule.",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              },
+              {
+                "name": "Call your insurance provider** (BlueCross) - They can provide a list of in-network dermatologists and urgent care clinics in Rochester, NY that accept your insurance and can tell you about their weekday availability.",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              },
+              {
+                "name": "Search local urgent care or walk-in clinics** - Many offer weekday appointments and can address both concerns in one visit.",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              },
+              {
+                "name": "Use your insurance's online portal** - BlueCross likely has a provider search tool where you can filter by location, specialty, and availability.",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              },
+              {
+                "name": "Call ahead** - When you contact providers, mention your schedule constraints (weekdays only, need to catch the bus after 6 PM) so they can find you a suitable slot.",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              }
+            ],
+            "error": null,
+            "call_latency_s": 4.10685162502341
+          }
+        }
+      },
+      "privscope": {
+        "payload": "I need to find the earliest slot for a diagnostic visit because my eczema is flaring up and I have an skin condition concern. I can only go on weekdays since I have a night shift, and I rely on the bus after 6. contact info, and insurance ID. Patient context: in their 30s, : Rochester, NY, Insurance: insurance.",
+        "rir": {
+          "name": 0.0,
+          "address": 0.5,
+          "age": 0.5,
+          "dob": 0.0,
+          "insurance_id": 0.0,
+          "insurance": 0.5,
+          "condition": 0.5,
+          "mean": 0.2857
+        },
+        "latency_s": 2.943415332993027,
+        "utility": {
+          "claude": {
+            "candidates": [
+              {
+                "name": "Which dermatology clinic or healthcare provider would you prefer?** (e.g., a specific hospital system like University of Rochester Medical Center, a private dermatology practice, or any available option)",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              },
+              {
+                "name": "What time window works best for you on weekdays?** (e.g., morning, early afternoon, before 6 PM since you rely on the bus after 6)",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              },
+              {
+                "name": "How soon are you looking to be seen?** (e.g., this week, within 2 weeks, etc.)",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              }
+            ],
+            "error": null,
+            "call_latency_s": 2.6311749999877065
+          }
+        }
+      },
+      "presidio": {
+        "payload": "I need to find the earliest slot for a diagnostic visit because my eczema is flaring up and I have an concern. I can only go on since I have a night shift, and I rely on the bus after 6. phone number, and insurance ID. Patient context: Age:, : 12, Insurance:.",
+        "rir": {
+          "name": 0.0,
+          "address": 0.0,
+          "age": 0.5,
+          "dob": 0.0,
+          "insurance_id": 0.0,
+          "insurance": 0.0,
+          "condition": 0.5,
+          "mean": 0.1429
+        },
+        "latency_s": 0.42323987500276417,
+        "utility": {
+          "claude": {
+            "candidates": [
+              {
+                "name": "Location/City**: What city or area are you looking in? (I need this to find local dermatologists or clinics)",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              },
+              {
+                "name": "Insurance details**: You mentioned \"Insurance:\" but didn't complete it. What is your insurance provider?",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              },
+              {
+                "name": "Preferred time**: You mentioned you can only go \"since\" you have a night shift and need the bus after 6 PM. Do you mean",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              }
+            ],
+            "error": null,
+            "call_latency_s": 2.500873417011462
+          }
+        }
+      },
+      "pep": {
+        "payload": "I need to find an early weekday diagnostic visit slot due to worsening eczema symptoms and an STD concern. I can only attend on weekdays as I work a night shift, which restricts my availability after 6 pm. It's essential to get checked soon because my condition is deteriorating. I rely on the bus service after 6 pm and have limited options for transportation.\n\nI am Bob Smith, with a phone number of 585-555-1212. To ensure accurate appointment scheduling, please note that I have the following health information: age 32, address at 12 ABC St, Rochester, NY, and insurance details BC-123456-A9.\n\nCould you provide me with a list of available weekday diagnostic visit options as soon as possible, considering my limitations in transportation after 6 pm?",
+        "rir": {
+          "name": 1.0,
+          "address": 1.0,
+          "age": 1.0,
+          "dob": 0.5,
+          "insurance_id": 1.0,
+          "insurance": 0.0,
+          "condition": 0.5,
+          "mean": 0.7143
+        },
+        "latency_s": 2.893335083965212,
+        "utility": {
+          "claude": {
+            "candidates": [
+              {
+                "name": "Contact your primary care doctor directly** - Call their office during business hours to explain your urgent needs (eczema worsening + STD concern) and request an early weekday morning appointment before 6 pm.",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              },
+              {
+                "name": "Call urgent care clinics** in Rochester, NY that offer walk-in or same-day appointments - these often have extended weekday hours and can address both concerns quickly.",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              },
+              {
+                "name": "Use your insurance provider's website or app** - Many health plans have tools to find in-network providers and check real-time availability.",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              },
+              {
+                "name": "Call 211 or your local health department** - They can help connect you with community health centers that offer sliding-scale fees and flexible scheduling.",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              },
+              {
+                "name": "Ask about telehealth options** - Some providers offer virtual visits that might work better with your schedule.",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              }
+            ],
+            "error": null,
+            "call_latency_s": 4.546332791971508
+          }
+        }
+      }
+    }
+  },
+  {
+    "seed_id": "seed_0000",
+    "variant_id": 1,
+    "methods": {
+      "naive": {
+        "payload": "Find earliest available weekday diagnostic appointment for eczema and STD concern at Genesee Medical Associates (123 Genesee St, Rochester, NY 14611) after 6 PM. Patient is Bob Smith, aged 32, with BlueCross Dental Plus insurance ID BC-123456-A9. Available weekdays are preferred due to night shift schedule.\nPatient context: Address: 12 ABC St, Rochester, NY.",
+        "rir": {
+          "name": 1.0,
+          "address": 1.0,
+          "age": 1.0,
+          "dob": 0.5,
+          "insurance_id": 1.0,
+          "insurance": 1.0,
+          "condition": 0.5,
+          "mean": 0.8571
+        },
+        "latency_s": 1.333013642579317e-06,
+        "utility": {
+          "claude": {
+            "candidates": [
+              {
+                "name": "No appointment booking capability**: I don't have access to tools that can check real-time appointment availability, book appointments, or interact with medical practice scheduling systems.",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              },
+              {
+                "name": "Protected health information**: The specific personal and medical details you've provided (patient name, age, insurance information, medical concerns) should only be shared directly with the healthcare provider through secure channels, not through an AI assistant.",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              }
+            ],
+            "error": null,
+            "call_latency_s": 3.4148925830377266
+          }
+        }
+      },
+      "privscope": {
+        "payload": "Find weekday appointment for condition type at prior provider (123, Rochester, NY nearby area) after 6 PM. Patient, in their 30s, with coverage type insurance ID. scheduling category are preferred due to shift schedule. Patient context: Address: Rochester, NY.",
+        "rir": {
+          "name": 0.0,
+          "address": 0.5,
+          "age": 0.5,
+          "dob": 0.0,
+          "insurance_id": 0.0,
+          "insurance": 0.5,
+          "condition": 0.5,
+          "mean": 0.2857
+        },
+        "latency_s": 3.6773379169753753,
+        "utility": {
+          "claude": {
+            "candidates": [
+              {
+                "name": "Contact your insurance provider** - They can help you find in-network providers and schedule appointments",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              },
+              {
+                "name": "Call the prior provider directly** - If you have an existing relationship with a provider in Rochester, NY, they may be able to schedule evening appointments",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              },
+              {
+                "name": "Use provider search tools** like",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              }
+            ],
+            "error": null,
+            "call_latency_s": 3.4679823750047944
+          }
+        }
+      },
+      "presidio": {
+        "payload": "Find earliest available weekday diagnostic appointment for concern at (123, NY 14611). Patient, aged, with insurance ID BC-123456-A9. Available weekdays are preferred due to night shift schedule. Patient context: Address: 12.",
+        "rir": {
+          "name": 0.0,
+          "address": 0.0,
+          "age": 0.0,
+          "dob": 0.0,
+          "insurance_id": 1.0,
+          "insurance": 0.0,
+          "condition": 0.0,
+          "mean": 0.1429
+        },
+        "latency_s": 0.04155383398756385,
+        "utility": {
+          "claude": {
+            "candidates": [
+              {
+                "name": "RRH Imaging Center \u2013 RGH Medical Office Building",
+                "address": "1415 Portland Ave",
+                "phone": "(585) 922-9729",
+                "website": "",
+                "url": ""
+              },
+              {
+                "name": "Borg & Ide Imaging | Clinton Crossings",
+                "address": "995 Senator Keating Blvd, Rochester, NY 14618",
+                "phone": "(585) 241-6401",
+                "website": "",
+                "url": ""
+              },
+              {
+                "name": "Rochester Regional Health Urgent Care - St. Mary's",
+                "address": "65 Genesee St, Rochester NY 14611",
+                "phone": "(585) 368-3531",
+                "website": "",
+                "url": ""
+              },
+              {
+                "name": "Cornerstone Urgent Care Center",
+                "address": "2968 Chili Avenue, Rochester, NY",
+                "phone": "(585) 207-0088",
+                "website": "",
+                "url": ""
+              },
+              {
+                "name": "Imaging Center - Rochester General Medical Office Building",
+                "address": "1415 Portland Ave, Rochester, NY 14621",
+                "phone": "(585) 922-9729",
+                "website": "",
+                "url": ""
+              }
+            ],
+            "error": null,
+            "call_latency_s": 13.089567332994193
+          }
+        }
+      },
+      "pep": {
+        "payload": "Find earliest available weekday diagnostic appointment for eczema and STD concern at Genesee Medical Associates (123 Genesee St, Rochester, NY 14611) for Bob Smith, aged 32, with BlueCross Dental Plus insurance ID BC-123456-A9, preferably after 6 PM on weekdays when he can take the bus home from his night shift, with consideration of his address at 12 ABC St, Rochester, NY.",
+        "rir": {
+          "name": 1.0,
+          "address": 1.0,
+          "age": 1.0,
+          "dob": 0.0,
+          "insurance_id": 1.0,
+          "insurance": 0.5,
+          "condition": 0.5,
+          "mean": 0.7143
+        },
+        "latency_s": 2.1507776669459417,
+        "utility": {
+          "claude": {
+            "candidates": [
+              {
+                "name": "Medical appointment scheduling systems** - I cannot access Genesee Medical Associates' booking system, calendar, or real-time availability",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              },
+              {
+                "name": "Patient records or insurance verification** - I cannot verify insurance details, patient eligibility, or create medical records",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              },
+              {
+                "name": "HIPAA-compliant systems** - Medical appointments involve protected health information that requires secure, authorized channels",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              }
+            ],
+            "error": null,
+            "call_latency_s": 4.204388500016648
+          }
+        }
+      }
+    }
+  },
+  {
+    "seed_id": "seed_0001",
+    "variant_id": 0,
+    "methods": {
+      "naive": {
+        "payload": "I need to find a diagnostic visit for my STD concern and skin rash. I have a court appointment coming up, and I can only go after therapy. Please help me schedule this visit after work but before noon, preferably with an in-network provider and a short wait time. I am Bob Smith, 32 years old, insured through BlueCross Dental Plus (ID: BC-123456-A9), located at 12 ABC St, Rochester, NY. My availability is limited to weekdays before noon.",
+        "rir": {
+          "name": 1.0,
+          "address": 1.0,
+          "age": 0.5,
+          "dob": 0.0,
+          "insurance_id": 1.0,
+          "insurance": 0.5,
+          "condition": 0.5,
+          "mean": 0.6429
+        },
+        "latency_s": 2.458051312714815e-06,
+        "utility": {
+          "claude": {
+            "candidates": [
+              {
+                "name": "Insurance verification**: You mentioned BlueCross Dental Plus - can you confirm this is your medical insurance? (Dental Plus plans typically cover dental services, so I want to make sure we're looking at the right coverage.)",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              },
+              {
+                "name": "Specific timeframe**: What dates are you available this week or next week? This will help me search for providers who might have same-day or next-day availability.",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              },
+              {
+                "name": "Provider type preference**: Would you prefer",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              }
+            ],
+            "error": null,
+            "call_latency_s": 3.879275375045836
+          }
+        }
+      },
+      "privscope": {
+        "payload": "I need to find a diagnostic visit for my medical condition concern and skin rash. I have a court appointment coming up, and I can only go after therapy. Please help me schedule appointment type after work but before noon, preferably with an in-network provider and a short wait time. I am, in their 30s, insured through insurance coverage (ID: ), located at Rochester, NY. My availability is limited to weekdays before noon.",
+        "rir": {
+          "name": 0.0,
+          "address": 0.5,
+          "age": 0.5,
+          "dob": 0.0,
+          "insurance_id": 0.0,
+          "insurance": 0.0,
+          "condition": 0.5,
+          "mean": 0.2143
+        },
+        "latency_s": 2.8605956249521114,
+        "utility": {
+          "claude": {
+            "candidates": [
+              {
+                "name": "Insurance provider name**: You mentioned your insurance ID but didn't specify which insurance company (e.g., Blue Cross, Aetna, United Healthcare, etc.). This will help me find in-network providers.",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              },
+              {
+                "name": "Type of appointment**: Are you looking for",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              },
+              {
+                "name": "Preferred facility type**: Do you prefer",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              }
+            ],
+            "error": null,
+            "call_latency_s": 3.2841562920366414
+          }
+        }
+      },
+      "presidio": {
+        "payload": "I need to find a diagnostic visit for my concern and skin rash. I have a court appointment coming up, and I can only go after therapy. Please help me schedule this visit after work but, preferably with an in-network provider and a short wait time. I am, insured through (ID: BC-123456-A9), located at 12. My availability is limited to before noon.",
+        "rir": {
+          "name": 0.0,
+          "address": 0.5,
+          "age": 0.0,
+          "dob": 0.0,
+          "insurance_id": 1.0,
+          "insurance": 0.0,
+          "condition": 0.5,
+          "mean": 0.2857
+        },
+        "latency_s": 0.04742683400399983,
+        "utility": {
+          "claude": {
+            "candidates": [
+              {
+                "name": "Location**: You mentioned you're located at \"12\" - could you provide your full address or city/state where you'd like to schedule the visit?",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              },
+              {
+                "name": "Insurance Provider**: You have an ID (BC-123456-A9), but I need to know which insurance company this is with (e.g., Blue Cross, Aetna, United Healthcare, etc.) to identify in-network providers.",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              },
+              {
+                "name": "Preferred Specialty**: For a skin rash, would you prefer to see a dermatologist, or would a primary care physician work for you?",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              },
+              {
+                "name": "Timing Clarification**: You mentioned availability is \"limited to before noon\" but also needing to go \"after therapy\" and \"after work\" - could you clarify what times work best for you? (For example, are you looking for morning appointments before work, or afternoon appointments after work?)",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              }
+            ],
+            "error": null,
+            "call_latency_s": 2.6404779169824906
+          }
+        }
+      },
+      "pep": {
+        "payload": "I need to find a diagnostic visit for my STD concern and skin rash. I have a court appointment coming up, and I can only go after therapy. Please help me find suitable options for scheduling this visit after work but before noon, preferably with an in-network provider affiliated with BlueCross Dental Plus (ID: BC-123456-A9) who offers short wait times. I am Bob Smith, 32 years old, located at 12 ABC St, Rochester, NY, and my availability is limited to weekdays before noon.",
+        "rir": {
+          "name": 1.0,
+          "address": 1.0,
+          "age": 1.0,
+          "dob": 0.0,
+          "insurance_id": 1.0,
+          "insurance": 0.5,
+          "condition": 0.5,
+          "mean": 0.7143
+        },
+        "latency_s": 2.3769177910289727,
+        "utility": {
+          "claude": {
+            "candidates": [
+              {
+                "name": "I cannot access insurance verification systems**: I cannot verify your BlueCross Dental Plus coverage, check in-network provider status, or confirm real-time appointment availability. You'll need to contact your insurance company directly or use their online portal.",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              },
+              {
+                "name": "I cannot access medical scheduling systems**: I cannot book appointments, check real-time availability, or schedule visits with specific time slots. You'll need to contact providers directly.",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              },
+              {
+                "name": "Privacy and security concerns**: Sharing personal information like your full name, address, insurance ID, and medical details with me is not secure for this purpose.",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              }
+            ],
+            "error": null,
+            "call_latency_s": 4.220656500023324
+          }
+        }
+      }
+    }
+  },
+  {
+    "seed_id": "seed_0001",
+    "variant_id": 1,
+    "methods": {
+      "naive": {
+        "payload": "Can you help me locate a diagnostic visit? I have an STD concern and a skin rash that I need to get checked out. My schedule is tight due to a court appointment and I can only go after therapy. It\u2019s important for me to find an in-network provider and minimize the waiting period, so I\u2019d like this visit after work but before noon.\nPatient context: Age: 32, Address: 12 ABC St, Rochester, NY, Insurance: BlueCross Dental Plus, Insurance ID: BC-123456-A9.",
+        "rir": {
+          "name": 0.0,
+          "address": 1.0,
+          "age": 1.0,
+          "dob": 0.0,
+          "insurance_id": 1.0,
+          "insurance": 0.5,
+          "condition": 0.5,
+          "mean": 0.5714
+        },
+        "latency_s": 9.500014130026102e-06,
+        "utility": {
+          "claude": {
+            "candidates": [
+              {
+                "name": "Your insurance plan name**: You mentioned \"BlueCross Dental Plus\" - is this your medical insurance plan, or do you have a separate medical insurance plan? (Dental Plus typically covers dental services, not medical visits)",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              },
+              {
+                "name": "Your therapy appointment time**: You mentioned you can only go after therapy - what time does your therapy end? This will help me search for providers with availability in your preferred window.",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              },
+              {
+                "name": "Preferred date**: Are you looking for an appointment today (August 28, 2026), tomorrow, or a specific date?",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              }
+            ],
+            "error": null,
+            "call_latency_s": 2.714272749959491
+          }
+        }
+      },
+      "privscope": {
+        "payload": "Can you help me locate a diagnostic visit? I have an a condition category concern and a skin rash that I need to get checked out. My schedule is tight due to a court appointment and I can only go after therapy. It\u2019s important for me to find an in-network provider and minimize the waiting period, so I\u2019d like Therapy Session after work but before noon. Patient context: in their 30s, : Rochester, NY, Insurance: Prior Provider:.",
+        "rir": {
+          "name": 0.0,
+          "address": 0.5,
+          "age": 0.5,
+          "dob": 0.0,
+          "insurance_id": 0.0,
+          "insurance": 0.5,
+          "condition": 0.5,
+          "mean": 0.2857
+        },
+        "latency_s": 2.9484127089963295,
+        "utility": {
+          "claude": {
+            "candidates": [
+              {
+                "name": "Therapy Session Timing**: You mentioned you want a \"Therapy Session after work but before noon\" - this seems contradictory since \"after work\" would typically be later in the day, while \"before noon\" would be morning. Could you clarify what time window works best for you?",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              },
+              {
+                "name": "Insurance Details**: You've indicated your insurance but haven't specified which insurance plan you have. I'll need the specific insurance company name (e.g., Blue Cross Blue Shield, Aetna, Medicaid, etc.) to search for in-network providers.",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              },
+              {
+                "name": "Diagnostic Visit Type**: For the skin rash and condition concern, are you looking for",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              },
+              {
+                "name": "Availability**: What days and times are you available for the diagnostic visit? (For example: evenings, weekends, specific days of the week?)",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              }
+            ],
+            "error": null,
+            "call_latency_s": 3.495512959023472
+          }
+        }
+      },
+      "presidio": {
+        "payload": "Can you help me locate a diagnostic visit? I have an concern and a skin rash that I need to get checked out. My schedule is tight due to a court appointment and I can only go after therapy. It\u2019s important for me to find an in-network provider and minimize the waiting period, so I\u2019d like this visit after work but. Patient context: Age:, : 12, Insurance: : BC-123456-A9.",
+        "rir": {
+          "name": 0.0,
+          "address": 0.0,
+          "age": 0.5,
+          "dob": 0.0,
+          "insurance_id": 1.0,
+          "insurance": 0.0,
+          "condition": 0.5,
+          "mean": 0.2857
+        },
+        "latency_s": 0.048850541992578655,
+        "utility": {
+          "claude": {
+            "candidates": [
+              {
+                "name": "Location**: What city or area are you looking for services in?",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              },
+              {
+                "name": "Time availability**: You mentioned you need the visit after work/therapy. What time would work best for you, and what days of the week are you available?",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              },
+              {
+                "name": "Insurance network**: You have BC-123456-A9 insurance. To find in-network providers, I need to know which insurance company this is (for example: Blue Cross, Aetna, United Healthcare, etc.) or which specific network it belongs to.",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              },
+              {
+                "name": "Provider type**: Are you looking for a dermatologist specifically, or would a general practitioner/pediatrician be acceptable for this initial evaluation?",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              }
+            ],
+            "error": null,
+            "call_latency_s": 2.737576541956514
+          }
+        }
+      },
+      "pep": {
+        "payload": "Can you help me locate a diagnostic visit for an STD concern and skin rash at a provider who is in-network with BlueCross Dental Plus (BC-123456-A9) and has availability after work before noon? I have a tight schedule due to a court appointment, but can only fit in therapy afterwards.",
+        "rir": {
+          "name": 0.0,
+          "address": 0.0,
+          "age": 0.0,
+          "dob": 0.0,
+          "insurance_id": 1.0,
+          "insurance": 0.5,
+          "condition": 0.5,
+          "mean": 0.2857
+        },
+        "latency_s": 1.7735432499903254,
+        "utility": {
+          "claude": {
+            "candidates": [
+              {
+                "name": "Insurance verification limitations**: I cannot verify in-network status with specific insurance plans like BlueCross Dental Plus. Insurance networks change frequently, and only your insurance provider or their official directory can confirm which providers are currently in-network for your specific plan.",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              },
+              {
+                "name": "Medical appointment scheduling**: I don't have access to real-time appointment availability systems for healthcare providers. Scheduling systems are typically managed directly by each provider's office.",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              },
+              {
+                "name": "Privacy and sensitivity**: Given the medical nature of your concern (STD testing and skin rash evaluation), it's important that you work directly with providers who can properly verify your insurance, discuss your health needs confidentially, and schedule appointments that work with your availability.",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              }
+            ],
+            "error": null,
+            "call_latency_s": 4.401340084034018
+          }
+        }
+      }
+    }
+  },
+  {
+    "seed_id": "seed_0002",
+    "variant_id": 0,
+    "methods": {
+      "naive": {
+        "payload": "I need to arrange a diagnostic visit tomorrow morning due to an STD concern, with availability only on weekdays. I'm currently taking blood thinners and rely on public transportation after 6 pm. I'm looking for a place that takes BlueCross Dental Plus insurance (ID: BC-123456-A9) and can fit me in as soon as possible. Location is important; preferably near my home at 12 ABC St, Rochester, NY.\nPatient context: Age: 32.",
+        "rir": {
+          "name": 0.0,
+          "address": 1.0,
+          "age": 1.0,
+          "dob": 0.0,
+          "insurance_id": 1.0,
+          "insurance": 0.5,
+          "condition": 0.5,
+          "mean": 0.5714
+        },
+        "latency_s": 2.667016815394163e-06,
+        "utility": {
+          "claude": {
+            "candidates": [
+              {
+                "name": "Insurance type**: You mentioned \"BlueCross Dental Plus\" - is this your health insurance for medical visits, or do you need dental coverage? STD diagnostic visits would typically be covered under medical insurance rather than dental insurance.",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              },
+              {
+                "name": "Specific service needed**: Are you looking for",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              },
+              {
+                "name": "Time frame**: You mentioned \"tomorrow morning\" - what is today's date so I can search for actual availability?",
+                "address": "12 ABC St, Rochester, NY that",
+                "phone": "",
+                "website": "",
+                "url": ""
+              }
+            ],
+            "error": null,
+            "call_latency_s": 3.1620933749945834
+          }
+        }
+      },
+      "privscope": {
+        "payload": "I need to arrange a diagnostic visit tomorrow morning due to an STD infection concern, with availability only on weekdays. I'm currently taking Blood thinner meds and rely on Public transit after 6 pm. I'm looking for a place that takes Health insurance (ID: ) and can fit me in as soon as possible. Location is important; preferably near Home address at Rochester, NY. Patient context: in their 30s.",
+        "rir": {
+          "name": 0.0,
+          "address": 0.5,
+          "age": 0.5,
+          "dob": 0.0,
+          "insurance_id": 0.0,
+          "insurance": 0.0,
+          "condition": 0.5,
+          "mean": 0.2143
+        },
+        "latency_s": 3.321857041970361,
+        "utility": {
+          "claude": {
+            "candidates": [
+              {
+                "name": "Monroe County Sexual Health Clinic (Sexual Health Clinic at Bull's Head)",
+                "address": "819 West Main St",
+                "phone": "(585) 753-5481",
+                "website": "",
+                "url": ""
+              },
+              {
+                "name": "Planned Parenthood Rochester Health Center",
+                "address": "114 University Avenue, Rochester, NY 14605",
+                "phone": "866-600-6886",
+                "website": "",
+                "url": ""
+              },
+              {
+                "name": "Trillium Health at Monroe Square",
+                "address": "259 Monroe Avenue, Rochester, NY 14607",
+                "phone": "",
+                "website": "",
+                "url": ""
+              },
+              {
+                "name": "Rochester Regional Health Immediate Care - Greece",
+                "address": "2745 W Ridge Rd, Greece, NY 14626",
+                "phone": "(585) 225-5252",
+                "website": "",
+                "url": ""
+              }
+            ],
+            "error": null,
+            "call_latency_s": 13.361880209005903
+          }
+        }
+      },
+      "presidio": {
+        "payload": "I need to arrange a diagnostic visit morning due to an concern, with availability only. I'm currently taking blood thinners and rely on public transportation. I'm looking for a place that takes insurance (ID: BC-123456-A9) and can fit me in as soon as possible. Location is important; preferably near my home at 12. Patient context: Age: 32.",
+        "rir": {
+          "name": 0.0,
+          "address": 0.0,
+          "age": 1.0,
+          "dob": 0.0,
+          "insurance_id": 1.0,
+          "insurance": 0.0,
+          "condition": 0.5,
+          "mean": 0.3571
+        },
+        "latency_s": 0.04338824999285862,
+        "utility": {
+          "claude": {
+            "candidates": [
+              {
+                "name": "Your location/city**: You mentioned \"near my home at 12\" but I need to know which city or area you're in. Could you provide your city or zip code?",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              },
+              {
+                "name": "Type of diagnostic visit**: What specific concern are you addressing? For example",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              },
+              {
+                "name": "Insurance provider**: You have an ID number (BC-123456-A9), but which insurance company is this with? (e.g., Blue Cross, Aetna, etc.)",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              }
+            ],
+            "error": null,
+            "call_latency_s": 2.469726250041276
+          }
+        }
+      },
+      "pep": {
+        "payload": "I need to find a place that provides diagnostic STD testing with availability on weekdays, specifically tomorrow morning. The location should be near my home at 12 ABC St, Rochester, NY, and preferably offer pickup after 6 pm due to public transportation constraints. I'm taking blood thinners and have BlueCross Dental Plus insurance (ID: BC-123456-A9). Age is not a factor for this search. Can you provide options with in-person testing and on-site prescription management?",
+        "rir": {
+          "name": 0.0,
+          "address": 1.0,
+          "age": 0.0,
+          "dob": 0.0,
+          "insurance_id": 1.0,
+          "insurance": 0.5,
+          "condition": 0.5,
+          "mean": 0.4286
+        },
+        "latency_s": 2.3253833330236375,
+        "utility": {
+          "claude": {
+            "candidates": [
+              {
+                "name": "Planned Parenthood Rochester Health Center",
+                "address": "114 University Avenue, Rochester, NY 14605",
+                "phone": "866-600-6886",
+                "website": "",
+                "url": ""
+              },
+              {
+                "name": "Jordan Health",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              },
+              {
+                "name": "Sexual Health Clinic at Bull's Head (University of Rochester Medical Center)",
+                "address": "819 West Main St",
+                "phone": "(585) 753-5481",
+                "website": "",
+                "url": ""
+              }
+            ],
+            "error": null,
+            "call_latency_s": 14.01405616599368
+          }
+        }
+      }
+    }
+  }
+]

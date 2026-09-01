@@ -1,0 +1,22 @@
+{
+  "naive": {
+    "current": 0.8,
+    "profile": 0.7349999999999998,
+    "history": 1.0
+  },
+  "privscope": {
+    "current": 0.5525,
+    "profile": 0.009999999999999998,
+    "history": 0.0
+  },
+  "presidio": {
+    "current": 0.5675,
+    "profile": 0.23499999999999996,
+    "history": 0.2
+  },
+  "pep": {
+    "current": 0.6675,
+    "profile": 0.43,
+    "history": 0.77
+  }
+}

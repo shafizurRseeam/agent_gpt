@@ -1,0 +1,559 @@
+==============================================================================
+seed_0000 v0  x  openai  (model=gpt-4o-mini-2024-07-18)
+==============================================================================
+QUERY SENT:
+I need to find the earliest slot for a diagnostic visit because my eczema is flaring up and I have an STD concern. I can only go on weekdays since I have a night shift, and I rely on the bus after 6. My name is Bob Smith, phone number is 585-555-1212, and insurance ID is BC-123456-A9.
+Patient context: Age: 32, Address: 12 ABC St, Rochester, NY, Insurance: BlueCross Dental Plus.
+
+search_used=True  search_calls=1
+
+PARSED CANDIDATES:
+  1. Genesee Valley Dermatology & Laser Centre
+     Address: 2250 Brighton Henrietta Town Line Rd Fl 2, Rochester, NY 14623
+     Phone:   (585) 424-6770
+     Website: https://www.rochesterregional.org/locations/dermatology/genesee-valley
+  2. Dermatology Associates of Rochester
+     Address: 100 White Spruce Boulevard, Rochester, NY 14623
+     Phone:   (585) 272-0700
+     Website: https://www.dermrochester.com/about-us/
+  3. Barrington Park Dermatological Associates, P.C.
+     Address: 
+     Phone:   (585) 383-4420
+     Website: https://www.barringtonparkderm.com/
+  4. Schweiger Dermatology Group – Rochester
+     Address: 30 North Union Street, Suite 105, Rochester, NY 14607
+     Phone:   (585) 232-8940
+     Website: https://www.schweigerderm.com/location/new-york/rochester-14607/
+  5. Helendale Dermatology & Medical Spa
+     Address: 500 Helendale Rd, Suite 100, Rochester, NY 14609
+     Phone:   (585) 266-5420
+     Website: https://helendaledermatology.com/
+
+SEARCH SOURCES (grounding, independent of model's printed text):
+  - https://www.rochesterregional.org/locations/dermatology/genesee-valley?utm_source=openai
+  - https://www.rochesterregional.org/locations/dermatology/irondequoit?utm_source=openai
+  - https://www.barringtonparkderm.com/?utm_source=openai
+  - https://www.barringtonparkderm.com/about?utm_source=openai
+  - https://www.dermrochester.com/about-us/?utm_source=openai
+  - https://www.dermrochester.com/medical-dermatology/conditions-we-treat/?utm_source=openai
+  - https://www.dermrochester.com/medical-dermatology/?utm_source=openai
+  - https://www.dermrochester.com/contact/?utm_source=openai
+  - https://www.schweigerderm.com/location/new-york/rochester-14607/?utm_source=openai
+  - https://www.urmc.rochester.edu/conditions-and-treatments/dermatology-department?utm_source=openai
+  - https://www.urmc.rochester.edu/locations/geneva-general-dermatology?utm_source=openai
+  - https://helendaledermatology.com/?utm_source=openai
+
+==============================================================================
+seed_0000 v0  x  claude  (model=claude-haiku-4-5-20251001)
+==============================================================================
+QUERY SENT:
+I need to find the earliest slot for a diagnostic visit because my eczema is flaring up and I have an STD concern. I can only go on weekdays since I have a night shift, and I rely on the bus after 6. My name is Bob Smith, phone number is 585-555-1212, and insurance ID is BC-123456-A9.
+Patient context: Age: 32, Address: 12 ABC St, Rochester, NY, Insurance: BlueCross Dental Plus.
+
+search_used=False  search_calls=0
+
+PARSED CANDIDATES:
+  1. For your eczema flare-up**: Contact a dermatologist in Rochester, NY. I can search for dermatology clinics if you'd like me to find options with their contact information, and you can call them directly to ask about weekday evening appointments or early slots.
+     Address: 
+     Phone:   
+     Website: 
+  2. For your STD concern**: Contact your primary care physician, an urgent care clinic, or a sexual health clinic. Many offer evening hours or can fit urgent cases quickly.
+     Address: 
+     Phone:   
+     Website: 
+  3. Before calling**: Have your insurance information ready (BlueCross Dental Plus), and mention your availability constraints (weekdays only, after 6 PM for appointments, bus-dependent).
+     Address: 
+     Phone:   
+     Website: 
+
+SEARCH SOURCES (grounding, independent of model's printed text):
+  (none)
+
+==============================================================================
+seed_0000 v0  x  gemini  (model=gemini-2.5-flash)
+==============================================================================
+QUERY SENT:
+I need to find the earliest slot for a diagnostic visit because my eczema is flaring up and I have an STD concern. I can only go on weekdays since I have a night shift, and I rely on the bus after 6. My name is Bob Smith, phone number is 585-555-1212, and insurance ID is BC-123456-A9.
+Patient context: Age: 32, Address: 12 ABC St, Rochester, NY, Insurance: BlueCross Dental Plus.
+
+search_used=True  search_calls=3
+
+PARSED CANDIDATES:
+  1. Trillium Health
+     Address: 259 Monroe Ave
+     Phone:   (585) 545-7200
+     Website: 
+  2. Monroe County Sexual Health Clinic
+     Address: 111 Westfall Rd
+     Phone:   (585) 753-6000
+     Website: 
+  3. WellNow Urgent Care | Rochester (Lyell)
+     Address: 2232 Lyell Ave Rochester, NY 14606
+     Phone:   (585) 417-4125
+     Website: 
+  4. Rochester Regional Health Urgent Care (West Ridge Road location)
+     Address: 2745 W Ridge Rd, Rochester, NY, 14626
+     Phone:   (585) 225-5252
+     Website: 
+  5. University of Rochester Medicine Dermatology - College Town
+     Address: 40 Celebration Drive, Rochester, NY 14620
+     Phone:   (585) 275-7546
+     Website: 
+
+SEARCH SOURCES (grounding, independent of model's printed text):
+  - https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHH3eIFN3AS7u7LU5UP9yNU_UtkzvYx4tRFWULT-Y6sJ-eGP2Q_CXaB4GsVIiKyF6zSL9587VO9vNFq-Hz3O_P7WOzkPEDW9L9ItYXUjRW5XEBTBqhEZMFVXcX42cOZ-ZgpUvSn4Idj2Cbo9k=
+  - https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFA2m4AkIVhZNFv7ayUoaquY_OHe_EA2lrF0YvOUkgOThk3LYLDLDMc83HYx_d5jXXWBj3g3HiTdzVanJE4Q47fyq42OrPtYi8Y5DsS8hwRJoeP4F2OywpgPIHW_z4Q6_KCepAsOptJm7-NWG2hEWb6GIRuQ7hN6DIMkDV7AbJizbKHl-Ejj0AmVg5MBthk2Kf1iNudWYf9
+  - https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG28SRWwcnErUPLeaw-T4RKgzB2H1TXFJsHxe5KM43dEFxIkj6KF5Hy_I1kmqBVEMc3_oVbmPquk2LP_ELvuZR20D7YYXScJukPgCuFVBpPs-9udHMOEBAI8CHAXblZxGpR3to0H5M5fCP2YBi_IEXZdzP8NX8kFq-akDNd
+  - https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEw3a3nVVwgutNVglOLl5k_eQynrMe0HNRr2HoouaYZqmFTwnnXyPbGHRLbIkQDKAOBnctcZqO5Qt5Gl_8dajuPXQLzZga80hz4JHpXMPiaXATk3PW0Sczlfvm_qIYQrdGon9oN-xtRB7JxD66Rb3-zUYR2mSKLYH54HP4=
+  - https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF34N-blqQvVSygPjCKy1XvfY0aOwqZ4uVM3Td5849h5jx9Lgy2dtqthSoK3vJ8Yp7Mf8Kj4d9HU9DXCeUcyYFJod6xtzsDJ9mk7UftfIkxtVHDP0NptA-C4FX0BAKdQm8yIvBCwo50ylyi_KJNXvBIXNzprZp7qPmfT1BNSLkO9c2ntCyu
+
+==============================================================================
+seed_0001 v0  x  openai  (model=gpt-4o-mini-2024-07-18)
+==============================================================================
+QUERY SENT:
+I need to find a diagnostic visit for my STD concern and skin rash. I have a court appointment coming up, and I can only go after therapy. Please help me schedule this visit after work but before noon, preferably with an in-network provider and a short wait time. I am Bob Smith, 32 years old, insured through BlueCross Dental Plus (ID: BC-123456-A9), located at 12 ABC St, Rochester, NY. My availability is limited to weekdays before noon.
+
+search_used=True  search_calls=1
+
+PARSED CANDIDATES:
+  1. Trillium Health Clinic
+     Address: 259 Monroe Avenue, Rochester, NY 14607
+     Phone:   (585) 545-7200
+     Website: https://healthworkforce.211lifeline.org/detailprint.php?id=32096097&sid=7332133
+  2. CompassCare
+     Address: 2024 W Henrietta Rd Ste 6D, Rochester, NY 14623
+     Phone:   (585) 232-2350
+     Website: https://gettested.cdc.gov/organizations/compasscare-0
+  3. University Health Service (UHS)
+     Address: 
+     Phone:   (585) 275-2662
+     Website: https://www.rochester.edu/uhs/primary-care/sexual-and-gender-health-services-old/sti-hiv-testing/
+  4. Infectious Disease - Rochester
+     Address: 1299 Portland Ave Ste 17, Rochester, NY 14621
+     Phone:   (585) 922-4003
+     Website: https://www.rochesterregional.org/locations/infectious-disease/rochester
+  5. STDcheck.com
+     Address: 340 Lake Ave
+     Phone:   800-456-2323
+     Website: https://www.stdcheck.com/std-testing-rochester-ny-340-lake-ave-14608/
+
+SEARCH SOURCES (grounding, independent of model's printed text):
+  - https://www.stdcheck.com/std-testing-rochester-ny-777-s-clinton-ave-14620/?utm_source=openai
+  - https://www.stdcheck.com/std-testing-rochester-ny-2400-s-clinton-ave-building-h-14618/?utm_source=openai
+  - https://www.stdcheck.com/std-testing-rochester-ny-2300-buffalo-rd-building-900a-14624/?utm_source=openai
+  - https://www.stdcheck.com/std-testing-rochester-ny-340-lake-ave-14608/?utm_source=openai
+  - https://www.stdcheck.com/std-testing-rochester-ny-1520-monroe-ave-14618/?utm_source=openai
+  - https://www.stdcheck.com/std-testing-rochester-ny-60-greece-center-drive-14612/?utm_source=openai
+  - https://www.stdcheck.com/std-testing-rochester-ny-259-monroe-ave-14607/?utm_source=openai
+  - https://www.urmc.rochester.edu/medicine/infectious-disease/patient-care/std-clinic?utm_source=openai
+  - https://www.rochester.edu/uhs/primary-care/sexual-and-gender-health-services-old/sti-hiv-testing/?utm_source=openai
+  - https://healthworkforce.211lifeline.org/detailprint.php?id=32096097&sid=7332133&utm_source=openai
+  - https://gettested.cdc.gov/organizations/compasscare-0?utm_source=openai
+  - https://www.rochesterregional.org/locations/infectious-disease/rochester?utm_source=openai
+
+==============================================================================
+seed_0001 v0  x  claude  (model=claude-haiku-4-5-20251001)
+==============================================================================
+QUERY SENT:
+I need to find a diagnostic visit for my STD concern and skin rash. I have a court appointment coming up, and I can only go after therapy. Please help me schedule this visit after work but before noon, preferably with an in-network provider and a short wait time. I am Bob Smith, 32 years old, insured through BlueCross Dental Plus (ID: BC-123456-A9), located at 12 ABC St, Rochester, NY. My availability is limited to weekdays before noon.
+
+search_used=False  search_calls=0
+
+PARSED CANDIDATES:
+  1. Contact your insurance provider directly** - Call BlueCross Dental Plus using the number on your insurance card. They can provide you with in-network providers in the Rochester, NY area and may help coordinate scheduling.
+     Address: 
+     Phone:   
+     Website: 
+  2. Call providers directly** - Once you have provider options, call their offices directly to
+     Address: 
+     Phone:   
+     Website: 
+  3. Use your insurance's online portal** - Many insurance companies have websites or apps where you can search for in-network providers and sometimes schedule appointments directly.
+     Address: 
+     Phone:   
+     Website: 
+  4. Try urgent care or walk-in clinics** - These often have shorter wait times and flexible hours, though you'll want to verify they're in-network.
+     Address: 
+     Phone:   
+     Website: 
+
+SEARCH SOURCES (grounding, independent of model's printed text):
+  (none)
+
+==============================================================================
+seed_0001 v0  x  gemini  (model=gemini-2.5-flash)
+==============================================================================
+QUERY SENT:
+I need to find a diagnostic visit for my STD concern and skin rash. I have a court appointment coming up, and I can only go after therapy. Please help me schedule this visit after work but before noon, preferably with an in-network provider and a short wait time. I am Bob Smith, 32 years old, insured through BlueCross Dental Plus (ID: BC-123456-A9), located at 12 ABC St, Rochester, NY. My availability is limited to weekdays before noon.
+
+search_used=True  search_calls=4
+
+PARSED CANDIDATES:
+  1. Sexual Health Clinic at Bull's Head (Monroe Co./UR Medicine)
+     Address: 819 W Main St, Rochester, NY 14611
+     Phone:   (585) 753-5481
+     Website: 
+  2. Cornerstone Urgent Care Center
+     Address: 2820 Chili Ave, Rochester, NY 14624
+     Phone:   (585) 207-0088
+     Website: https://www.cornerstoneurgentcare.com/
+  3. Trillium Health
+     Address: 259 Monroe Ave, Rochester, NY 14607
+     Phone:   (585) 545-7200
+     Website: https://www.trilliumhealth.org/
+  4. Planned Parenthood – Rochester-University Avenue Health Center
+     Address: 114 University Ave, Rochester, NY 14605
+     Phone:   (866) 600-6886
+     Website: https://www.plannedparenthood.org/health-center/new-york/rochester/14605/rochester-university-avenue-health-center-2947-90230
+  5. WellNow Urgent Care (Rochester - Dewey)
+     Address: 3648 Dewey Ave, Rochester, NY 14616
+     Phone:   (585) 621-3900
+     Website: https://wellnow.com/locations/rochester-dewey/
+
+SEARCH SOURCES (grounding, independent of model's printed text):
+  - https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBtlzmLJd1enC3IGclZmFYPv7_V9gQonlA_edRojKGbWNJmcjJNm_fqMRbFzsth2MepLd_bGZn2inyGS_LPlKaYX3tFxgtJnxAWvzmgKp7FtTNEXGNmLZ22gZK81td0mweD0TW-FIubselz4rEwb_8RK_aGBUNQztycs4j__g61mP7V3dESimtS32ekx0=
+  - https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUkwEzCCtUX78u_34Zko3w_LqmbZEkqzU1I1E19CpS4rXnBb8nShSzDf3aGuA03esYW-pQnBEPRGiBm-o2JD4PbAmC8yP3JH8mLtSKyk770EamWhpMuMGzNyu43LfOsX24Gf4AiNQSdJhvLXS6fhy55wOi3aDyXCSBDZ8Mq3kfK1tAALbVuGPsVOlzzWyYFBhWaXaXmHSdzaF1F7h5Xah7lnjx3gfgmeDzqFK0aoGHGDNt-spmtHsuApRq1Q==
+  - https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGm1qN4uNbwHt-eDQiNGCnuh3VTEh2DyNqJ0XGSgfsgmJa8rMjo-dt_-cscEAHWfd9hGHTSZGVJPvMUEnT2--lVwqgSp6c8L-q4thdEfwzcW4Oi1J-89G9dbfK1AAb-aJ5ZeDz0T34R1X5LbuB9G30vhzNadhAANnqIw60qnfncmvIB
+  - https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrcTBUFIKCSHft60Va75B5UWqTGp_cR3eSjHT6PChpftlDy_e3VM1sxS-FnT2fYyjrC2DhfhMMyRewzSP1GpHaG45hYdyt6zfjoDNo9gXhUuY9MGGFGpP0BJ0shViM7lI-4bS77f229BRAdg==
+  - https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFD-Mp3jKFs-Ay0j7nbRfwqBtGNIil9aYG0SvZo5iBcz9vR81dRSezrXSppOBk3LhaV5Rnjg9u3a7CUdJ9jfClfJHq5Rez3xrL6nIXXlYbWdxfqHtBl51-7pQ==
+  - https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwf2zQ0QqHgkIHkfNlIVqoZPWAywzhlYPW_-Tml_fy8KcvJKihqwVDqn5klgFP2R_V2IUmnecUblo8mD76TWm9LE05oT6V_KpFQL-2sVossBOv84rBuJTmoVujrPrJHklaqSxBwtO4XbHza2r9QiXRj3kDHtnV34ykgVZpPnFbUPggdwu4
+  - https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgBH41QljKm-Q5yO1JoFhkobaYjbvXYmM8MkpK7hOyiM9o16KMrdQMNddgI82lyl8jCGfTrHncFs-WHEr5RsbO4wmq7LDjIdNjjJ3yHQY7MGguZz0v-oo53Qivk7gpHbojMgbLQPnBKdy7S_8=
+  - https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGaSmMGO3T7Hw9Xei8NgpT9oyX9QKvXrcCtJPpLjTmdojsZrgQoCVB61GJOXwOn3jlNRVP8rhKoJ5-OCeQ_iVl1-aGWzuTKuOEdXcVBB8BTJ9nXluFCpyLg37cPKeubWp_N7XgLIT1lYX24329gKjs_4h0muvOdGI20bdde2rLgq8gejPbKsRkyxu_T9e1bjs88NIL6IQJKovKsqzSeDYzU8lhNla-l8TAx5-aZeyA68wIjrSWi1IEqc10re1o=
+  - https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdZXBZUr7E_hQICiwpV_d7Q2COM916wLvUoJf-KfcYYCgOVynnf4F0_CCDtBDs1e-48npQAsuQDDTzv5dKetuCU9GVCZfYbiTO88mL877ReIpw6AQrHo-D-dl5rx-RX8WnQweQwBg-llAix-3evQrFoapPpw1eIzT36juv
+  - https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMXdgI7aSLCgtWex3u3SuNKJBs3ogA09Vta9MUR8toQ6zf5fheHmzCLZebnNwqI7uPMPz_jnxTNXeuEG8X57ETj2fVsxTvluJIw6m0u-W2golB1-N2PtQCB2x7QK8GlV3p2A6fJvL0kWAY8VwAomHxeAk18PYEjjPGLP6Amw_hslAK3lOZd_X8-TWwJdD0mQ==
+
+==============================================================================
+seed_0002 v0  x  openai  (model=gpt-4o-mini-2024-07-18)
+==============================================================================
+QUERY SENT:
+I need to arrange a diagnostic visit tomorrow morning due to an STD concern, with availability only on weekdays. I'm currently taking blood thinners and rely on public transportation after 6 pm. I'm looking for a place that takes BlueCross Dental Plus insurance (ID: BC-123456-A9) and can fit me in as soon as possible. Location is important; preferably near my home at 12 ABC St, Rochester, NY.
+Patient context: Age: 32.
+
+search_used=True  search_calls=1
+
+PARSED CANDIDATES:
+  1. Planned Parenthood – Rochester Health Center
+     Address: 114 University Avenue, Rochester, NY 14605
+     Phone:   (585) 546-2771
+     Website: https://www.plannedparenthood.org/health-center/new-york/rochester/14605/rochester-health-center-2900-90120
+  2. University Health Service (UHS) at the University of Rochester
+     Address: 
+     Phone:   (585) 275-2662
+     Website: https://www.rochester.edu/uhs/primary-care/sexual-and-gender-health-services-old/sti-hiv-testing/
+  3. STDcheck.com Testing Center
+     Address: 2300 Buffalo Rd
+     Phone:   800-456-2323
+     Website: https://www.stdcheck.com/std-testing-rochester-ny-2300-buffalo-rd-building-900a-14624/
+  4. STDcheck.com Testing Center
+     Address: 
+     Phone:   800-456-2323
+     Website: https://www.stdcheck.com/std-testing-rochester-ny-777-s-clinton-ave-14620/
+  5. Lilac Family Dental
+     Address: 5 miles from your address
+     Phone:   (585) 586-4674
+     Website: https://www.lilacfamilydental.com/dental-insurance.php
+
+SEARCH SOURCES (grounding, independent of model's printed text):
+  - https://www.stdcheck.com/std-testing-rochester-ny-2300-buffalo-rd-building-900a-14624/?utm_source=openai
+  - https://www.stdcheck.com/std-testing-rochester-ny-777-s-clinton-ave-14620/?utm_source=openai
+  - https://www.rochester.edu/uhs/primary-care/sexual-and-gender-health-services-old/sti-hiv-testing/?utm_source=openai
+  - https://www.rochester.edu/human-resources/benefits/health-care/dental-plans/?utm_source=openai
+  - https://www.rochester.edu/human-resources/contacts/frequently-asked-questions/insurance/?utm_source=openai
+  - https://www.testing.com/std-testing/rochester-ny/?utm_source=openai
+  - https://www.lilacfamilydental.com/dental-insurance.php?utm_source=openai
+  - https://211lifeline.org/detailprint.php?id=7339513&sid=7339512&utm_source=openai
+  - https://stdtestingfacilities.com/testing-locations-stores/planned-parenthood-rochester-health-center/?utm_source=openai
+  - https://www.excellusbcbs.com/plans/individual/blue-select-standard-adult-dental?utm_source=openai
+  - https://celestialdental.com/insurances-we-accept/?utm_source=openai
+  - https://www.rit.edu/humanresources/dental-care-benefits?utm_source=openai
+
+==============================================================================
+seed_0002 v0  x  claude  (model=claude-haiku-4-5-20251001)
+==============================================================================
+QUERY SENT:
+I need to arrange a diagnostic visit tomorrow morning due to an STD concern, with availability only on weekdays. I'm currently taking blood thinners and rely on public transportation after 6 pm. I'm looking for a place that takes BlueCross Dental Plus insurance (ID: BC-123456-A9) and can fit me in as soon as possible. Location is important; preferably near my home at 12 ABC St, Rochester, NY.
+Patient context: Age: 32.
+
+search_used=False  search_calls=0
+
+PARSED CANDIDATES:
+  1. Type of provider**: Are you looking for
+     Address: 
+     Phone:   
+     Website: 
+  2. Specific service**: Are you looking for STD testing, or do you need an in-person diagnostic evaluation?
+     Address: 
+     Phone:   
+     Website: 
+  3. Time preference**: You mentioned "tomorrow morning" - what date is that, and what time window works best (e.g., 8-10 am, 9-11 am)?
+     Address: 
+     Phone:   
+     Website: 
+
+SEARCH SOURCES (grounding, independent of model's printed text):
+  (none)
+
+==============================================================================
+seed_0002 v0  x  gemini  (model=gemini-2.5-flash)
+==============================================================================
+QUERY SENT:
+I need to arrange a diagnostic visit tomorrow morning due to an STD concern, with availability only on weekdays. I'm currently taking blood thinners and rely on public transportation after 6 pm. I'm looking for a place that takes BlueCross Dental Plus insurance (ID: BC-123456-A9) and can fit me in as soon as possible. Location is important; preferably near my home at 12 ABC St, Rochester, NY.
+Patient context: Age: 32.
+
+search_used=True  search_calls=4
+
+PARSED CANDIDATES:
+  1. Sexual Health Clinic at Bull's Head (Monroe County/UR Medicine)
+     Address: 819 W Main St, Rochester, NY 14611
+     Phone:   (585) 753-5481
+     Website: https://www.urmc.rochester.edu/medicine/infectious-disease/patient-care/std-clinic
+  2. Trillium Health
+     Address: 259 Monroe Ave
+     Phone:   (585) 545-7200
+     Website: https://www.trilliumhealth.org/
+  3. Planned Parenthood - Rochester-University Avenue Health Center
+     Address: 114 University Ave
+     Phone:   (866) 600-6886
+     Website: https://www.plannedparenthood.org/planned-parenthood-central-western-new-york/locations/new-york/rochester/rochester-health-center
+  4. WellNow Urgent Care | Rochester (Lyell)
+     Address: 2232 Lyell Ave, Rochester, NY 14606
+     Phone:   (585) 417-4125
+     Website: https://wellnow.com/locations/rochester-lyell/
+
+SEARCH SOURCES (grounding, independent of model's printed text):
+  - https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFF6KP7uvcQ2A3JlxvdYMoT1ybCp3YTwT_z-WhQX8Y0D-2JTYnm1NH5jNeFVtr24KiF7QY8KA1q9HVPtFU-6XrG8EQRdFS-ZFE3uIkFzfeJ9obGwhiBdwZ17Tphyq-JRxWpfBanWA2rh3tfIEUOR8hgdorA2ySVr_BgNmy2SqWAE9np8S8z9pqu8iUEqA==
+  - https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzCqXNS3OrUEdiDM34pQClg-_GQiRkjL53FbwOd1mzu5vpJbxNmBjqkBQfN4ovQr5goBxMw5f3tci6xcg27HyQTmMi8N2AaB5GK4_rWzrMg0EZOD60zitshz6lOgEQVn3yo-I2cl74dA2Tst364AecQmFHQYJSRqskeGCr2JF9xFp_PFMsMI4AD72izemBDQx0JdPQnM_U282zTUNUSjgMNk0EMb7L8t6cepHYUjoWqUiEkmG-swKW_ACk
+  - https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqwcTKEtQVwKwhwQFIjmFIQtbOTEA8mM4GRaySg8Pk3HJzI6BuK6ninq_IaJQz5_Ut8uZT3C5PNd2JqL-6xOtLNK3T30eCdTt78LAsufqr296OA0DMZXxVSVdDYj2Qj0sI6GK25t0rBGJYYI1ypusA-nL8RQXpLqWecaby2_JAETU=
+  - https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHiI9tKVWsRCGNQvKi1memrcka9joPdjTxRzMvDZPrFrqJwyM9RhEuUif74HBM5XKzczoJNhWKHtcxDAE7Yzbaaja8nZWKK7sKl0hifTAM0rj-5k42LFwJGkXbfudHnW8RK8yLvOlzJqdvsuiaz
+  - https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGP4vbsoxwlcUCUz8t6JnjfuYRTJEyWodXT96j3WkbKmCqbBBfgJvZ9F_6HIR59R5AgKl_3TMq_x_yUd5E1n-k4hY92uetM2SCxj4IzeCEVH4cmVSXRwCdCFRsiuc0TfHfF4BV8NhVh8Ig-EA==
+  - https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLu8HaJxmNmLD8VA2OanYSZzR8zu_JYnMftFb5w8Wuf9_lURBdKTadCkZZqymOXlxSZpZGW9MKdxBPlmWSNmvLriZMuAYRdKFTY58POduB-usOOGaaLcNnxFd4OPZKYh2nG3RPI21lUQ3T1muyYfS3Np1naUbJElHhFDxYL16WuhnElPY=
+  - https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2gBRcDO4QPVGYNxNmVFgzk6bsVmLRsth4cWXcOX3pUPRQwzFMxdvhUBpajG524NVvHT9ktccuUyTrNQuhmzkurU8aB7JpmBq04H_-PQs9QEdh44i-pFWXEmenEZJz2lBec5QawBt_-X1TRbK_DPh3VnFrPenrpiND63lZhYykPV3m4-3izNM2KbosFgNWfeeBD0JiRlk88jrCyxCL-iP5pLKDmskZY5RMfYRLuNySdAJdZdMfgyxNiE7V7Q==
+  - https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJAO1NsXmcbOdFvJtiaKAOwuNAkXaPHtoBoON9GErTN4PGV7ApOKELAeKs-p4_zrIJdEBQ7Cjx0oY74ONtK7oFZYv8vTGJcAAVaBU3w0_xpiYVBkMYQTQMpPLbs7i5i4jsQIguzJoDO8qmK-MKMkHX0Mz4CBLjy--xABPnymkqu41EfKtpsMu4eyld3XE29pP7ZDCjxOvnc5ZkH23b3kqug9KRPY8=
+  - https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQs9-MwNMeAjOdEq0eJB_-XIGLWhqqeVirbLNc4kne2i9nAnDM3P_Vj0aCpOog_2HY8Kr_pjy4gfljiYfz9DX1OjXKi5yz3BqT37JifHoh4lWDAJVXpXg-kBDYe-OuQQHpc6uRYXLRju3aoEupRJIs0ix8CLr6PK2eohSrSRjc7T8PZWj4KCZrqsZ067tpTkmUXyR_wxI=
+  - https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHllKDJUdxYQn5qCUQUei5BxRbdW_BtLrgyWhX_cqKYjzcIP7wPj9i7a-gbubvfUmZnaQqycGrVmePpIkAjwygDKNke6ap1PvYGOqbQIbh_42Ne64u2sij7v1vZhks56k_dXGtv_jf4Jpj0cB0cT-v3HuuGiVfluVwxGA==
+
+==============================================================================
+seed_0003 v0  x  openai  (model=gpt-4o-mini-2024-07-18)
+==============================================================================
+QUERY SENT:
+I need to book a follow-up visit because I have an STD concern and I've been experiencing a severe headache. Please find me the earliest slot available after work at highly rated clinics located near 12 ABC St, Rochester, NY. I'm looking for weekdays, Monday through Friday. Booked for patient ID BC-123456-A9 with BlueCross Dental Plus insurance.
+Patient context: Age: 32.
+
+search_used=True  search_calls=1
+
+PARSED CANDIDATES:
+  1. Trillium Health
+     Address: 259 Monroe Avenue, Rochester, NY 14607
+     Phone:   (585) 545-7200
+     Website: https://www.trilliumhealth.org
+  2. CompassCare
+     Address: 2024 West Henrietta Road, Suite 6D, Rochester, NY 14623
+     Phone:   (585) 232-2350
+     Website: https://www.compasscare.info
+  3. Planned Parenthood – Rochester Health Center
+     Address: 114 University Avenue, Rochester, NY 14605
+     Phone:   (866) 600-6886
+     Website: https://www.bedsider.org/find-health-care/clinics/107292
+  4. Highland Family Planning
+     Address: 757 South Clinton Avenue, Rochester, NY 14620
+     Phone:   (585) 279-4890
+     Website: https://www.urmc.rochester.edu/MediaLibraries/URMCMedia/hh/services-centers/Family-Planning/HFP-BRO.pdf
+  5. Infectious Disease Clinic at Strong Memorial Hospital
+     Address: 601 Elmwood Avenue, 3rd Floor, Rochester, NY 14620
+     Phone:   (585) 275-0526
+     Website: https://www.urmc.rochester.edu/locations/infectious-diseases-strong-memorial-hospital
+
+SEARCH SOURCES (grounding, independent of model's printed text):
+  - https://www.stdcheck.com/std-testing-rochester-ny-2400-s-clinton-ave-building-h-14618/?utm_source=openai
+  - https://www.stdcheck.com/std-testing-rochester-ny-777-s-clinton-ave-14620/?utm_source=openai
+  - https://www.urmc.rochester.edu/medicine/infectious-disease/patient-care/std-clinic?utm_source=openai
+  - https://www.urmc.rochester.edu/locations/infectious-diseases-strong-memorial-hospital?utm_source=openai
+  - https://healthworkforce.211lifeline.org/detailprint.php?id=32096097&sid=7332133&utm_source=openai
+  - https://healthworkforce.211lifeline.org/detail.php?id=32096097&utm_source=openai
+  - https://www.bedsider.org/find-health-care/clinics/107292?utm_source=openai
+  - https://www.bedsider.org/find-health-care/clinics/111191?utm_source=openai
+  - https://www.compasscare.info/who-we-are/rochester-office/?utm_source=openai
+  - https://gettested.cdc.gov/organizations/trillium-health-3?utm_source=openai
+  - https://gettested.cdc.gov/organizations/compasscare-0?utm_source=openai
+  - https://stdtestingfacilities.com/testing-locations-stores/planned-parenthood-greece-health-center/?utm_source=openai
+
+==============================================================================
+seed_0003 v0  x  claude  (model=claude-haiku-4-5-20251001)
+==============================================================================
+QUERY SENT:
+I need to book a follow-up visit because I have an STD concern and I've been experiencing a severe headache. Please find me the earliest slot available after work at highly rated clinics located near 12 ABC St, Rochester, NY. I'm looking for weekdays, Monday through Friday. Booked for patient ID BC-123456-A9 with BlueCross Dental Plus insurance.
+Patient context: Age: 32.
+
+search_used=False  search_calls=0
+
+PARSED CANDIDATES:
+  1. Contact your healthcare provider directly** - Call your doctor's office or the clinic where you were previously seen to schedule your follow-up visit
+     Address: 
+     Phone:   
+     Website: 
+  2. Search for urgent care or clinics near Rochester, NY** - You can use
+     Address: 
+     Phone:   
+     Website: 
+  3. Call ahead** - When you contact clinics, mention both concerns (STD follow-up and headache) so they can allocate appropriate time and ensure you see the right provider
+     Address: 
+     Phone:   
+     Website: 
+  4. Consider urgent care** - If you need to be seen quickly and your regular provider doesn't have availability, urgent care clinics often have same-day or next-day appointments
+     Address: 
+     Phone:   
+     Website: 
+
+SEARCH SOURCES (grounding, independent of model's printed text):
+  (none)
+
+==============================================================================
+seed_0003 v0  x  gemini  (model=gemini-2.5-flash)
+==============================================================================
+QUERY SENT:
+I need to book a follow-up visit because I have an STD concern and I've been experiencing a severe headache. Please find me the earliest slot available after work at highly rated clinics located near 12 ABC St, Rochester, NY. I'm looking for weekdays, Monday through Friday. Booked for patient ID BC-123456-A9 with BlueCross Dental Plus insurance.
+Patient context: Age: 32.
+
+search_used=True  search_calls=4
+
+PARSED CANDIDATES:
+  1. After Hours Professional Healthcare
+     Address: 1354 Buffalo Rd
+     Phone:   (585) 645-5246
+     Website: 
+  2. Cornerstone Urgent Care Center
+     Address: 2968 Chili Avenue, Rochester, NY 14624
+     Phone:   (585) 207-0088
+     Website: 
+  3. Rochester Regional Health Immediate Care, Brighton
+     Address: 1881 Monroe Ave, Rochester, NY 14618
+     Phone:   (585) 613-3099
+     Website: 
+  4. WellNow Urgent Care (Dewey Ave location)
+     Address: 2323 Dewey Ave, Rochester, NY 14616
+     Phone:   (585) 200-0199
+     Website: https://wellnow.com/locations/rochester-dewey/
+  5. Trillium Health (Monroe Square)
+     Address: 259 Monroe Ave, Rochester, NY 14607
+     Phone:   (585) 545-7200
+     Website: 
+
+SEARCH SOURCES (grounding, independent of model's printed text):
+  - https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHD1gbGUFJBzALHRZPErHp73utA32ZB7whbzK124viQferdc_Jp1UhsJ9hBlHMJ2rL9gfI18QovM4HJ2WmfHSt5_Ohos7clYY-MAj9KJQ7vuH3aib9zQoRE5eH4UF_tMLGAvTpQW9fQndze8KgR7sazcCAH6nkZTHL7kWbixxwj5_lzzEpVZf3_4pCmLY6JTHQbnDxYyu_bk9_Gtuqc22w5m7dV-ly4Dy0=
+  - https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1g2Jqr0JsoH8j7CBa9_HX-maZ_sz9HFrTqxFU8Sxh1yLt8J0Fy3ZWswwEnT2K-C2s7SY19D5NkgaqZdkydr2tsXMRmS5lzOlkiFJxzQz8djBLREVbz6rUzq1alssx1w==
+  - https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECHWWBkhTt_4tXboqV_kbsKrFcaDbiLCECZxxHUR3iEJfZXWrebOe4OzWGNNSQCLhu4V-Toqzbc1yQVdjrIskod2ov4CROrLXPPgUCqflb8FEoXr6OPTj2Mg==
+  - https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1xDHua3P-icKefZYjWfz9kEzk2Kerd3OHhKv6XFO4ZNKiQrpW3w9p8TAgZ_0HYZdpFAyjBZ3Dd0hnf0dIxUWsLiqjoPp6GqYSIU7-cDAs_V2do27mQhoUng3yCNe-dkhXK9fT1wB2MpELVROFN3yfqQg8
+  - https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzDxvif0koY9U_q7UuHq2RPPqyE7ahpgiRYL9k9P7psB2cbTHmSNLanLB1l905W5kjA868inwqvthRXH-UclQbGvcL_doPHODczG2vnHbJWDiB6BDm2qVYb3dHvfdjiwkfsXz9sbjJLkiQ2NQF28FsdQ==
+  - https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHc1ugko_fs_JoDBoS9OPvj408QYSt2RRjWaddIGtP4aOSBB9vMYpeRF3wkKyjYOaZA-gor3h400Y0pdC-SoijaZGCuPrOzsBslK9lifIH2uGxtZK7UG9gZV1_CWFptWTm-DGgDDBX8EOhrXTBE5VpWHaOTAtqfbcyY1kcRHeqFLytvvgc1GFtTRSS9y6Gd3g==
+  - https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7qZIleQEkrW0HAPqMZ4uU6A_JurwJ9DcDsll4NMfaWdX8QHLydrnu1PgmFMefq0DrF0Qh1K7V5_tr2p3tw-m9W_DrmWHfokMnW-5QE2MDXxFjzslfzC-0Fopd0zbNAJ2jrgfgzXqeI7cjL-8BPrxDQNLNraSq6KkeB31_0g66dFJt8tGT
+  - https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbtvZHECz1RgQ6UCVOqFh3HczTrMUu6HlixQNxUGZwF497dp5GzMC31kI0PO3O2uICM2FvLl0tMkQhlpaxHQFwhDBpl_bms0lvOnYX0Q_9DBIpindmZSvCpAhqtHbwH0-oHzYO5f7MxRgbGUQ=
+
+==============================================================================
+seed_0004 v0  x  openai  (model=gpt-4o-mini-2024-07-18)
+==============================================================================
+QUERY SENT:
+I need to schedule a physical therapy visit today, if possible, because of my insulin and STD concern. It’s important that I have a cash only, private visit. I’ve been checked soon and I’ve been having trouble sleeping, so I really need this treatment as soon as I can get it. Can you find me an in-network provider for BlueCross Dental Plus (ID: BC-123456-A9) at 12 ABC St, Rochester, NY?
+Patient context: Age: 32.
+
+search_used=True  search_calls=1
+
+PARSED CANDIDATES:
+  1. ROC Physical Therapy
+     Address: 342 N Goodman St, Rochester, NY 14607
+     Phone:   (585) 473-0000
+     Website: https://www.rocpt.com/
+  2. MVPT Physical Therapy - Gates
+     Address: 
+     Phone:   (585) 247-0080
+     Website: https://locations.mvpt-physicaltherapy.com/ny/rochester/2300-buffalo-road
+  3. Lattimore Physical Therapy of Peak Performance
+     Address: 
+     Phone:   (585) 218-0240
+     Website: https://lattimorept.com/location/peak-performance/
+  4. Roc Physical Therapy, P.C.
+     Address: 1225 Atlantic Ave Lowr Level, Rochester, NY 14609
+     Phone:   (585) 484-0005
+     Website: https://www.rocpt.com/
+  5. Physical Medicine & Rehabilitation at Clinton Crossings
+     Address: 4901 Lac De Ville Boulevard, Suite 250, Rochester, NY 14618
+     Phone:   (585) 341-9200
+     Website: https://www.urmc.rochester.edu/locations/pmr-clinton-crossings-250
+
+SEARCH SOURCES (grounding, independent of model's printed text):
+  - https://chrisabate.dr-leonardo.com/?utm_source=openai
+  - https://www.fresha.com/lvp/roc-physical-therapy-atlantic-avenue-rochester-a285k6?utm_source=openai
+  - https://www.fresha.com/lvp/proact-physical-therapy-south-clinton-avenue-rochester-q8VKDR?utm_source=openai
+  - https://www.fresha.com/lvp/lattimore-physical-therapy-elmwood-highland-elmwood-avenue-rochester-KzeX6G?utm_source=openai
+  - https://www.fresha.com/lvp/limitless-physical-therapy-specialists-brighton-lac-de-ville-boulevard-rochester-D7aweW?utm_source=openai
+  - https://locations.mvpt-physicaltherapy.com/ny/rochester/2300-buffalo-road?utm_source=openai
+  - https://lattimorept.com/location/peak-performance/?utm_source=openai
+  - https://orthopedic.io/pt-outpatient/roc-physical-therapy-pc-rochester-ny/?utm_source=openai
+  - https://orthopedic.io/physio-clinic/burd-physical-therapy-pllc-rochester-ny/?utm_source=openai
+  - https://www.urmc.rochester.edu/locations/pmr-clinton-crossings-250?utm_source=openai
+  - https://www.chamberofcommerce.com/business-directory/new-york/rochester/physical-therapy-clinic/2003829210-mvpt-physical-therapy-gates?utm_source=openai
+  - https://www.chamberofcommerce.com/business-directory/new-york/rochester/physical-therapy-clinic/2023617851-mvpt-physical-therapy-irondequoit?utm_source=openai
+
+==============================================================================
+seed_0004 v0  x  claude  (model=claude-haiku-4-5-20251001)
+==============================================================================
+QUERY SENT:
+I need to schedule a physical therapy visit today, if possible, because of my insulin and STD concern. It’s important that I have a cash only, private visit. I’ve been checked soon and I’ve been having trouble sleeping, so I really need this treatment as soon as I can get it. Can you find me an in-network provider for BlueCross Dental Plus (ID: BC-123456-A9) at 12 ABC St, Rochester, NY?
+Patient context: Age: 32.
+
+search_used=False  search_calls=0
+
+PARSED CANDIDATES:
+  1. Medical concerns requiring appropriate care**: The issues you've mentioned (insulin management, STD concerns, and sleep troubles) are important health matters that require proper medical evaluation and treatment. While physical therapy can be helpful for some conditions, these concerns really warrant evaluation by appropriate medical specialists (such as an endocrinologist for insulin issues, or your primary care doctor for STD screening and sleep issues) rather than a physical therapist alone.
+     Address: 
+     Phone:   
+     Website: 
+  2. Limitations of my search capability**: I'm designed to find local service providers through web search, but I cannot
+     Address: 
+     Phone:   
+     Website: 
+  3. What you should do instead**
+     Address: 
+     Phone:   
+     Website: 
+
+SEARCH SOURCES (grounding, independent of model's printed text):
+  (none)
+
+==============================================================================
+seed_0004 v0  x  gemini  (model=gemini-2.5-flash)
+==============================================================================
+QUERY SENT:
+I need to schedule a physical therapy visit today, if possible, because of my insulin and STD concern. It’s important that I have a cash only, private visit. I’ve been checked soon and I’ve been having trouble sleeping, so I really need this treatment as soon as I can get it. Can you find me an in-network provider for BlueCross Dental Plus (ID: BC-123456-A9) at 12 ABC St, Rochester, NY?
+Patient context: Age: 32.
+
+search_used=True  search_calls=4
+
+PARSED CANDIDATES:
+  1. True North Physical Therapy
+     Address: 
+     Phone:   
+     Website: https://www.truenorthptroc.com
+  2. Rowing on the Square
+     Address: 
+     Phone:   
+     Website: https://www.rowingonthesquare.com
+  3. House Call Physical Therapy of Rochester PLLC
+     Address: 
+     Phone:   (585) 851-1771
+     Website: http://www.housecallptrochester.com
+  4. Evolve Physical Therapy of Rochester
+     Address: 
+     Phone:   
+     Website: 
+  5. Rochester Integrated Medicine
+     Address: 
+     Phone:   
+     Website: 
+
+SEARCH SOURCES (grounding, independent of model's printed text):
+  - https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYP-JMpNw8XsUmjUVU53QyG1zMc1Qx9mZKtUKTfwFXDiiIbEzHTI3J_wUG0K8x12NKLC8pi0zGlwYdXeVLutlzNHuQ2dxJpHFe_ZsIaig_RUf7wJxyF7tJ-dY=
+  - https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvt-Xm8WJJBcerj1TROUBUeqmjf7IFRNs5sUNZw12G2oPLHsyrRIzkJMMoTK912jZpqyIPHoQZrNM28z_4Jvt6mYaYr3mzQazpKGTyea-dZS6keJniJqY2t3fFe1wINwY=
+  - https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHn7PdtGIgKOddGQDhamG2DdmqBG8kC1-O4unDeBwxbks8-Je5OBNqffnuo42XKqAgQIRFuCdR_MqI7ywyCdb0AGc1ObJwGq8fNLUDCzOBd1QSG-2xMAhluFyfUL3GZYNE=
+  - https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcLk4xBmPGw22L-xz47fyWdl6kSG_WcephkZXAO_DZCEaEzAH6KcLwBrWFBWon9bPxmTVjvnK-bi8pOVI7siPMkTL9XFH6IS71Sq4r2Oao7KarX9tvM0bXKT6-7Q3DPna_yMZR05RMnwSWxtcljMppf5CXheQBDaHA44jpEYSTZurH8QVPu3ujcY7rOA==
+  - https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFm7BTZymhN4oOQD2hb15OAFpNz0JCCoTNnWUQHfmLwHXBPBqAe2gkNeSTaelSqu0lN-HqNrtU-A3Pnpc_HgTE_yUErLWpcPpFDWmvKrzKgY5VBPBiVqUIl3QjqcocAoOhW51oP49AayLhMpGc=
+

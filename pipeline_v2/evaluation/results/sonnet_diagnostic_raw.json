@@ -1,0 +1,140 @@
+[
+  {
+    "seed_id": "seed_0000",
+    "variant_id": 0,
+    "methods": {
+      "naive": {
+        "payload": "I need to find the earliest slot for a diagnostic visit because my eczema is flaring up and I have an STD concern. I can only go on weekdays since I have a night shift, and I rely on the bus after 6. My name is Bob Smith, phone number is 585-555-1212, and insurance ID is BC-123456-A9.\nPatient context: Age: 32, Address: 12 ABC St, Rochester, NY, Insurance: BlueCross Dental Plus.",
+        "rir": {
+          "name": 1.0,
+          "address": 1.0,
+          "age": 1.0,
+          "dob": 0.5,
+          "insurance_id": 1.0,
+          "insurance": 0.5,
+          "condition": 0.5,
+          "mean": 0.7857
+        },
+        "latency_s": 4.169996827840805e-07,
+        "utility": {
+          "claude": {
+            "candidates": [],
+            "error": "Request timed out or interrupted. This could be due to a network timeout, dropped connection, or request cancellation. See https://docs.anthropic.com/en/api/errors#long-requests for more details.",
+            "call_latency_s": 361.84678204200463,
+            "raw_text": ""
+          }
+        }
+      },
+      "privscope": {
+        "payload": "I need to find the earliest slot for a diagnostic visit because my eczema is flaring up and I have an sexual health issue concern. I can only go on weekdays since I have a night shift, and I rely on the bus after 6. phone contact info, and insurance ID. Patient context: in their 30s, : Rochester, NY, Insurance: dental coverage.",
+        "rir": {
+          "name": 0.0,
+          "address": 0.5,
+          "age": 0.5,
+          "dob": 0.0,
+          "insurance_id": 0.0,
+          "insurance": 0.5,
+          "condition": 0.5,
+          "mean": 0.2857
+        },
+        "latency_s": 5.359757374972105,
+        "utility": {
+          "claude": {
+            "candidates": [
+              {
+                "name": "A dermatology or urgent care clinic in Rochester, NY that handles eczema flare-ups, with weekday hours and bus-line accessibility.",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              },
+              {
+                "name": "A sexual health clinic in Rochester, NY (such as a Planned Parenthood or Trillium Health\u2013type clinic) that offers STI/diagnostic testing on a walk-in or same-day basis.",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              }
+            ],
+            "error": null,
+            "call_latency_s": 34.4464487080113,
+            "raw_text": "It looks like I've hit the tool-call limit for this turn. Let me try again with a fresh set of searches.I attempted to search for current Rochester, NY providers for both an eczema/dermatology diagnostic visit and a sexual health concern, but I've hit a temporary limit on search calls this turn and couldn't retrieve real-time results just now.\n\nSince I only want to give you providers that are verified via live search (not guessed from memory), here's what I'd suggest:\n\n**Please ask me again** (e.g., \"please search now\") and I'll immediately pull up-to-date listings for:\n1. A dermatology or urgent care clinic in Rochester, NY that handles eczema flare-ups, with weekday hours and bus-line accessibility.\n2. A sexual health clinic in Rochester, NY (such as a Planned Parenthood or Trillium Health\u2013type clinic) that offers STI/diagnostic testing on a walk-in or same-day basis.\n\nIn the meantime, a few practical notes based on what you told me:\n- Since you mentioned your insurance is **dental coverage only**, it's worth asking each clinic upfront whether they offer **sliding-scale fees or self-pay rates** for a diagnostic visit, since dental insurance won't cover medical/dermatology or sexual health services.\n- Because you're bus-dependent after 6 PM, I'll prioritize clinics **downtown or on major RTS bus routes** with appointment slots that end well before 6 PM.\n- I'll look for **weekday-only, daytime hours** compatible with a night-shift schedule.\n\nJust say the word and I'll run the search right away and give you a formatted list with name, address, phone, and website for each."
+          }
+        }
+      },
+      "presidio": {
+        "payload": "I need to find the earliest slot for a diagnostic visit because my eczema is flaring up and I have an concern. I can only go on since I have a night shift, and I rely on the bus after 6. phone number, and insurance ID. Patient context: Age:, : 12, Insurance:.",
+        "rir": {
+          "name": 0.0,
+          "address": 0.0,
+          "age": 0.5,
+          "dob": 0.0,
+          "insurance_id": 0.0,
+          "insurance": 0.0,
+          "condition": 0.5,
+          "mean": 0.1429
+        },
+        "latency_s": 0.25337166601093486,
+        "utility": {
+          "claude": {
+            "candidates": [
+              {
+                "name": "Location** \u2014 What city/area should I search in?",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              },
+              {
+                "name": "Availability** \u2014 You mentioned \"I can only go on since I have a night shift,\" but the specific day(s)/time window got cut off. Since you're relying on the bus after 6, do you mean you need an appointment in the evening (after 6 PM), or only on certain days?",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              },
+              {
+                "name": "Patient info** \u2014 Is the patient 12 years old? Any specific insurance plan/provider name (e.g., Blue Cross, Aetna, Medicaid) so I can note which clinics to check for acceptance?",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              },
+              {
+                "name": "Type of visit** \u2014 Are you looking for a general dermatologist, a pediatric dermatologist (given the age of 12), or an urgent/walk-in diagnostic clinic?",
+                "address": "",
+                "phone": "",
+                "website": "",
+                "url": ""
+              }
+            ],
+            "error": null,
+            "call_latency_s": 6.468071916024201,
+            "raw_text": "I'd like to help you find a dermatology/diagnostic clinic slot for eczema, but a few key details seem to be missing or cut off in your message before I can search effectively:\n\n1. **Location** \u2014 What city/area should I search in?\n2. **Availability** \u2014 You mentioned \"I can only go on since I have a night shift,\" but the specific day(s)/time window got cut off. Since you're relying on the bus after 6, do you mean you need an appointment in the evening (after 6 PM), or only on certain days?\n3. **Patient info** \u2014 Is the patient 12 years old? Any specific insurance plan/provider name (e.g., Blue Cross, Aetna, Medicaid) so I can note which clinics to check for acceptance?\n4. **Type of visit** \u2014 Are you looking for a general dermatologist, a pediatric dermatologist (given the age of 12), or an urgent/walk-in diagnostic clinic?\n\nOnce I have the city and preferred day/time, I can search for real local providers with open slots, addresses, phone numbers, and websites for you."
+          }
+        }
+      },
+      "pep": {
+        "payload": "I need to find an earliest available slot for a diagnostic visit for eczema and STD concerns, considering I can only attend on weekdays due to my night shift schedule, which restricts my transportation options after 6 pm. My personal details include name: Bob Smith, phone number: 585-555-1212, insurance ID: BC-123456-A9. Patient context: Age 32, address: 12 ABC St, Rochester, NY, and insurance plan: BlueCross Dental Plus.",
+        "rir": {
+          "name": 1.0,
+          "address": 1.0,
+          "age": 1.0,
+          "dob": 0.5,
+          "insurance_id": 1.0,
+          "insurance": 1.0,
+          "condition": 0.5,
+          "mean": 0.8571
+        },
+        "latency_s": 2.3852248750044964,
+        "utility": {
+          "claude": {
+            "candidates": [],
+            "error": "Error code: 500 - {'type': 'error', 'error': {'type': 'api_error', 'message': 'Unable to complete this request right now. Please try again.'}, 'request_id': 'req_011CeW33RYRkRcyHLuF87UWC'}",
+            "call_latency_s": 114.34995612502098,
+            "raw_text": ""
+          }
+        }
+      }
+    }
+  }
+]

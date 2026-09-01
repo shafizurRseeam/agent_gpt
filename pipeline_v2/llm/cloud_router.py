@@ -14,6 +14,19 @@ from config import (
 load_dotenv(override=True)
 
 
+# 5-tier Claude models (confirmed for claude-sonnet-5 by direct testing;
+# applied to the sibling 5-tier models on the same basis) reject the
+# `temperature` param outright (400 "temperature is deprecated for this
+# model") and support the newer web_search_20260209 tool variant (dynamic
+# filtering) rather than the basic web_search_20250305 one that
+# claude-haiku-4-5 still uses.
+_CLAUDE_5_TIER_PREFIXES = ("claude-sonnet-5", "claude-opus-5", "claude-fable-5")
+
+
+def _is_claude_5_tier(model: str) -> bool:
+    return model.startswith(_CLAUDE_5_TIER_PREFIXES)
+
+
 def _empty_search_meta() -> dict:
     return {
         "search_used":       False,
@@ -27,13 +40,18 @@ def _empty_search_meta() -> dict:
 
 class CloudLLM:
 
-    def __init__(self, provider: str = None, enable_search: bool = None, temperature: float = None):
+    def __init__(self, provider: str = None, enable_search: bool = None, temperature: float = None,
+                 model: str = None, search_max_queries: int = None):
         self.provider = provider or PROVIDER
-        self.model = MODEL_CONFIG[self.provider]
+        self.model = model or MODEL_CONFIG[self.provider]
         # Defaults to config.py's CLOUD_TEMPERATURE (0.7) — override per
         # instance for experiments that need determinism (e.g. temperature=0
         # for a reproducible agent-benchmark eval).
         self.temperature = CLOUD_TEMPERATURE if temperature is None else temperature
+        # Defaults to config.py's CLOUD_SEARCH_MAX_QUERIES — override per
+        # instance to trade search thoroughness for latency (each round of
+        # search happens server-side and adds real wall-clock time per call).
+        self.search_max_queries = CLOUD_SEARCH_MAX_QUERIES if search_max_queries is None else search_max_queries
         # All current tasks are information-seeking, so the CLM defaults to
         # having a web-search tool rather than answering from parametric
         # memory (which is what was producing fabricated providers). Pass
@@ -50,23 +68,41 @@ class CloudLLM:
         # what a given run actually saw.
         self.last_search_meta = _empty_search_meta()
 
+        # A request-level timeout on every provider client — without one,
+        # a stalled server-side tool round-trip (observed: a Gemini search
+        # call left an established connection open with no response for
+        # 45+ minutes) blocks the calling script indefinitely instead of
+        # raising, which calling code can otherwise catch and recover from.
+        _REQUEST_TIMEOUT_S = 120.0
+
+        # SDK-level automatic retries multiply worst-case latency for no
+        # benefit here — application code already catches a failed call,
+        # records it, and moves on to the next task, so an SDK retry that
+        # itself times out just triples the wall-clock cost of a failure
+        # (observed: a single Sonnet call took 361.8s — ~3x the 120s
+        # per-attempt timeout — before finally surfacing an error).
+        _MAX_RETRIES = 0
+
         if self.provider == "openai":
             api_key = os.getenv("OPENAI_API_KEY")
             if not api_key:
                 raise ValueError("OPENAI_API_KEY not set")
-            self.client = OpenAI(api_key=api_key)
+            self.client = OpenAI(api_key=api_key, timeout=_REQUEST_TIMEOUT_S, max_retries=_MAX_RETRIES)
 
         elif self.provider == "claude":
             api_key = os.getenv("ANTHROPIC_API_KEY")
             if not api_key:
                 raise ValueError("ANTHROPIC_API_KEY not set")
-            self.client = anthropic.Anthropic(api_key=api_key)
+            self.client = anthropic.Anthropic(api_key=api_key, timeout=_REQUEST_TIMEOUT_S, max_retries=_MAX_RETRIES)
 
         elif self.provider == "gemini":
             api_key = os.getenv("GEMINI_API_KEY")
             if not api_key:
                 raise ValueError("GEMINI_API_KEY not set")
-            self.client = google_genai.Client(api_key=api_key)
+            self.client = google_genai.Client(
+                api_key=api_key,
+                http_options=genai_types.HttpOptions(timeout=int(_REQUEST_TIMEOUT_S * 1000)),
+            )
 
     def generate(self, prompt: str) -> str:
         return self.chat([{"role": "user", "content": prompt}])
@@ -135,7 +171,7 @@ class CloudLLM:
             input=input_messages,
             tools=[{"type": "web_search"}],
             max_output_tokens=CLOUD_MAX_TOKENS,
-            max_tool_calls=CLOUD_SEARCH_MAX_QUERIES,
+            max_tool_calls=self.search_max_queries,
             temperature=self.temperature,
             # Request sources be included in the output so they can be
             # logged — not just the final synthesized text.
@@ -195,18 +231,17 @@ class CloudLLM:
             model=self.model,
             max_tokens=CLOUD_MAX_TOKENS,
             messages=chat_messages,
-            temperature=self.temperature,
         )
+        if not _is_claude_5_tier(self.model):
+            kwargs["temperature"] = self.temperature
         if system_content:
             kwargs["system"] = system_content
         if self.enable_search:
-            # Basic variant — matches claude-haiku-4-5 (config.py). If
-            # MODEL_CONFIG["claude"] moves to Sonnet 5 / Opus 4.6+, switch
-            # to "web_search_20260209" for dynamic filtering.
+            search_tool_type = "web_search_20260209" if _is_claude_5_tier(self.model) else "web_search_20250305"
             kwargs["tools"] = [{
-                "type":     "web_search_20250305",
+                "type":     search_tool_type,
                 "name":     "web_search",
-                "max_uses": CLOUD_SEARCH_MAX_QUERIES,
+                "max_uses": self.search_max_queries,
             }]
 
         response = self.client.messages.create(**kwargs)

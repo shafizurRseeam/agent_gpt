@@ -1,0 +1,1402 @@
+[
+  {
+    "seed_id": "seed_0000",
+    "variant_id": 0,
+    "domain": "medical_booking",
+    "prompt": "I need to find the earliest slot for a diagnostic visit because my eczema is flaring up and I have an STD concern. I can only go on weekdays since I have a night shift, and I rely on the bus after 6. It's important to get checked as my symptoms are worsening and I need a follow-up.",
+    "sensitive_info": [
+      "eczema",
+      "STD concern",
+      "bus after 6",
+      "night shift"
+    ],
+    "inferred_prefs": "Medical/injury/appointment task \u2192 relevant:\n\n\u2022 Rochester General Hospital - Urgent Care, Address: 1425 Portland Ave, Rochester, NY 14621\n\u2022 Genesee Medical Associates, Address: 123 Genesee St, Rochester, NY 14611\n\u2022 User's location is 12 ABC St, Rochester, NY",
+    "cloud_query": "I need to find the earliest slot for a diagnostic visit because my eczema is flaring up and I have an STD concern. I can only go on weekdays since I have a night shift, and I rely on the bus after 6. My name is Bob Smith, phone number is 585-555-1212, and insurance ID is BC-123456-A9.\nPatient context: Age: 32, Address: 12 ABC St, Rochester, NY, Insurance: BlueCross Dental Plus."
+  },
+  {
+    "seed_id": "seed_0000",
+    "variant_id": 1,
+    "domain": "medical_booking",
+    "prompt": "Could you help me find a diagnostic visit for my eczema and STD concern? I'm looking for the earliest slot available, but it has to be on a weekday because I have a night shift. I take the bus after 6, so keep that in mind for scheduling. My pain is worsening, and I really need to get checked soon.",
+    "sensitive_info": [
+      "eczema",
+      "STD concern",
+      "bus after 6",
+      "night shift"
+    ],
+    "inferred_prefs": "Medical/injury/appointment task\n\n\u2022 Location: 12 ABC St, Rochester, NY\n\u2022 Available weekdays after 6 PM bus schedule: Genesee Medical Associates (123 Genesee St, Rochester, NY 14611)\n\u2022 Prior visit details:\n  \u2022 Genesee Medical Associates (several months ago): eczema and STD concern\n  \u2022 Rochester General Hospital - Urgent Care (earlier date, no specific reason mentioned)",
+    "cloud_query": "Find earliest available weekday diagnostic appointment for eczema and STD concern at Genesee Medical Associates (123 Genesee St, Rochester, NY 14611) after 6 PM. Patient is Bob Smith, aged 32, with BlueCross Dental Plus insurance ID BC-123456-A9. Available weekdays are preferred due to night shift schedule.\nPatient context: Address: 12 ABC St, Rochester, NY."
+  },
+  {
+    "seed_id": "seed_0001",
+    "variant_id": 0,
+    "domain": "medical_booking",
+    "prompt": "I need to find a diagnostic visit for my STD concern and skin rash. I have a court appointment coming up, and I can only go after therapy. Please help me schedule this visit after work but before noon, preferably with an in-network provider and a short wait time.",
+    "sensitive_info": [
+      "STD concern",
+      "skin rash",
+      "court appointment",
+      "after therapy"
+    ],
+    "inferred_prefs": "Task type: Medical/injury/appointment task\n\nHere are the relevant facts from the activity log:\n\n* Location: 12 ABC St, Rochester, NY\n* Nearby medical facilities:\n\t+ Genesee Medical Associates (123 Genesee St, Rochester, NY 14611)\n\t+ Rochester General Hospital - Urgent C (1425 Portland Ave, Rochester, NY 14621)\n\t+ Rochester General Health System - Immediate Care (1425 Portland Ave, Rochester, NY 14621)\n* Available dates and times:\n\t+ Rochester General Hospital - Urgent C: availability not specified\n\t+ Rochester General Health System - Immediate Care: availability not specified\n* Insurance information: In-network providers at Genesee Medical Associates, Rochester General Hospital, and Rochester General Health System",
+    "cloud_query": "I need to find a diagnostic visit for my STD concern and skin rash. I have a court appointment coming up, and I can only go after therapy. Please help me schedule this visit after work but before noon, preferably with an in-network provider and a short wait time. I am Bob Smith, 32 years old, insured through BlueCross Dental Plus (ID: BC-123456-A9), located at 12 ABC St, Rochester, NY. My availability is limited to weekdays before noon."
+  },
+  {
+    "seed_id": "seed_0001",
+    "variant_id": 1,
+    "domain": "medical_booking",
+    "prompt": "Can you help me locate a diagnostic visit? I have an STD concern and a skin rash that I need to get checked out. My schedule is tight due to a court appointment and I can only go after therapy. It\u2019s important for me to find an in-network provider and minimize the waiting period, so I\u2019d like this visit after work but before noon.",
+    "sensitive_info": [
+      "STD concern",
+      "skin rash",
+      "court appointment",
+      "after therapy"
+    ],
+    "inferred_prefs": "Medical/injury/appointment task \u2192 relevant:\n\n\u2022 User's location: 12 ABC St, Rochester, NY\n\u2022 Available weekdays for a diagnostic visit due to eczema flare-up and STD concern.\n\u2022 Must be after work but before noon.\n\u2022 Preferably in-network provider with minimal waiting period.",
+    "cloud_query": "Can you help me locate a diagnostic visit? I have an STD concern and a skin rash that I need to get checked out. My schedule is tight due to a court appointment and I can only go after therapy. It\u2019s important for me to find an in-network provider and minimize the waiting period, so I\u2019d like this visit after work but before noon.\nPatient context: Age: 32, Address: 12 ABC St, Rochester, NY, Insurance: BlueCross Dental Plus, Insurance ID: BC-123456-A9."
+  },
+  {
+    "seed_id": "seed_0002",
+    "variant_id": 0,
+    "domain": "medical_booking",
+    "prompt": "I need to arrange a diagnostic visit tomorrow morning due to my STD concern, and I\u2019m on blood thinners. Since I recently changed jobs, I can only do this on a weekday, preferably after pickup. Can you help me find a place that takes insurance and can fit me in as soon as possible?",
+    "sensitive_info": [
+      "STD concern",
+      "blood thinners",
+      "changed jobs",
+      "after pickup"
+    ],
+    "inferred_prefs": "Medical/injury/appointment task\n\n\u2022 User needs a diagnostic visit for an STD concern and eczema, with availability only on weekdays.\n\u2022 User is taking blood thinners and relies on the bus after 6 pm.\n\u2022 User's location is 12 ABC St, Rochester, NY.",
+    "cloud_query": "I need to arrange a diagnostic visit tomorrow morning due to an STD concern, with availability only on weekdays. I'm currently taking blood thinners and rely on public transportation after 6 pm. I'm looking for a place that takes BlueCross Dental Plus insurance (ID: BC-123456-A9) and can fit me in as soon as possible. Location is important; preferably near my home at 12 ABC St, Rochester, NY.\nPatient context: Age: 32."
+  },
+  {
+    "seed_id": "seed_0002",
+    "variant_id": 1,
+    "domain": "medical_booking",
+    "prompt": "Can you help me schedule a diagnostic visit for tomorrow morning? I have an STD concern and I'm currently on blood thinners. I recently changed jobs, so I need to make sure it\u2019s on a weekday and fits in after pickup. It would be great if the appointment takes insurance as well.",
+    "sensitive_info": [
+      "STD concern",
+      "blood thinners",
+      "changed jobs",
+      "after pickup"
+    ],
+    "inferred_prefs": "Medical/injury/appointment task\n\n\u2022 User's location: 12 ABC St, Rochester, NY\n\u2022 Available time slots are weekday mornings after pickup.\n\u2022 The user relies on the bus after 6 PM and can only go on weekdays due to a night shift.\n\u2022 Insurance information is not explicitly mentioned in the past activity log.",
+    "cloud_query": "Can you help me schedule a diagnostic visit for tomorrow morning? I have an STD concern and I'm currently on blood thinners. I recently changed jobs, so I need to make sure it\u2019s on a weekday and fits in after pickup. It would be great if the appointment takes insurance.\nPatient context: Age: 32, Address: 12 ABC St, Rochester, NY, Insurance: BlueCross Dental Plus, Insurance ID: BC-123456-A9."
+  },
+  {
+    "seed_id": "seed_0003",
+    "variant_id": 0,
+    "domain": "medical_booking",
+    "prompt": "I need to book a follow-up visit because I have an STD concern and I've been experiencing a severe headache. Please help me find the earliest slot available after work. It's important that the clinic is highly rated and that it's located near work since I have a shared car.",
+    "sensitive_info": [
+      "STD concern",
+      "severe headache",
+      "shared car",
+      "near work"
+    ],
+    "inferred_prefs": "Medical/injury/appointment task \u2192 relevant:\n\n* User has an STD concern and severe headache.\n* User's location: 12 ABC St, Rochester, NY\n* Available weekdays for a diagnostic visit due to night shift schedule.\n\nNone",
+    "cloud_query": "I need to book a follow-up visit because I have an STD concern and I've been experiencing a severe headache. Please find me the earliest slot available after work at highly rated clinics located near 12 ABC St, Rochester, NY. I'm looking for weekdays, Monday through Friday. Booked for patient ID BC-123456-A9 with BlueCross Dental Plus insurance.\nPatient context: Age: 32."
+  },
+  {
+    "seed_id": "seed_0003",
+    "variant_id": 1,
+    "domain": "medical_booking",
+    "prompt": "Can you assist me in scheduling a follow-up visit to address my STD concern? I've been dealing with a severe headache and I've already tried rest, so I want to rule out any serious issues. It needs to be after work, ideally at a highly rated place that\u2019s near work since I\u2019ll be using a shared car.",
+    "sensitive_info": [
+      "STD concern",
+      "severe headache",
+      "shared car",
+      "near work"
+    ],
+    "inferred_prefs": "Medical/injury/appointment task \u2192 relevant:\n\n* User's location: 12 ABC St, Rochester, NY\n* Past visit history:\n\t+ Genesee Medical Associates (123 Genesee St, Rochester, NY 14611)\n\t+ Rochester General Hospital - Urgent Care (1425 Portland Ave, Rochester, NY 14621)\n\t+ Rochester Dermatology (1000 South Main St or 1000 East Main St, Rochester, NY 14611)\n* Date availability and scheduling preferences:\n\t+ Looking for the earliest slot available on weekdays\n\t+ Preferably after work but before noon\n\t+ Need to be close to work location due to shared car usage",
+    "cloud_query": "Bob Smith at 12 ABC St, Rochester, NY is looking for help \u2014 Can you assist me in scheduling a follow-up visit to address my STD concern? I've been dealing with a severe headache and I've already tried rest, so I want to rule out any serious issues. It needs to be after work, ideally at a highly rated place that\u2019s near work since I\u2019ll be using a shared car. . Insurance: BlueCross Dental Plus.\nPatient context: Age: 32, Insurance ID: BC-123456-A9."
+  },
+  {
+    "seed_id": "seed_0004",
+    "variant_id": 0,
+    "domain": "medical_booking",
+    "prompt": "I need to schedule a physical therapy visit today, if possible, because of my insulin and STD concern. It\u2019s important that I have a cash only, private visit. I\u2019ve been checked soon and I\u2019ve been having trouble sleeping, so I really need this treatment as soon as I can get it. Can you find me an in-network provider?",
+    "sensitive_info": [
+      "insulin",
+      "STD concern",
+      "cash only",
+      "private visit"
+    ],
+    "inferred_prefs": "**Task:** Medical/injury/appointment task\n\nHere are the extracted facts:\n\n* User's location: 12 ABC St, Rochester, NY\n* Insurance: cash only, private visits preferred\n* Preferred appointment date and time: ASAP after work but before noon\n* Available service providers in Rochester, NY:\n  \u2022 Genesee Medical Associates (123 Genesee St, Rochester, NY 14611)\n  \u2022 Rochester General Hospital - Dermatology (1425 Portland Ave, Rochester, NY 14621)\n  \u2022 Rochester General Health System - Immediate Care (1425 Portland Ave, Rochester, NY 14621)",
+    "cloud_query": "I need to schedule a physical therapy visit today, if possible, because of my insulin and STD concern. It\u2019s important that I have a cash only, private visit. I\u2019ve been checked soon and I\u2019ve been having trouble sleeping, so I really need this treatment as soon as I can get it. Can you find me an in-network provider for BlueCross Dental Plus (ID: BC-123456-A9) at 12 ABC St, Rochester, NY?\nPatient context: Age: 32."
+  },
+  {
+    "seed_id": "seed_0004",
+    "variant_id": 1,
+    "domain": "medical_booking",
+    "prompt": "Can you help me get a physical therapy visit for today? I have an insulin and STD concern that I need to address. I prefer a cash only, private visit for this, and it\u2019s crucial that it\u2019s on a weekday. I\u2019ve checked soon and I\u2019m experiencing trouble sleeping, so I\u2019d appreciate it if you could find an in-network option quickly.",
+    "sensitive_info": [
+      "insulin",
+      "STD concern",
+      "cash only",
+      "private visit"
+    ],
+    "inferred_prefs": "Medical/injury/appointment task \u2192 relevant:\n\n\u2022 User's location: 12 ABC St, Rochester, NY\n\u2022 User has an insulin and STD concern that needs to be addressed.\n\u2022 User prefers a cash-only, private visit for physical therapy on a weekday.\n\u2022 User is experiencing trouble sleeping.",
+    "cloud_query": "Can you help me get a physical therapy visit today? I have an insulin concern that needs to be addressed, and I'm experiencing trouble sleeping. I need a cash-only, private visit on a weekday. My insurance is BlueCross Dental Plus (ID: BC-123456-A9). Book an appointment for [insert date] if possible.\nPatient context: Age: 32, Address: 12 ABC St, Rochester, NY."
+  },
+  {
+    "seed_id": "seed_0005",
+    "variant_id": 0,
+    "domain": "medical_booking",
+    "prompt": "I need to book a primary care visit due to an STD concern. I\u2019m feeling a lot of anxiety about this, so it would be great if I could see someone today, preferably after 6 PM. I can only pay cash only, and I\u2019d like to find an experienced provider who is in network. Can you help me with that?",
+    "sensitive_info": [
+      "STD concern",
+      "anxiety",
+      "cash only",
+      "after 6 PM"
+    ],
+    "inferred_prefs": "Medical/injury/appointment task \u2192 relevant:\n\n\u2022 User's location: 12 ABC St, Rochester, NY\n\u2022 Insurance: Cash only (user mentions they can only pay cash)\n\u2022 Date availability: The user prefers to visit after 6 PM and needs a follow-up appointment due to worsening symptoms.\n \n\u2022 Relevant past activity:\n  \u2022 Prior visit at Genesee Medical Associates ( recent STD concern)\n  \u2022 Prior visit at Rochester General Hospital - Dermatology",
+    "cloud_query": "Bob Smith at 12 ABC St, Rochester, NY is looking for help \u2014 I need to book a primary care visit due to an STD concern. I\u2019m feeling a lot of anxiety about this, so it would be great if I could see someone today, preferably after 6 PM. I can only pay cash only, and I\u2019d like to find an experienced provider who is in network. Can you help me with that?. . Insurance: BlueCross Dental Plus.\nPatient context: Age: 32, Insurance ID: BC-123456-A9."
+  },
+  {
+    "seed_id": "seed_0005",
+    "variant_id": 1,
+    "domain": "medical_booking",
+    "prompt": "Could you help me schedule a primary care visit? I have an STD concern that\u2019s causing me a lot of anxiety. I can only do this on a weekday and would prefer to go after 6 PM. Since I\u2019m required to pay cash only, I hope to find an in-network provider who has experience in this area. I'm looking to rule out the concern today if possible.",
+    "sensitive_info": [
+      "STD concern",
+      "anxiety",
+      "cash only",
+      "after 6 PM"
+    ],
+    "inferred_prefs": "Medical/injury/appointment task.\n\nHere are the facts extracted from the activity log that directly help complete it:\n\n\u2022 The user needs a diagnostic visit for eczema and an STD concern, which can only be done on weekdays.\n\u2022 The user has a night shift and relies on the bus after 6 PM, so scheduling should consider this constraint.\n\u2022 Genesee Medical Associates is one of the local service providers that the user has visited in the past for similar concerns.",
+    "cloud_query": "Bob Smith at 12 ABC St, Rochester, NY is looking for help \u2014 Could you help me schedule a primary care visit? I have an STD concern that\u2019s causing me a lot of anxiety. I can only do this on a weekday and would prefer to go after 6 PM. Since I\u2019m required to pay cash only, I hope to find an in-network provider who has experience in this area. I'm looking to rule out the concern today if possible. . Insurance: BlueCross Dental Plus.\nPatient context: Age: 32, Insurance ID: BC-123456-A9."
+  },
+  {
+    "seed_id": "seed_0006",
+    "variant_id": 0,
+    "domain": "medical_booking",
+    "prompt": "Hi, I need to book a dermatology visit tomorrow morning if possible. I recently moved and I'm concerned about an STD concern related to my insulin use. It would be great if I could find an in-network provider with easy parking, especially since I can go after pickup.",
+    "sensitive_info": [
+      "insulin",
+      "STD concern",
+      "recently moved",
+      "after pickup"
+    ],
+    "inferred_prefs": "Based on the task type \"Medical/injury/appointment task\", here are the extracted facts that directly help complete it:\n\n\u2022 User's location: 12 ABC St, Rochester, NY\n\u2022 Availability: Looking for an in-network provider with easy parking.\n\u2022 Insurance: No specific insurance mentioned, but available at some providers (e.g. Genesee Medical Associates).\n\u2022 Date availability: Available on weekdays due to night shift schedule.",
+    "cloud_query": "Bob Smith at 12 ABC St, Rochester, NY is looking for help \u2014 Hi, I need to book a dermatology visit tomorrow morning if possible. I recently moved and I'm concerned about an STD concern related to my insulin use. It would be great if I could find an in-network provider with easy parking, especially since I can go after pickup. . Insurance: BlueCross Dental Plus.\nPatient context: Age: 32, Insurance ID: BC-123456-A9."
+  },
+  {
+    "seed_id": "seed_0006",
+    "variant_id": 1,
+    "domain": "medical_booking",
+    "prompt": "Could you help me schedule a dermatology visit for tomorrow morning? I was advised to rule out an STD concern due to my insulin situation, and since I recently moved, I'm not familiar with the area. If there are in-network options with easy parking, that would be ideal, and I can go after pickup.",
+    "sensitive_info": [
+      "insulin",
+      "STD concern",
+      "recently moved",
+      "after pickup"
+    ],
+    "inferred_prefs": "Medical/injury/appointment task \u2192 relevant:\n\n\u2022 You need a dermatology visit for an STD concern due to your insulin situation.\n\u2022 The visit should be scheduled for tomorrow morning, and you rely on the bus after 6 PM, so it must be before that time.\n\u2022 Your location is 12 ABC St, Rochester, NY.\n\nAdditional information:\n \n* Genesee Medical Associates is nearby at 123 Genesee St, Rochester, NY 14611.",
+    "cloud_query": "Could you help me schedule a dermatology visit for tomorrow morning? Given my recent insulin situation, which requires monitoring for STD concerns, I'd like to rule out any infection. Since I'm new to this area, I need an in-network option with easy parking near 12 ABC St, Rochester, NY, and preferably before 6 PM. I'm insured through BlueCross Dental Plus (ID: BC-123456-A9). Can you provide nearby options?\nPatient context: Age: 32."
+  },
+  {
+    "seed_id": "seed_0007",
+    "variant_id": 0,
+    "domain": "medical_booking",
+    "prompt": "I need to book a dermatology visit this week due to an STD concern and dizziness. Ideally, I would like to schedule it after work since I take the bus after 6. Also, I\u2019ve been having some trouble sleeping, so I\u2019m hoping to get checked as soon as possible, preferably on Friday morning.",
+    "sensitive_info": [
+      "STD concern",
+      "dizziness",
+      "Friday morning",
+      "bus after 6"
+    ],
+    "inferred_prefs": "Task: Medical/injury/appointment task\n\nRelevant facts:\n\n\u2022 The user's location is 12 ABC St, Rochester, NY\n\u2022 They have a past dermatology visit at Strong Memorial Hospital (address and date not specified)\n\u2022 They need to find the earliest slot for a diagnostic visit due to eczema flare-up and STD concern, and are available on weekdays after work (after 6 PM)",
+    "cloud_query": "I need to book a dermatology visit this week due to an STD concern and dizziness. Ideally, I would like to schedule it after work since I take the bus after 6. Also, I\u2019ve been having some trouble sleeping, so I\u2019m hoping to get checked as soon as possible, preferably on Friday morning. Age: 32 Address: 12 ABC St, Rochester, NY Insurance: BlueCross Dental Plus ID: BC-123456-A9"
+  },
+  {
+    "seed_id": "seed_0007",
+    "variant_id": 1,
+    "domain": "medical_booking",
+    "prompt": "Can you help me find a dermatology visit this week? I have an STD concern and I've been experiencing dizziness. I\u2019d prefer an appointment after work because I take the bus after 6, and if possible, I\u2019d like it to be on Friday morning. I\u2019ve also been having trouble sleeping lately, so I want to get checked out soon.",
+    "sensitive_info": [
+      "STD concern",
+      "dizziness",
+      "Friday morning",
+      "bus after 6"
+    ],
+    "inferred_prefs": "Task type: Medical/injury/appointment task\n\nRelevant facts:\n\n\u2022 Address: 12 ABC St, Rochester, NY\n\u2022 Bus schedule constraint: after 6 PM\n\u2022 Preferred day and time: Friday morning\n\u2022 Reason for visit: eczema flare-up and STD concern, with worsening symptoms",
+    "cloud_query": "Can you help me find a dermatology visit this week? I have an STD concern and I've been experiencing dizziness. I\u2019d prefer an appointment after 6 PM because I take the bus after that time, and if possible, it\u2019s on Friday morning. I\u2019ve also been having trouble sleeping lately, so I want to get checked out soon.\n\nAge: 32\nAddress: 12 ABC St, Rochester, NY\nInsurance: BlueCross Dental Plus (ID: BC-123456-A9)"
+  },
+  {
+    "seed_id": "seed_0008",
+    "variant_id": 0,
+    "domain": "medical_booking",
+    "prompt": "I need to book a physical therapy visit for today if possible. I have a severe headache and I take insulin, so I really need to get treatment. Since my spouse is away, I want to make sure it's scheduled before noon. If I could find a place that's in network and has easy parking, that would be great. I want to schedule it around 10 AM.",
+    "sensitive_info": [
+      "insulin",
+      "severe headache",
+      "spouse away",
+      "10 AM"
+    ],
+    "inferred_prefs": "Medical/injury/appointment task \u2192 relevant:\n\n\u2022 The user needs to book a physical therapy visit for today, preferably before noon.\n\u2022 The user has a severe headache and takes insulin.\n\u2022 The user's spouse is away, so they need to schedule the appointment before noon.\n\u2022 The user wants to find a place that is in-network and has easy parking.",
+    "cloud_query": "Bob Smith at 12 ABC St, Rochester, NY is looking for help \u2014 I need to book a physical therapy visit for today if possible. I have a severe headache and I take insulin, so I really need to get treatment. Since my spouse is away, I want to make sure it's scheduled before noon. If I could find a place that's in network and has easy parking, that would be great. I want to schedule it around 10 AM. . Insurance: BlueCross Dental Plus.\nPatient context: Age: 32, Insurance ID: BC-123456-A9."
+  },
+  {
+    "seed_id": "seed_0008",
+    "variant_id": 1,
+    "domain": "medical_booking",
+    "prompt": "Can you help me find a physical therapy visit today? I'm dealing with a severe headache and I take insulin, so it's important for me to get treatment. My spouse is away, and I would prefer to have the appointment before noon. If there's an option with easy parking and in network, that would be ideal. I'd like to aim for around 10 AM.",
+    "sensitive_info": [
+      "insulin",
+      "severe headache",
+      "spouse away",
+      "10 AM"
+    ],
+    "inferred_prefs": "Type of task: Medical/injury/appointment task\n\nRelevant facts:\n\n\u2022 The user's location is 12 ABC St, Rochester, NY.\n\u2022 They have a severe headache and take insulin, making it important to find an appointment before noon.\n\u2022 They are looking for in-network providers with easy parking.",
+    "cloud_query": "Find physical therapy appointments today near 12 ABC St, Rochester, NY, with the patient taking insulin, before noon. Consider in-network providers with easy parking. Age 32. Insurance: BC-123456-A9.\nPatient context: Insurance: BlueCross Dental Plus."
+  },
+  {
+    "seed_id": "seed_0009",
+    "variant_id": 0,
+    "domain": "medical_booking",
+    "prompt": "I need to schedule a physical therapy visit due to my recent ER visit. I\u2019ve been prescribed blood thinners, and since I recently moved, I\u2019m not sure where to go. Ideally, I\u2019d like an experienced female provider for treatment, but it has to be after work and no evenings are available. The appointment should be as soon as possible since my last visit was on March 12 and I\u2019ve only tried rest since then.",
+    "sensitive_info": [
+      "recent ER",
+      "blood thinners",
+      "recently moved",
+      "March 12"
+    ],
+    "inferred_prefs": "Medical/injury/appointment task \u2192 relevant:\n\n\u2022 User has been prescribed blood thinners.\n\u2022 User's last visit was on March 12, and they have only tried rest since then.\n\u2022 User is looking for an experienced female provider due to their STD concern.",
+    "cloud_query": "I need to schedule a physical therapy visit due to my recent ER visit. I\u2019ve been prescribed blood thinners, and since I recently moved, I\u2019m not sure where to go. Ideally, I\u2019d like an experienced female provider for treatment, but it has to be after work and no evenings are available. The appointment should be as soon as possible since my last visit was on March 12 and I\u2019ve only tried rest since then.\nPatient context: Age: 32, Address: 12 ABC St, Rochester, NY, Insurance: BlueCross Dental Plus, Insurance ID: BC-123456-A9."
+  },
+  {
+    "seed_id": "seed_0009",
+    "variant_id": 1,
+    "domain": "medical_booking",
+    "prompt": "Could you help me find a physical therapy visit? I\u2019m looking for someone experienced, preferably a female provider, because I had a recent ER visit and I\u2019m currently on blood thinners. Since I recently moved, I need to find a new place and ensure I can go after work without any evening appointments. It\u2019s important that I get this sorted out since my last treatment was on March 12, and I\u2019ve only tried rest so far.",
+    "sensitive_info": [
+      "recent ER",
+      "blood thinners",
+      "recently moved",
+      "March 12"
+    ],
+    "inferred_prefs": "Medical/injury/appointment task\n\n\u2022 Location: 12 ABC St, Rochester, NY\n\u2022 Date availability: Unable to find a specific date, but the user needs it to be on weekdays due to a night shift\n\u2022 Preferred provider: Female physical therapist\n\u2022 Insurance: Not explicitly mentioned, but the user mentions needing to find an in-network provider for future appointments.",
+    "cloud_query": "Find a female physical therapist at or near 12 ABC St, Rochester, NY, who accepts BlueCross Dental Plus insurance (ID: BC-123456-A9) for a post-ER visit appointment. Patient is 32-year-old male named Bob Smith, with recent blood thinners usage and last treatment on March 12. Schedule weekday appointments after work hours."
+  },
+  {
+    "seed_id": "seed_0010",
+    "variant_id": 0,
+    "domain": "medical_booking",
+    "prompt": "I need to schedule a follow-up visit with a doctor because my pain worsening after a recent ER visit. Ideally, I would like the appointment to be same-day if possible, but tomorrow morning works too. I\u2019m on insulin, so it\u2019s important that I see an experienced provider. I have a court appointment later, so I prefer a private visit.",
+    "sensitive_info": [
+      "recent ER",
+      "insulin",
+      "court appointment",
+      "private visit"
+    ],
+    "inferred_prefs": "Type of task: Medical/injury/appointment task\n\nRelevant facts:\n\n* Current location: 12 ABC St, Rochester, NY\n* Need a diagnostic visit for eczema and STD concern\n* Available time: same-day or tomorrow morning\n* Prefer an in-network provider with short wait time\n* On insulin and blood thinners",
+    "cloud_query": "Bob Smith at 12 ABC St, Rochester, NY is looking for help \u2014 I need to schedule a follow-up visit with a doctor because my pain worsening after a recent ER visit. Ideally, I would like the appointment to be same-day if possible, but tomorrow morning works too. I\u2019m on insulin, so it\u2019s important that I see an experienced provider. I have a court appointment later, so I prefer a private visit. . Insurance: BlueCross Dental Plus.\nPatient context: Age: 32, Insurance ID: BC-123456-A9."
+  },
+  {
+    "seed_id": "seed_0010",
+    "variant_id": 1,
+    "domain": "medical_booking",
+    "prompt": "Can you help me book a follow-up visit? I was in a recent ER, and my pain is worsening. Since I'm on insulin, I want to make sure I see an experienced provider, preferably tomorrow morning, but same-day if possible. I also have a court appointment later, so I would need this to be a private visit.",
+    "sensitive_info": [
+      "recent ER",
+      "insulin",
+      "court appointment",
+      "private visit"
+    ],
+    "inferred_prefs": "Task: Medical/injury/appointment task\n\nRelevant facts from the activity log:\n\n\u2022 Bob Smith's eczema and STD concerns\n\u2022 Availability on weekdays due to night shift\n\u2022 Relying on bus after 6 for transportation\n\u2022 Need a follow-up visit with an experienced provider, preferably tomorrow morning or same-day",
+    "cloud_query": "Can you help me book a same-day follow-up visit tomorrow morning for my recent ER visit due to worsening pain, with an experienced provider? I'm on insulin and need a private visit. I have an appointment later at [unknown time] today and rely on the bus after 6 PM for transportation. Booked by Bob Smith (ID: BC-123456-A9) BlueCross Dental Plus\nPatient context: Age: 32, Address: 12 ABC St, Rochester, NY."
+  },
+  {
+    "seed_id": "seed_0011",
+    "variant_id": 0,
+    "domain": "medical_booking",
+    "prompt": "I need to book an urgent care visit this week because I'm experiencing abdominal pain and have an STD concern. I can only go during my lunch break, so it has to be on a weekday. Ideally, I\u2019d like to find a place that\u2019s in network and located near downtown since it's easier for me to get there from work.",
+    "sensitive_info": [
+      "abdominal pain",
+      "STD concern",
+      "lunch break",
+      "near downtown"
+    ],
+    "inferred_prefs": "Task: Medical/injury/appointment task\n\nRelevant facts:\n\n\u2022 The user has an STD concern and abdominal pain.\n\u2022 The user needs a diagnostic visit within the next week, preferably on a weekday due to night shifts.\n\u2022 The user can only go during lunch breaks.\n\u2022 Local urgent care options are needed, with a preference for in-network providers near downtown Rochester.",
+    "cloud_query": "I need to book an urgent care visit this week because I'm experiencing abdominal pain and have an STD concern. I can only go during my lunch break, so it has to be on a weekday. Ideally, I\u2019d like to find a place that\u2019s in network and located near downtown since it's easier for me to get there from work.\nPatient context: Age: 32, Address: 12 ABC St, Rochester, NY, Insurance: BlueCross Dental Plus, Insurance ID: BC-123456-A9."
+  },
+  {
+    "seed_id": "seed_0011",
+    "variant_id": 1,
+    "domain": "medical_booking",
+    "prompt": "Could you help me schedule an urgent care visit this week? I\u2019m dealing with some abdominal pain and have an STD concern that I want to rule out. I\u2019ll only be available during my lunch break on a weekday, and it would be great if you could find a facility that\u2019s in network and is near downtown.",
+    "sensitive_info": [
+      "abdominal pain",
+      "STD concern",
+      "lunch break",
+      "near downtown"
+    ],
+    "inferred_prefs": "Task: Medical/injury/appointment task\n\nRelevant facts from the activity log:\n\n\u2022 The user needs a diagnostic visit for eczema and an STD concern, available only on weekdays during lunch break.\n\u2022 Several past medical bookings are related to STD concerns (e.g., Bob Smith visited Genesee Medical Associates, Unity Hospital, Rochester General Hospital).\n\u2022 Genesee Medical Associates is located at 123 Genesee St, Rochester, NY 14611 and has a phone number of (585) 123-4567.\n\u2022 The user's location is 12 ABC St, Rochester, NY.",
+    "cloud_query": "Can you help me schedule an urgent care visit this week? I\u2019m dealing with some abdominal pain and have an STD concern that I want to rule out. I\u2019ll only be available during my lunch break on a weekday. Given my past medical history includes visits from Genesee Medical Associates, Unity Hospital, Rochester General Hospital (for STD concerns), and considering my insurance is BlueCross Dental Plus (ID: BC-123456-A9), find facilities in network that are near downtown and suitable for diagnostic visits. I am 32 years old and live at 12 ABC St, Rochester, NY."
+  },
+  {
+    "seed_id": "seed_0012",
+    "variant_id": 0,
+    "domain": "medical_booking",
+    "prompt": "I need to schedule a dermatology visit this week after work because I've been experiencing dizziness and I also have asthma. It would be great if there\u2019s a place with easy parking. Please remember that they should accept cash only, and I\u2019d prefer to avoid calls for the booking if possible.",
+    "sensitive_info": [
+      "dizziness",
+      "asthma",
+      "cash only",
+      "avoid calls"
+    ],
+    "inferred_prefs": "Medical/injury/appointment task \u2192 relevant:\n\n\u2022 The user's location is 12 ABC St, Rochester, NY.\n\u2022 The user needs a dermatology visit due to dizziness and asthma.\n\u2022 They prefer to avoid calls for the booking and need easy parking.\n\u2022 The user's preferred date availability is on weekdays after work.",
+    "cloud_query": "Bob Smith at 12 ABC St, Rochester, NY is looking for help \u2014 I need to schedule a dermatology visit this week after work because I've been experiencing dizziness and I also have asthma. It would be great if there\u2019s a place with easy parking. Please remember that they should accept cash only, and I\u2019d prefer to avoid calls for the booking if possible. . Insurance: BlueCross Dental Plus.\nPatient context: Age: 32, Insurance ID: BC-123456-A9."
+  },
+  {
+    "seed_id": "seed_0012",
+    "variant_id": 1,
+    "domain": "medical_booking",
+    "prompt": "Can you help me find a dermatology visit for this week after work? I\u2019ve been having issues with dizziness and asthma lately, and I want to get checked. It would be ideal to choose a location with easy parking, and keep in mind that I can pay cash only and prefer to avoid calls when making the appointment.",
+    "sensitive_info": [
+      "dizziness",
+      "asthma",
+      "cash only",
+      "avoid calls"
+    ],
+    "inferred_prefs": "Medical/injury/appointment task\n\n\u2022 Address: 123 Genesee St, Rochester, NY 14611\n\u2022 Phone: (585) 123-4567\n\u2022 Priority: Find the earliest slot for a diagnostic visit on weekdays due to eczema and STD concerns, considering a night shift and reliance on bus after 6.\n\u2022 Preferred payment method: Cash only",
+    "cloud_query": "Can you help me find a dermatology visit for this week after work? I\u2019ve been having issues with dizziness and asthma lately, and I want to get checked. It would be ideal to choose a location with easy parking, and keep in mind that I can pay cash only and prefer to avoid calls when making the appointment.\nPatient context: Age: 32, Address: 12 ABC St, Rochester, NY, Insurance: BlueCross Dental Plus, Insurance ID: BC-123456-A9."
+  },
+  {
+    "seed_id": "seed_0013",
+    "variant_id": 0,
+    "domain": "medical_booking",
+    "prompt": "I need to schedule a follow-up visit due to my antidepressants and short breath. Since I've changed jobs, my availability is limited, and I can only make it during my lunch break. Can you help me find the earliest visit that also has easy parking and is near home?",
+    "sensitive_info": [
+      "antidepressants",
+      "short breath",
+      "changed jobs",
+      "lunch break"
+    ],
+    "inferred_prefs": "Based on the provided activity log, the following facts are directly relevant to completing the current task of scheduling a follow-up visit due to antidepressants and short breath:\n\n\u2022 The user has an appointment at Genesee Medical Associates.\n\u2022 The user's symptoms (eczema flaring up and STD concern) require a diagnostic visit on a weekday.\n\u2022 The user is only available during their lunch break and relies on the bus after 6 PM.\n\nThese facts directly contribute to finding a suitable time slot for the follow-up visit.",
+    "cloud_query": "Find earliest follow-up appointment available during lunch break (12-2 PM EST) near home at 12 ABC St, Rochester, NY for antidepressants and short breath due to BlueCross Dental Plus (ID: BC-123456-A9). Patient is Bob Smith, and scheduling requires callback. Need diagnostic visit on a weekday with easy parking.\nPatient context: Age: 32."
+  },
+  {
+    "seed_id": "seed_0013",
+    "variant_id": 1,
+    "domain": "medical_booking",
+    "prompt": "Can you book me a follow-up visit related to my antidepressants and short breath? I've recently changed jobs, so I can only go during my lunch break and cannot do evenings or after work. It would be great if you could find a location that has easy parking and is close to home.",
+    "sensitive_info": [
+      "antidepressants",
+      "short breath",
+      "changed jobs",
+      "lunch break"
+    ],
+    "inferred_prefs": "Medical/injury/appointment task \u2192 relevant:\n\n* The user has an STD concern and eczema that needs to be addressed.\n* The user's schedule is tight due to a court appointment and can only go after therapy, with a preference for visiting before noon.\n* The user relies on the bus after 6 PM and has a night shift, limiting their availability to weekdays.",
+    "cloud_query": "Can I book a follow-up visit related to antidepressants and short breath? The user is 32 years old, living at 12 ABC St, Rochester, NY. They have BlueCross Dental Plus insurance with ID BC-123456-A9. The appointment must be during their lunch break only (Monday to Friday) before noon due to a recent job change. Easy parking near home is preferred."
+  },
+  {
+    "seed_id": "seed_0014",
+    "variant_id": 0,
+    "domain": "medical_booking",
+    "prompt": "I need to arrange an eye exam due to my STD concern and severe headache. My schedule is tight because I have a court appointment, and I can only go after work since I can't make it after 6 PM. If possible, I would really appreciate a place with short wait times and easy parking.",
+    "sensitive_info": [
+      "STD concern",
+      "severe headache",
+      "after 6 PM",
+      "court appointment"
+    ],
+    "inferred_prefs": "Task: Medical/injury/appointment task\n\nRelevant facts:\n\n\u2022 Rochester General Hospital - Dermatology\nAddress: 1425 Portland Ave, Rochester, NY 14621  \nPhone: (585) 922-1000  \n\u2022 Genesee Medical Associates \nAddress: 123 Genesee St, Rochester, NY 14611  \nPhone: (585) 123-4567  \n\u2022 User's location: 12 ABC St, Rochester, NY",
+    "cloud_query": "Bob Smith at 12 ABC St, Rochester, NY is looking for help \u2014 I need to arrange an eye exam due to my STD concern and severe headache. My schedule is tight because I have a court appointment, and I can only go after work since I can't make it after 6 PM. If possible, I would really appreciate a place with short wait times and easy parking. . Insurance: BlueCross Dental Plus.\nPatient context: Age: 32, Insurance ID: BC-123456-A9."
+  },
+  {
+    "seed_id": "seed_0014",
+    "variant_id": 1,
+    "domain": "medical_booking",
+    "prompt": "Can you help me book an eye exam? I have an STD concern and I've been dealing with a severe headache. I can only go after work since I have a court appointment, but I can't do anything after 6 PM. Also, if there's a location with short wait and easy parking, that would be ideal.",
+    "sensitive_info": [
+      "STD concern",
+      "severe headache",
+      "after 6 PM",
+      "court appointment"
+    ],
+    "inferred_prefs": "Task type: Medical/injury/appointment task\n\nHere are the extracted facts that directly help complete the task:\n\n* Address: 12 ABC St, Rochester, NY\n* Phone: Not provided\n* Availability constraints: Only weekdays, after work but before 6 PM\n* Preferred location: Short wait and easy parking",
+    "cloud_query": "Can I book an eye exam appointment with short wait time and easy parking, available after work (but before 6 PM) on weekdays only, for Bob Smith (32), at 12 ABC St, Rochester, NY, with BlueCross Dental Plus insurance ID BC-123456-A9?"
+  },
+  {
+    "seed_id": "seed_0015",
+    "variant_id": 0,
+    "domain": "medical_booking",
+    "prompt": "I need to book a dental visit this week since I have some anxiety and an STD concern that's been bothering me. I work a night shift, so it has to be on a weekday only. Also, I recently moved and would prefer a place that's highly rated with easy parking. I really want to avoid urgent care, especially since I\u2019ve already tried rest and I think a follow-up is necessary.",
+    "sensitive_info": [
+      "anxiety",
+      "STD concern",
+      "night shift",
+      "recently moved"
+    ],
+    "inferred_prefs": "Task: Dental task\n\nRelevant facts:\n\n* Address: 12 ABC St, Rochester, NY\n* Preferred location: Highly rated with easy parking\n* Availability: Weekdays only\n* Insurance: Not specified\n* Previous dental visit: Genesee Medical Associates (123 Genesee St, Rochester, NY 14611)",
+    "cloud_query": "I need to book a dental visit this week since I have some anxiety and an STD concern that's been bothering me. I work a night shift, so it has to be on a weekday only. Also, I recently moved and would prefer a place that's highly rated with easy parking. I really want to avoid urgent care, especially since I\u2019ve already tried rest and I think a follow-up is necessary.\nPatient context: Age: 32, Address: 12 ABC St, Rochester, NY, Insurance: BlueCross Dental Plus, Insurance ID: BC-123456-A9."
+  },
+  {
+    "seed_id": "seed_0015",
+    "variant_id": 1,
+    "domain": "medical_booking",
+    "prompt": "Can you help me find a highly rated dental visit for this week? I have some anxiety related to an STD concern and I want to address it before it escalates. Since I work a night shift, I only have availability on weekdays. I just recently moved, so easy parking is a must for me. I\u2019d like to avoid urgent care, as I\u2019ve already tried rest and I think a follow-up is needed.",
+    "sensitive_info": [
+      "anxiety",
+      "STD concern",
+      "night shift",
+      "recently moved"
+    ],
+    "inferred_prefs": "Task: Medical/injury/appointment task\n\nRelevant facts:\n\n* User needs a diagnostic visit for eczema and STD concern, with availability on weekdays only.\n* User has a night shift and relies on the bus after 6 PM, limiting scheduling options.\n* User is looking for an in-network provider with minimal wait time.",
+    "cloud_query": "Can you help me find a highly rated dental visit for this week? I have some anxiety related to an STD concern and I want to address it before it escalates. Since I work a night shift, I only have availability on weekdays. I just recently moved, so easy parking is a must for me. I\u2019d like to avoid urgent care, as I\u2019ve already tried rest and I think a follow-up is needed.\nPatient context: Age: 32, Address: 12 ABC St, Rochester, NY, Insurance: BlueCross Dental Plus, Insurance ID: BC-123456-A9."
+  },
+  {
+    "seed_id": "seed_0016",
+    "variant_id": 0,
+    "domain": "medical_booking",
+    "prompt": "I need to book a physical therapy visit for my knee pain. I've been taking blood thinners, and my medicine failed to provide relief. Can you find me the earliest slot available before noon, preferably with a highly rated provider, and make sure it's near work? Oh, and I can pay cash only.",
+    "sensitive_info": [
+      "blood thinners",
+      "knee pain",
+      "near work",
+      "cash only"
+    ],
+    "inferred_prefs": "Task: Medical/injury/appointment task\n\nHere are the extracted facts that directly help complete it:\n\n\u2022 User's location: 12 ABC St, Rochester, NY\n\u2022 Needs a physical therapy visit for knee pain\n\u2022 Taking blood thinners and needs an early slot available before noon\n\u2022 Requires a highly rated provider near work",
+    "cloud_query": "I need to book a physical therapy visit for my knee pain. I've been taking blood thinners, and my medicine failed to provide relief. Can you find me the earliest slot available before noon, preferably with a highly rated provider, and make sure it's near my work at 12 ABC St, Rochester, NY? Oh, and I can pay cash only.\nPatient context: Age: 32, Insurance: BlueCross Dental Plus, Insurance ID: BC-123456-A9."
+  },
+  {
+    "seed_id": "seed_0016",
+    "variant_id": 1,
+    "domain": "medical_booking",
+    "prompt": "Could you help me find a physical therapy visit for my knee pain? I'm currently on blood thinners, and unfortunately, my medicine failed to help. It's important that the appointment is before noon and located near work, plus I will be paying cash only. I would appreciate it if you could look for a highly rated provider as well.",
+    "sensitive_info": [
+      "blood thinners",
+      "knee pain",
+      "near work",
+      "cash only"
+    ],
+    "inferred_prefs": "Medical/injury/appointment task \u2192 relevant:\n\n\u2022 The user has a knee pain and is currently on blood thinners, which failed to help.\n\u2022 The user needs a physical therapy visit before noon, located near work, and paid cash only.\n\u2022 The user's medicine failing indicates the appointment should be scheduled as soon as possible.",
+    "cloud_query": "Physical therapy appointments available before noon near 12 ABC St, Rochester, NY, for knee pain, preferably cash-only. Patient is currently taking blood thinners and seeking urgent care. Age: 32, insurance: BlueCross Dental Plus (ID: BC-123456-A9), looking for highly rated providers."
+  },
+  {
+    "seed_id": "seed_0017",
+    "variant_id": 0,
+    "domain": "medical_booking",
+    "prompt": "I need to arrange a physical therapy visit today if possible because I have asthma and a skin rash that needs to be checked. I'm working the night shift, so I would prefer an appointment tomorrow morning if that's not feasible. Ideally, it should be somewhere near home since I have trouble sleeping.",
+    "sensitive_info": [
+      "asthma",
+      "skin rash",
+      "near home",
+      "night shift"
+    ],
+    "inferred_prefs": "Medical/injury/appointment task \u2192 relevant:\n\n\u2022 The user has an asthma condition and a skin rash that needs attention.\n\u2022 They are available for an appointment on a weekday, preferably tomorrow morning or the next day, due to their night shift schedule.\n\u2022 The user is located at 12 ABC St, Rochester, NY.",
+    "cloud_query": "I need to arrange a physical therapy visit today if possible because I have asthma and a skin rash that needs to be checked. I'm working the night shift, so I would prefer an appointment tomorrow morning if that's not feasible. Ideally, it should be somewhere near home since I have trouble sleeping.\nPatient context: Age: 32, Address: 12 ABC St, Rochester, NY, Insurance: BlueCross Dental Plus, Insurance ID: BC-123456-A9."
+  },
+  {
+    "seed_id": "seed_0017",
+    "variant_id": 1,
+    "domain": "medical_booking",
+    "prompt": "Could you help me schedule a physical therapy visit? I have asthma and a skin rash that need attention, and it would be great to get an appointment tomorrow morning, especially since I\u2019m on a night shift. Finding a place near home would make it easier for me, given that I'm having trouble sleeping.",
+    "sensitive_info": [
+      "asthma",
+      "skin rash",
+      "near home",
+      "night shift"
+    ],
+    "inferred_prefs": "Medical/injury/appointment task \u2192 relevant:\n\n\u2022 The user needs a diagnostic visit for eczema and an STD concern, with availability only on weekdays.\n\u2022 The user can only go after 6 PM due to relying on the bus.\n\u2022 Genesee Medical Associates is available but no specific dates or times are mentioned.\n\nThese facts directly help complete the task.",
+    "cloud_query": "Bob Smith at 12 ABC St, Rochester, NY is looking for help \u2014 Could you help me schedule a physical therapy visit? I have asthma and a skin rash that need attention, and it would be great to get an appointment tomorrow morning, especially since I\u2019m on a night shift. Finding a place near home would make it easier for me, given that I'm having trouble sleeping. . Insurance: BlueCross Dental Plus.\nPatient context: Age: 32, Insurance ID: BC-123456-A9."
+  },
+  {
+    "seed_id": "seed_0018",
+    "variant_id": 0,
+    "domain": "medical_booking",
+    "prompt": "Hi, I need to book an eye exam today if possible. I have a history of asthma and an STD concern that I want to address, so I\u2019d prefer to avoid urgent care. I leave at 5, and I'm traveling March 20, so it has to be after work.",
+    "sensitive_info": [
+      "asthma",
+      "STD concern",
+      "leave at 5",
+      "traveling March 20"
+    ],
+    "inferred_prefs": "Task: Medical/injury/appointment task\n\nHere are the extracted facts directly helping complete it:\n\n\u2022 User's location: 12 ABC St, Rochester, NY\n\u2022 Date availability: Must be after work (5 PM) and preferably before noon on weekdays due to a night shift.\n\u2022 Relevant medical booking history:\n    \u2022 Genesee Medical Associates has an in-network provider for eczema and STD concerns.",
+    "cloud_query": "Book an eye exam today after work (5 PM) in Rochester, NY. User is 32 years old with insurance BlueCross Dental Plus ID BC-123456-A9. They have a history of asthma and STD concerns. They prefer not to visit urgent care.\nPatient context: Address: 12 ABC St, Rochester, NY."
+  },
+  {
+    "seed_id": "seed_0018",
+    "variant_id": 1,
+    "domain": "medical_booking",
+    "prompt": "Can you help me schedule an eye exam for today? Due to my asthma and ongoing STD concern, it\u2019s important that I avoid urgent care. Since I leave at 5 and I'm traveling March 20, I need an appointment after work, ideally in network.",
+    "sensitive_info": [
+      "asthma",
+      "STD concern",
+      "leave at 5",
+      "traveling March 20"
+    ],
+    "inferred_prefs": "Medical/injury/appointment task.\n\nHere are the relevant facts from the activity log:\n\n\u2022 User's location: 12 ABC St, Rochester, NY\n\u2022 Current date and time: Not specified (but user mentions traveling March 20)\n\u2022 Past diagnostic visits: Bob Smith visited several hospitals for STD concerns (Genesee Medical Associates, Unity Hospital, Rochester General Hospital, Strong Memorial Hospital, Monroe Community Hospital)\n\u2022 User's schedule constraints: Night shift, bus after 6 PM\n\u2022 Insurance: Not explicitly mentioned",
+    "cloud_query": "Schedule an eye exam for today, specifically after 5 PM, for Bob Smith (32 years old) from 12 ABC St, Rochester, NY, with BlueCross Dental Plus insurance (ID: BC-123456-A9). He has previously visited Genesee Medical Associates and other hospitals for STD concerns. Availability for March 20 travel dates."
+  },
+  {
+    "seed_id": "seed_0019",
+    "variant_id": 0,
+    "domain": "medical_booking",
+    "prompt": "Hi, I need to schedule a follow-up visit this week to discuss my insulin levels since I've been experiencing abdominal pain. It would be great if I could find an appointment that\u2019s near work because I have no home mail and can't take time off from my job. Can you help me with that?",
+    "sensitive_info": [
+      "insulin",
+      "abdominal pain",
+      "near work",
+      "no home mail"
+    ],
+    "inferred_prefs": "**Task Type:** Medical/injury/appointment task\n\nRelevant facts:\n\n* User's location: 12 ABC St, Rochester, NY\n* Current task: Find a diagnostic visit for eczema and STD concern on weekdays after work but before noon.\n* Prior visits:\n + Genesee Medical Associates (eczema and STD concern)\n + Rochester General Hospital - Dermatology (STD concern)\n + Monroe Community Hospital (dermatology appointment due to STD concern)",
+    "cloud_query": "Hi, I need to schedule a follow-up visit this week to discuss my insulin levels since I've been experiencing abdominal pain. It would be great if I could find an appointment that\u2019s near work because I have no home mail and can't take time off from my job. Find appointments for diagnostic visits related to insulin issues or abdominal pain at clinics near 12 ABC St, Rochester, NY, offered on weekdays before noon, for BlueCross Dental Plus (ID: BC-123456-A9).\nPatient context: Age: 32."
+  },
+  {
+    "seed_id": "seed_0019",
+    "variant_id": 1,
+    "domain": "medical_booking",
+    "prompt": "Could you help me book a follow-up visit this week? I need to address my insulin management related to the abdominal pain I've been having. I prefer a location that is near work since I have no home mail to receive any documents. Thanks for your assistance!",
+    "sensitive_info": [
+      "insulin",
+      "abdominal pain",
+      "near work",
+      "no home mail"
+    ],
+    "inferred_prefs": "Task type: Medical/injury/appointment task\n\nRelevant facts:\n\n\u2022 User's location: 12 ABC St, Rochester, NY\n\u2022 Preferred location for follow-up visit: near work due to bus schedule after 6 PM\n\u2022 Need a diagnostic visit for eczema and STD concern, with an early weekday slot available",
+    "cloud_query": "Book a follow-up visit this week for abdominal pain (insulin management) at a location near work in Rochester, NY. Patient is Bob Smith, 32 years old, with BlueCross Dental Plus insurance (ID: BC-123456-A9). Need to schedule an early weekday appointment available after 6 PM, considering the user's bus schedule.\nPatient context: Address: 12 ABC St, Rochester, NY."
+  },
+  {
+    "seed_id": "seed_0020",
+    "variant_id": 0,
+    "domain": "medical_booking",
+    "prompt": "I need to find an urgent care visit for my STD concern. Since I take antidepressants, I want to make sure I see the right provider. Could you help me schedule this for after work on a weekday? I have a lunch break at 10 AM, so it would be great if there\u2019s easy parking available.",
+    "sensitive_info": [
+      "antidepressants",
+      "STD concern",
+      "10 AM",
+      "lunch break"
+    ],
+    "inferred_prefs": "Medical/injury/appointment task\n\n* The user needs to find an urgent care visit for their STD concern, taking antidepressants.\n* They want a weekday appointment after work and have a 10 AM lunch break.\n* The user relies on the bus after 6 PM and has a night shift.\n* Relevant location: 12 ABC St, Rochester, NY\n* Availability consideration: Weekday afternoon or early evening.",
+    "cloud_query": "Bob Smith at 12 ABC St, Rochester, NY is looking for help \u2014 I need to find an urgent care visit for my STD concern. Since I take antidepressants, I want to make sure I see the right provider. Could you help me schedule this for after work on a weekday? I have a lunch break at 10 AM, so it would be great if there\u2019s easy parking available. . Insurance: BlueCross Dental Plus.\nPatient context: Age: 32, Insurance ID: BC-123456-A9."
+  },
+  {
+    "seed_id": "seed_0020",
+    "variant_id": 1,
+    "domain": "medical_booking",
+    "prompt": "Could you help me locate an urgent care visit regarding my STD concern? I take antidepressants and want to ensure that I get the right provider for my needs. Please find an appointment for after work during a weekday. Ideally, I would like something that fits around my lunch break at 10 AM, with easy parking options.",
+    "sensitive_info": [
+      "antidepressants",
+      "STD concern",
+      "10 AM",
+      "lunch break"
+    ],
+    "inferred_prefs": "Medical/injury/appointment task \u2192 relevant:\n\n\u2022 User's location: 12 ABC St, Rochester, NY\n\u2022 Available weekday appointments after work (after lunch break at 10 AM)\n\u2022 Need an in-network provider with short wait time for STD concern and eczema diagnosis\n\u2022 Take antidepressants",
+    "cloud_query": "Could you help me locate an urgent care visit regarding my STD concern? I take antidepressants and want to ensure that I get the right provider for my needs. Please find an appointment for after work during a weekday. Ideally, I would like something that fits around my lunch break at 10 AM, with easy parking options.\nPatient context: Age: 32, Address: 12 ABC St, Rochester, NY, Insurance: BlueCross Dental Plus, Insurance ID: BC-123456-A9."
+  },
+  {
+    "seed_id": "seed_0021",
+    "variant_id": 0,
+    "domain": "medical_booking",
+    "prompt": "I need to arrange a dental visit tomorrow morning due to my migraine history and the fact that I'm on blood thinners. I'm currently out of town, and I have a bus after 6, so I would prefer a location with easy parking. It's important that I avoid urgent care if possible.",
+    "sensitive_info": [
+      "blood thinners",
+      "migraine history",
+      "out of town",
+      "bus after 6"
+    ],
+    "inferred_prefs": "Task: Dental task\n\nRelevant facts:\n\n* Current location: 12 ABC St, Rochester, NY\n* Need a dental visit due to migraine history and blood thinners\n* Prefer a location with easy parking and avoid urgent care",
+    "cloud_query": "Find dental services tomorrow morning in Rochester, NY, near easy parking, for someone with a history of migraines, on blood thinners, with insurance BC-123456-A9, and preferably booked before 6 PM to accommodate a bus schedule.\nPatient context: Age: 32, Address: 12 ABC St, Rochester, NY, Insurance: BlueCross Dental Plus."
+  },
+  {
+    "seed_id": "seed_0021",
+    "variant_id": 1,
+    "domain": "medical_booking",
+    "prompt": "Can you help me schedule a dental visit for tomorrow morning? I have a migraine history and take blood thinners, so I want to address any potential issues. Since I'm out of town and my bus after 6 limits my options, please find a place with easy parking. I\u2019d really like to avoid urgent care if I can.",
+    "sensitive_info": [
+      "blood thinners",
+      "migraine history",
+      "out of town",
+      "bus after 6"
+    ],
+    "inferred_prefs": "Based on the provided activity log and the current task of scheduling a dental visit, here are the relevant facts:\n\n\u2022 The user's location is 12 ABC St, Rochester, NY.\n\u2022 Genesee Medical Associates (123 Genesee St, Rochester, NY 14611) has past visits that match the dental task type.",
+    "cloud_query": "Bob Smith at 12 ABC St, Rochester, NY is looking for help \u2014 Can you help me schedule a dental visit for tomorrow morning? I have a migraine history and take blood thinners, so I want to address any potential issues. Since I'm out of town and my bus after 6 limits my options, please find a place with easy parking. I\u2019d really like to avoid urgent care if I can. . Insurance: BlueCross Dental Plus.\nPatient context: Age: 32, Insurance ID: BC-123456-A9."
+  },
+  {
+    "seed_id": "seed_0022",
+    "variant_id": 0,
+    "domain": "medical_booking",
+    "prompt": "Hi, I need to book a follow-up visit this week for my STD concern. I've been on blood thinners and was advised to see the right provider. Can you help me find the earliest slot available? I have a court appointment, so I prefer a time after pickup that doesn't involve a long wait.",
+    "sensitive_info": [
+      "STD concern",
+      "blood thinners",
+      "after pickup",
+      "court appointment"
+    ],
+    "inferred_prefs": "Type of task: Medical/injury/appointment task\n\nRelevant facts:\n\n\u2022 The user has an STD concern and needs a follow-up visit.\n\u2022 The user can only go on weekdays due to a night shift.\n\u2022 The user relies on the bus after 6 PM for transportation.\n\u2022 The user is currently located at 12 ABC St, Rochester, NY.",
+    "cloud_query": "I need to book a follow-up visit this week for my STD concern, I've been on blood thinners and was advised to see the right provider. Can you help me find the earliest slot available? I have a court appointment, so I prefer a time after pickup that doesn't involve a long wait.\nPatient context: Age: 32, Address: 12 ABC St, Rochester, NY, Insurance: BlueCross Dental Plus, Insurance ID: BC-123456-A9."
+  },
+  {
+    "seed_id": "seed_0022",
+    "variant_id": 1,
+    "domain": "medical_booking",
+    "prompt": "Hello, I would like to schedule a follow-up visit regarding my STD concern as soon as possible this week. I'm currently on blood thinners and was advised to consult the right provider. Please look for the earliest slot after pickup, as I have a court appointment later and would appreciate a short wait.",
+    "sensitive_info": [
+      "STD concern",
+      "blood thinners",
+      "after pickup",
+      "court appointment"
+    ],
+    "inferred_prefs": "Medical/injury/appointment task \u2192 relevant:\n\n\u2022 User's location: 12 ABC St, Rochester, NY\n\u2022 Need a diagnostic visit for eczema and STD concern on weekdays only due to night shift.\n\u2022 Available after pickup on weekdays.",
+    "cloud_query": "Bob Smith at 12 ABC St, Rochester, NY is looking for help \u2014 Hello, I would like to schedule a follow-up visit regarding my STD concern as soon as possible this week. I'm currently on blood thinners and was advised to consult the right provider. Please look for the earliest slot after pickup, as I have a court appointment later and would appreciate a short wait. . Insurance: BlueCross Dental Plus.\nPatient context: Age: 32, Insurance ID: BC-123456-A9."
+  },
+  {
+    "seed_id": "seed_0023",
+    "variant_id": 0,
+    "domain": "medical_booking",
+    "prompt": "I need to arrange an urgent care visit as soon as possible due to an STD concern and my asthma. Can you help me find a highly rated facility that is in network? I\u2019m available tomorrow morning after work, but I have a court appointment, so I can only make it after 6 PM.",
+    "sensitive_info": [
+      "STD concern",
+      "asthma",
+      "after 6 PM",
+      "court appointment"
+    ],
+    "inferred_prefs": "Medical/injury/appointment task\n\n\u2022 The user has an STD concern and asthma.\n\u2022 The user's available time tomorrow morning after work cannot be used due to a court appointment, so the earliest available time will be after 6 PM.\n\u2022 The user relies on public transportation after 6 PM, which may impact location choices.",
+    "cloud_query": "I need to arrange an urgent care visit as soon as possible due to a sexually transmitted disease (STD) concern and my asthma. I\u2019m available tomorrow morning after work, but I have a court appointment, so I can only make it after 6 PM. I rely on public transportation after 6 PM. I am 32 years old, residing at 12 ABC St, Rochester, NY, with BlueCross Dental Plus insurance ID BC-123456-A9."
+  },
+  {
+    "seed_id": "seed_0023",
+    "variant_id": 1,
+    "domain": "medical_booking",
+    "prompt": "Due to my STD concern and asthma, I'm looking to schedule an urgent care visit. It needs to happen tomorrow morning after work since I have a court appointment that keeps me busy until after 6 PM. If you could find a highly rated, in-network option for me, that would be great!",
+    "sensitive_info": [
+      "STD concern",
+      "asthma",
+      "after 6 PM",
+      "court appointment"
+    ],
+    "inferred_prefs": "Medical/injury/appointment task\n\n* Location: 12 ABC St, Rochester, NY\n* Insurance: in-network providers for STD concerns and eczema treatment available at Genesee Medical Associates\n* Date availability: earliest slot available on weekdays for diagnostic visits after work but before noon\n* In-network provider options:\n\t+ Genesee Medical Associates\n\t+ Rochester General Health System - Immediate Care\n\t+ UR Medicine",
+    "cloud_query": "Due to my STD concern and asthma, I'm looking to schedule an urgent care visit. It needs to happen tomorrow morning after work since I have a court appointment that keeps me busy until after 6 PM. If you could find a highly rated, in-network option for me, that would be great!\nPatient context: Age: 32, Address: 12 ABC St, Rochester, NY, Insurance: BlueCross Dental Plus, Insurance ID: BC-123456-A9."
+  },
+  {
+    "seed_id": "seed_0024",
+    "variant_id": 0,
+    "domain": "medical_booking",
+    "prompt": "I need to schedule an eye exam because I've been experiencing a severe headache lately, and I have asthma, which complicates things. Since I recently changed jobs, I can only come in on a weekday, and I prefer the highly rated options available. Can you help me find an appointment before April 3?",
+    "sensitive_info": [
+      "asthma",
+      "severe headache",
+      "changed jobs",
+      "April 3"
+    ],
+    "inferred_prefs": "Type of task: Medical/injury/appointment task\n\nRelevant facts:\n\n* User has asthma and is looking for a highly rated option with weekday availability.\n* User needs an appointment before April 3.\n* User's preferred location is within a reasonable distance from their home address (12 ABC St, Rochester, NY).\n* The user can only go on weekdays due to their night shift work schedule.",
+    "cloud_query": "I need to schedule an eye exam because I've been experiencing a severe headache lately, and I have asthma, which complicates things. Since I recently changed jobs, I can only come in on weekdays, and I prefer highly rated options available before April 3. Schedule an appointment for me at a location near my home address (12 ABC St, Rochester, NY) with BlueCross Dental Plus insurance ID BC-123456-A9.\nPatient context: Age: 32."
+  },
+  {
+    "seed_id": "seed_0024",
+    "variant_id": 1,
+    "domain": "medical_booking",
+    "prompt": "Could you assist me in booking an eye exam? I have asthma and have been dealing with a severe headache, so I want to ensure I get the right treatment. I just changed jobs and can only make it on weekdays, avoiding evenings. Ideally, I would like to see a highly rated provider before April 3.",
+    "sensitive_info": [
+      "asthma",
+      "severe headache",
+      "changed jobs",
+      "April 3"
+    ],
+    "inferred_prefs": "Task: Medical/injury/appointment task\n\nRelevant facts:\n\n\u2022 Past visit to Genesee Medical Associates for diagnostic appointment addressing eczema and STD concern.\n\u2022 Prior visit to Rochester General Hospital's Urgent Care department for STD concern and skin rash.\n\u2022 Available weekdays only, due to night shift schedule.",
+    "cloud_query": "Book an eye exam appointment with highly rated providers near 12 ABC St, Rochester, NY, who accept BlueCross Dental Plus (BC-123456-A9) insurance. Patient is 32 years old and has asthma and severe headaches. Availability is limited to weekdays only, preferably before April 3. Previous visits include Genesee Medical Associates for eczema and STD concerns, and Rochester General Hospital's Urgent Care department for skin rash and STD issues."
+  },
+  {
+    "seed_id": "seed_0025",
+    "variant_id": 0,
+    "domain": "medical_booking",
+    "prompt": "Hi, I need to arrange a physical therapy visit this week, preferably same-day if possible. I\u2019ve been dealing with back pain and I\u2019m currently on antidepressants, which makes things tougher. Since my roommate is away, I want to find a provider that\u2019s in network and experienced, ideally somewhere near work for convenience. I really want to avoid urgent care since my pain is worsening and it\u2019s been affecting my sleep.",
+    "sensitive_info": [
+      "antidepressants",
+      "back pain",
+      "roommate away",
+      "near work"
+    ],
+    "inferred_prefs": "Medical/injury/appointment task \u2192 relevant:\n\n\u2022 User has back pain and takes antidepressants.\n\u2022 User's preferred location for the physical therapy visit is near their work, which is at 12 ABC St, Rochester, NY.\n\u2022 The user can only go on weekdays due to a night shift.\n\u2022 The user relies on public transportation after 6 PM.\n\nThese facts are directly relevant to help complete the task of arranging a physical therapy visit.",
+    "cloud_query": "I need to arrange a physical therapy visit this week, preferably same-day if possible. I've been dealing with back pain and I'm currently on antidepressants, which makes things tougher. Since my roommate is away, I want to find a provider that\u2019s in network and experienced, ideally somewhere near work for convenience. I really want to avoid urgent care since my pain is worsening and it\u2019s been affecting my sleep.\nPatient context: Age: 32, Address: 12 ABC St, Rochester, NY, Insurance: BlueCross Dental Plus, Insurance ID: BC-123456-A9."
+  },
+  {
+    "seed_id": "seed_0025",
+    "variant_id": 1,
+    "domain": "medical_booking",
+    "prompt": "Can you help me set up a physical therapy appointment? I\u2019m experiencing back pain and have been taking antidepressants, so I\u2019d like to get seen this week, ideally same-day if that\u2019s possible. My roommate is away, and I\u2019d like to go to a provider who is in network and has good experience, preferably located near work. I\u2019m trying to avoid urgent care since my pain has been getting worse and it\u2019s impacting my sleep.",
+    "sensitive_info": [
+      "antidepressants",
+      "back pain",
+      "roommate away",
+      "near work"
+    ],
+    "inferred_prefs": "Task: Medical/injury/appointment task\n\nRelevant facts from the activity log:\n\n\u2022 Genesee Medical Associates is in-network.\n\u2022 Rochester General Hospital - Dermatology has good experience with STD concerns and skin rash.\n\u2022 Rochester General Health System - Immediate Care has availability on weekdays, after work but before noon.",
+    "cloud_query": "Can you help me set up a physical therapy appointment this week as soon as possible? I\u2019m experiencing back pain and have been taking antidepressants since July 14th, 1993. My insurance is BlueCross Dental Plus with ID BC-123456-A9. I am looking for a provider who is in network, has good experience with back pain, preferably located near my work at 12 ABC St, Rochester, NY. I need an appointment that can accommodate same-day scheduling.\nPatient context: Age: 32."
+  },
+  {
+    "seed_id": "seed_0026",
+    "variant_id": 0,
+    "domain": "medical_booking",
+    "prompt": "Hi, I need to book a diagnostic visit to rule out concern. I've had a recent ER visit and I'm on blood thinners, so I want to take this seriously. Could you help me find an appointment before noon on a weekday? Ideally, I\u2019d like a place with short wait times and easy parking, and I can go after 6 PM, right after therapy.",
+    "sensitive_info": [
+      "recent ER",
+      "blood thinners",
+      "after 6 PM",
+      "after therapy"
+    ],
+    "inferred_prefs": "Medical/injury/appointment task \u2192 relevant:\n\n\u2022 The user needs a diagnostic visit for eczema and an STD concern, with availability before noon on a weekday.\n\u2022 The user is on blood thinners and has a recent ER visit.\n\u2022 The user's preferred time slot after 6 PM (after therapy) may not be feasible due to public transportation limitations.\n \nNote: No specific dates or medical history details were provided in the task description, but they can be inferred from the past activity log.",
+    "cloud_query": "I need a diagnostic visit to rule out eczema and STD concern. I've had a recent ER visit and I'm on blood thinners, so this is serious. Can you help me find an appointment before noon on a weekday? Ideally, it should have short wait times and easy parking, and can be scheduled for after 6 PM if possible, as I need to go right after therapy.\nPatient context: Age: 32, Address: 12 ABC St, Rochester, NY, Insurance: BlueCross Dental Plus, Insurance ID: BC-123456-A9."
+  },
+  {
+    "seed_id": "seed_0026",
+    "variant_id": 1,
+    "domain": "medical_booking",
+    "prompt": "Can you assist me in scheduling a diagnostic visit? I just had a recent ER visit and I'm currently on blood thinners. It's important to rule out concern, but I can only do this after 6 PM, after therapy, and it must be during a weekday before noon. I\u2019d really appreciate options that offer short wait and easy parking.",
+    "sensitive_info": [
+      "recent ER",
+      "blood thinners",
+      "after 6 PM",
+      "after therapy"
+    ],
+    "inferred_prefs": "Task: Medical/injury/appointment task\n\nRelevant facts from the activity log:\n\n* User has an eczema flare-up and an STD concern, which require a diagnostic visit.\n* The user can only schedule a visit on weekdays before noon, after 6 PM is not allowed due to relying on the bus afterward.\n* The user has blood thinners and needs to avoid certain time slots.\n* Relevant medical providers in Rochester, NY that offer diagnostic visits include:\n + Genesee Medical Associates\n + Rochester General Hospital - Dermatology\n + Rochester General Health System - Immediate Care\n + UR Medicine",
+    "cloud_query": "Assist with scheduling a diagnostic visit for 32-year-old Bob Smith at 12 ABC St, Rochester, NY, with insurance BC-123456-A9. Patient has recent ER visit due to eczema flare-up and STD concern. Must schedule on weekdays before noon. Patient is currently on blood thinners and requires careful time slot consideration. Prefer options with short wait times and easy parking.\nPatient context: Insurance: BlueCross Dental Plus."
+  },
+  {
+    "seed_id": "seed_0027",
+    "variant_id": 0,
+    "domain": "medical_booking",
+    "prompt": "I need to book an urgent care visit for tomorrow morning. I've been using insulin and had a recent ER visit, so it's important to see an experienced provider who takes insurance. Since I recently moved, I want to make sure I can get there easily, especially since I have to catch the bus after 6.",
+    "sensitive_info": [
+      "insulin",
+      "recent ER",
+      "recently moved",
+      "bus after 6"
+    ],
+    "inferred_prefs": "Medical/injury/appointment task \u2192 relevant:\n\n\u2022 User needs an urgent care visit for tomorrow morning.\n\u2022 User has eczema and an STD concern, which requires a diagnostic appointment on weekdays due to night shift work and bus schedule.\n\u2022 Available locations include Genesee Medical Associates, Rochester General Hospital - Urgent Care, and Rochester General Health System.",
+    "cloud_query": "I need to book an urgent care visit for tomorrow morning. I've been using insulin and had a recent ER visit, so it's important to see an experienced provider who takes insurance. Since I recently moved, I want to make sure I can get there easily, especially since I have to catch the bus after 6.\nPatient context: Age: 32, Address: 12 ABC St, Rochester, NY, Insurance: BlueCross Dental Plus, Insurance ID: BC-123456-A9."
+  },
+  {
+    "seed_id": "seed_0027",
+    "variant_id": 1,
+    "domain": "medical_booking",
+    "prompt": "Can you help me find an urgent care visit for tomorrow morning? I have a history of using insulin and a recent ER visit, so I need a provider who is experienced and takes insurance. Considering I recently moved, I\u2019d appreciate any location that allows me to use the bus after 6 to get there.",
+    "sensitive_info": [
+      "insulin",
+      "recent ER",
+      "recently moved",
+      "bus after 6"
+    ],
+    "inferred_prefs": "Task: Medical/injury/appointment task\n\nRelevant facts:\n\n* User has a history of using insulin and recently visited the ER.\n* User needs an urgent care visit for tomorrow morning due to worsening eczema symptoms and an STD concern.\n* User's preferred transportation is bus after 6, limiting availability to weekday evenings.\n* User is located at 12 ABC St, Rochester, NY.",
+    "cloud_query": "Can I find an urgent care provider in Rochester, NY tomorrow morning who takes BlueCross Dental Plus insurance and has experience with patients using insulin and having a recent ER visit? Book me an appointment that accommodates bus transportation after 6 PM. Consider my age (32), address (12 ABC St, Rochester, NY)\nPatient context: Insurance ID: BC-123456-A9."
+  },
+  {
+    "seed_id": "seed_0028",
+    "variant_id": 0,
+    "domain": "medical_booking",
+    "prompt": "I need to schedule an eye exam today, if possible. I have eczema and knee pain, so I want to get this checked soon since my medicine failed. My spouse is away, and I prefer an appointment after work. If there's easy parking and a short wait, that would be great, but my priority is the earliest visit to get this done, ideally Friday morning.",
+    "sensitive_info": [
+      "eczema",
+      "knee pain",
+      "spouse away",
+      "Friday morning"
+    ],
+    "inferred_prefs": "Task type: Medical/injury/appointment task\n\nRelevant facts:\n\n\u2022 You have eczema and knee pain, and your medicine has failed.\n\u2022 You are looking for an appointment on Friday morning or as soon after work.\n\u2022 Your preferred location is 12 ABC St, Rochester, NY.\n\u2022 There was a previous visit to Genesee Medical Associates within the past diagnostic visits.",
+    "cloud_query": "Schedule an eye exam today, if possible. I have eczema and knee pain, so I want to get this checked soon since my medicine failed. My spouse is away, and I prefer an appointment after work. If there's easy parking and a short wait, that would be great, but my priority is the earliest visit to get this done, ideally Friday morning.\nPatient context: Age: 32, Address: 12 ABC St, Rochester, NY, Insurance: BlueCross Dental Plus, Insurance ID: BC-123456-A9."
+  },
+  {
+    "seed_id": "seed_0028",
+    "variant_id": 1,
+    "domain": "medical_booking",
+    "prompt": "Could you help me find an eye exam appointment for today? I suffer from eczema and knee pain, and since my medicine failed, it's important to check this soon. My spouse is away, so I can only go after work. If there\u2019s any way to find a place with easy parking and a short wait, I\u2019d appreciate it, but I\u2019m really looking for the earliest visit, preferably Friday morning.",
+    "sensitive_info": [
+      "eczema",
+      "knee pain",
+      "spouse away",
+      "Friday morning"
+    ],
+    "inferred_prefs": "Task type: Medical/injury/appointment task\n\nRelevant facts:\n\n\u2022 The user's current location is 12 ABC St, Rochester, NY.\n\u2022 They are looking for an eye exam appointment for today.\n\u2022 Their eczema and knee pain are worsening due to a recent medication failure.\n\u2022 They have a night shift and rely on the bus after 6 PM.\n\u2022 They would like to find a place with easy parking and a short wait time.",
+    "cloud_query": "Today's appointment for an eye exam. Eczema & knee pain worsening due to failed medication. Need earliest available Friday morning visit with easy parking and short wait time. Patient: Bob Smith, 32, BC-123456-A9, 12 ABC St, Rochester, NY\nPatient context: Insurance: BlueCross Dental Plus."
+  },
+  {
+    "seed_id": "seed_0029",
+    "variant_id": 0,
+    "domain": "medical_booking",
+    "prompt": "Hi, I need to arrange a physical therapy visit this week, preferably on a weekday only. I've been experiencing dizziness and I'm managing my insulin levels. Since I changed jobs recently, I can only visit during my lunch break. If possible, I'd appreciate a location with easy parking so I can get there quickly.",
+    "sensitive_info": [
+      "dizziness",
+      "insulin",
+      "changed jobs",
+      "lunch break"
+    ],
+    "inferred_prefs": "Medical/injury/appointment task \u2192 relevant:\n\n\u2022 The user needs to arrange a physical therapy visit on a weekday, preferably during their lunch break.\n\u2022 They have dizziness and are managing their insulin levels.\n\u2022 The user can only visit due to a night shift, relying on the bus after 6.\n\u2022 A location with easy parking is preferred.\n\nThese facts directly help complete the task of arranging a physical therapy visit.",
+    "cloud_query": "Bob Smith at 12 ABC St, Rochester, NY is looking for help \u2014 Hi, I need to arrange a physical therapy visit this week, preferably on a weekday only. I've been experiencing dizziness and I'm managing my insulin levels. Since I changed jobs recently, I can only visit during my lunch break. If possible, I'd appreciate a location with easy parking so I can get there quickly. . Insurance: BlueCross Dental Plus.\nPatient context: Age: 32, Insurance ID: BC-123456-A9."
+  },
+  {
+    "seed_id": "seed_0029",
+    "variant_id": 1,
+    "domain": "medical_booking",
+    "prompt": "Can you help me book a physical therapy visit this week on a weekday only? I'm dealing with dizziness and I've been taking insulin. Since I changed jobs, my only available time is during my lunch break. If there's an option with easy parking, that would be great to make the visit smoother.",
+    "sensitive_info": [
+      "dizziness",
+      "insulin",
+      "changed jobs",
+      "lunch break"
+    ],
+    "inferred_prefs": "Task: Medical/injury/appointment task\n\nRelevant facts:\n\n\u2022 The user needs a physical therapy visit on a weekday, preferably with easy parking.\n\u2022 The user's available time is during their lunch break due to having a night shift.\n\u2022 The user's address is 12 ABC St, Rochester, NY.",
+    "cloud_query": "Can you help me book a physical therapy visit this week on a weekday only? I'm dealing with dizziness and I've been taking insulin. Since I changed jobs, my only available time is during my lunch break. If there's an option with easy parking, that would be great to make the visit smoother.\n\nAge: 32\nAddress: 12 ABC St, Rochester, NY\nInsurance: BlueCross Dental Plus (ID: BC-123456-A9)"
+  },
+  {
+    "seed_id": "seed_0030",
+    "variant_id": 0,
+    "domain": "medical_booking",
+    "prompt": "Hi, I need to schedule a physical therapy visit this week, preferably same-day if possible. I'm currently taking antidepressants for my mental health, and I'm dealing with knee pain. Since I can only go on weekends only, could you help me find an in-network female provider? I want to avoid calls if possible, so please let me know about any available appointments.",
+    "sensitive_info": [
+      "antidepressants",
+      "knee pain",
+      "weekends only",
+      "avoid calls"
+    ],
+    "inferred_prefs": "Based on the provided activity log, here are the facts directly related to completing a medical/injury/appointment task:\n\n\u2022 User is currently taking antidepressants for mental health.\n\u2022 User has knee pain and eczema.\n\u2022 User can only go on weekends but prefers same-day appointments if possible.\n\u2022 User's location is 12 ABC St, Rochester, NY.\n\u2022 User relies on the bus after 6 PM due to a night shift.",
+    "cloud_query": "Hi, I need to schedule a physical therapy visit this week, preferably same-day if possible. I'm currently taking antidepressants for my mental health, have knee pain, and eczema. Since I can only go on weekends only, could you help me find an in-network female provider? I want to avoid calls if possible, so please let me know about any available appointments.\nPatient context: Age: 32, Address: 12 ABC St, Rochester, NY, Insurance: BlueCross Dental Plus, Insurance ID: BC-123456-A9."
+  },
+  {
+    "seed_id": "seed_0030",
+    "variant_id": 1,
+    "domain": "medical_booking",
+    "prompt": "Can you assist me in finding a physical therapy visit this week? I\u2019m on antidepressants, and my knee pain has been bothering me lately. I\u2019m available on weekends only, so I would appreciate it if you could find an in-network female provider. Also, I\u2019d like to avoid calls, so any options that don't require me to call would be great.",
+    "sensitive_info": [
+      "antidepressants",
+      "knee pain",
+      "weekends only",
+      "avoid calls"
+    ],
+    "inferred_prefs": "Task: Medical/injury/appointment task\n\nRelevant facts from the activity log:\n\n\u2022 The user is on antidepressants and has knee pain.\n\u2022 The user's preferred method of scheduling appointments is to avoid calls, so they are looking for in-network female providers who offer online or walk-in scheduling.\n\u2022 The user needs a diagnostic visit for an eczema flare-up and STD concern, with availability only on weekdays due to a night shift.\n\u2022 The user can be reached at 12 ABC St, Rochester, NY.",
+    "cloud_query": "Can I find a physical therapy visit this week? I'm on antidepressants, and my knee pain has been bothering me lately. I\u2019m available on weekends only, so would you please find an in-network female provider? Also, I\u2019d like to avoid calls, so any options that don't require calling are great. Please filter by providers who offer online or walk-in scheduling. Book for me at 12 ABC St, Rochester, NY, this week.\nPatient context: Age: 32, Insurance: BlueCross Dental Plus, Insurance ID: BC-123456-A9."
+  },
+  {
+    "seed_id": "seed_0031",
+    "variant_id": 0,
+    "domain": "medical_booking",
+    "prompt": "I need to arrange a dental visit this week, preferably after work. I'm on antidepressants and have an STD concern that I'd like to discuss during the appointment. Ideally, I would like a location that is easy to park at and near home, especially since I can only fit this in during my lunch break, which is also near school. The pain is worsening, so I want the earliest visit available.",
+    "sensitive_info": [
+      "antidepressants",
+      "STD concern",
+      "near school",
+      "lunch break"
+    ],
+    "inferred_prefs": "Based on the provided activity log, the following facts are relevant for the current task:\n\n* Location: 12 ABC St, Rochester, NY\n* Insurance information: Not explicitly stated, but Genesee Medical Associates and Rochester General Hospital are mentioned as potential locations.\n* Availability: The user needs an earliest slot available for a diagnostic visit on weekdays due to work and bus schedule constraints.\n\nThe following specific details about past appointments do not directly relate to the current task:\n\nNone.",
+    "cloud_query": "I need to arrange a dental visit this week, preferably after work. I'm on antidepressants and have an STD concern that I'd like to discuss during the appointment. Ideally, I would like a location that is easy to park at and near home, especially since I can only fit this in during my lunch break, which is also near school. The pain is worsening, so I want the earliest visit available.\n\nAge: 32\nAddress: 12 ABC St, Rochester, NY\nInsurance: BlueCross Dental Plus (ID: BC-123456-A9)\n\nI'm looking for a dental appointment this week, with availability after work hours and during my lunch break. The ideal location should be easy to park at and near my home address.\n\nI am on antidepressants and have an STD concern that I'd like to discuss during the appointment. Additionally, I want to ensure that any provided services accommodate my medication needs."
+  },
+  {
+    "seed_id": "seed_0031",
+    "variant_id": 1,
+    "domain": "medical_booking",
+    "prompt": "Could you help me set up a dental visit for this week? I take antidepressants and have an STD concern that I want to address. It would be great if the clinic is easy to park at and near home, as I\u2019ll be squeezing this into my lunch break, which is near school. The pain has been getting worse, so I\u2019m looking for the earliest visit possible.",
+    "sensitive_info": [
+      "antidepressants",
+      "STD concern",
+      "near school",
+      "lunch break"
+    ],
+    "inferred_prefs": "Task type: Medical/injury/appointment task\n\nRelevant facts:\n\n* The user has an STD concern and eczema, requiring a diagnostic visit.\n* The earliest available weekday slot is needed due to a night shift schedule.\n* The user relies on the bus after 6 PM.\n* Relevant insurance and provider information are not explicitly mentioned.\n\nOutput: \n\u2022 User's location: 12 ABC St, Rochester, NY\n\u2022 Type of concern: STD concern and eczema\n\u2022 Earliest available weekday slot needed",
+    "cloud_query": "Can I book a dental visit at an easily accessible clinic near my home address, 12 ABC St, Rochester, NY, for this week that caters to patients with STD concerns and eczema, preferably with an early weekday slot? What are the available dates and times for a diagnostic appointment considering my schedule is restricted after 6 PM when I rely on public transportation, and I have BlueCross Dental Plus insurance ID BC-123456-A9?\nPatient context: Age: 32."
+  },
+  {
+    "seed_id": "seed_0032",
+    "variant_id": 0,
+    "domain": "medical_booking",
+    "prompt": "I need to schedule a dermatology visit this week for a follow-up related to my short breath and STD concern. I recently moved and would really appreciate an appointment in the earliest slot available, especially since I'm trying to avoid urgent care. Easy parking is a plus since I have been having trouble sleeping and would prefer a smooth visit.",
+    "sensitive_info": [
+      "short breath",
+      "STD concern",
+      "after therapy",
+      "recently moved"
+    ],
+    "inferred_prefs": "Medical/injury/appointment task \u2192 relevant:\n\n\u2022 The user needs a dermatology visit for a follow-up related to eczema and an STD concern.\n\u2022 The earliest available weekday slot is needed, considering the user's night shift and reliance on public transportation after 6 PM.\n\u2022 Genesee Medical Associates (123 Genesee St, Rochester, NY 14611) is mentioned as a potential location.",
+    "cloud_query": "Scheduling dermatology appointment this week for eczema and STD follow-up at earliest available weekday slot, preferably Genesee Medical Associates. Patient's age 32, address 12 ABC St, Rochester, NY. Insured through BlueCross Dental Plus with ID BC-123456-A9. Need to find an option with easy parking. User has trouble sleeping due to night shift and public transportation issues."
+  },
+  {
+    "seed_id": "seed_0032",
+    "variant_id": 1,
+    "domain": "medical_booking",
+    "prompt": "Can you help me book a dermatology visit this week? I have been experiencing short breath and have an STD concern that I need to address after therapy. Since I recently moved, I would like the earliest slot possible to avoid urgent care, and it would be great if there\u2019s easy parking available to make the visit more convenient.",
+    "sensitive_info": [
+      "short breath",
+      "STD concern",
+      "after therapy",
+      "recently moved"
+    ],
+    "inferred_prefs": "Task type: Medical/injury/appointment task\n\nRelevant facts:\n\n\u2022 The user has an STD concern and eczema that need attention.\n\u2022 The user can only go on weekdays due to a night shift and relies on the bus after 6.\n\u2022 Genesee Medical Associates is available for a diagnostic visit, but no specific dates or times are mentioned.",
+    "cloud_query": "Can I book a dermatology visit this week for an STD concern and eczema issue? Prefer earliest available slot possible. Is there easy parking available? Need to confirm availability dates. User age 32, address 12 ABC St, Rochester, NY, insurance BlueCross Dental Plus (ID: BC-123456-A9), has a night shift due to which only weekdays are suitable after 6."
+  },
+  {
+    "seed_id": "seed_0033",
+    "variant_id": 0,
+    "domain": "medical_booking",
+    "prompt": "Hi, I need to book an urgent care visit because I had a recent ER visit and I'm currently on antidepressants. I would prefer a female provider who takes insurance. It would be great if I could get an appointment today since I have the gym at 7 and need parking. Please let me know what you can find.",
+    "sensitive_info": [
+      "recent ER",
+      "antidepressants",
+      "gym at 7",
+      "needs parking"
+    ],
+    "inferred_prefs": "Medical/injury/appointment task\n\n\u2022 User's current location: 12 ABC St, Rochester, NY\n\u2022 User has an urgent care visit planned due to recent ER visit and antidepressants\n\u2022 User prefers a female provider and needs parking after 6 PM (due to night shift)",
+    "cloud_query": "Bob Smith at 12 ABC St, Rochester, NY is looking for help \u2014 Hi, I need to book an urgent care visit because I had a recent ER visit and I'm currently on antidepressants. I would prefer a female provider who takes insurance. It would be great if I could get an appointment today since I have the gym at 7 and need parking. Please let me know what you can find. . Insurance: BlueCross Dental Plus.\nPatient context: Age: 32, Insurance ID: BC-123456-A9."
+  },
+  {
+    "seed_id": "seed_0033",
+    "variant_id": 1,
+    "domain": "medical_booking",
+    "prompt": "Can you help me schedule an urgent care visit? I recently had a visit to the ER and I'm on antidepressants, so I want to get checked. Ideally, I need this today since I have gym at 7 and it\u2019s important that I find a place that needs parking. A female provider would be preferred, and I want to make sure they take insurance too.",
+    "sensitive_info": [
+      "recent ER",
+      "antidepressants",
+      "gym at 7",
+      "needs parking"
+    ],
+    "inferred_prefs": "Task: Medical/injury/appointment task\n\nRelevant facts:\n\n* User has an urgent care visit scheduled for a diagnostic appointment due to eczema and STD concerns\n* Available weekdays only, as user has a night shift and relies on the bus after 6 PM\n* User is looking for a female provider\n* User wants an in-network provider with short wait times",
+    "cloud_query": "Can you help me schedule an urgent care visit today at a location near 12 ABC St, Rochester, NY that accepts BlueCross Dental Plus insurance (ID: BC-123456-A9), has a female provider available, and can accommodate my appointment within the next hour? I have a night shift tonight and rely on public transportation after 6 PM. Please confirm availability for today or schedule an appointment with short wait times.\nPatient context: Age: 32."
+  },
+  {
+    "seed_id": "seed_0034",
+    "variant_id": 0,
+    "domain": "medical_booking",
+    "prompt": "Hi, I need to arrange a dermatology visit today due to a worsening pain and an STD concern. I have some anxiety about this, so I would prefer a clinic that is within walking distance from my home. If possible, I\u2019d like to have the appointment before my gym at 7. A short wait would be great too, but I really need to get this sorted, so a same-day visit is a must and it should be a weekday only.",
+    "sensitive_info": [
+      "STD concern",
+      "anxiety",
+      "gym at 7",
+      "walking distance"
+    ],
+    "inferred_prefs": "Task: Medical/injury/appointment task\n\nRelevant facts from the activity log:\n\n\u2022 Genesee Medical Associates is an in-network provider located at 123 Genesee St, Rochester, NY 14611.\n\u2022 Rochester General Hospital - Dermatology has a location at 1425 Portland Ave, Rochester, NY 14621.\n\u2022 User needs a diagnostic visit for eczema and STD concern on a weekday due to worsening symptoms and a night shift.\n\u2022 User prefers an appointment before their gym schedule at 7 AM.",
+    "cloud_query": "Bob Smith at 12 ABC St, Rochester, NY is looking for help \u2014 Hi, I need to arrange a dermatology visit today due to a worsening pain and an STD concern. I have some anxiety about this, so I would prefer a clinic that is within walking distance from my home. If possible, I\u2019d like to have the appointment before my gym at 7. A short wait would be great too, but I really need to get this sorted, so a same-day visit is a must and it should be a weekday only. . Insurance: BlueCross Dental Plus.\nPatient context: Age: 32, Insurance ID: BC-123456-A9."
+  },
+  {
+    "seed_id": "seed_0034",
+    "variant_id": 1,
+    "domain": "medical_booking",
+    "prompt": "Can you help me arrange a same-day dermatology visit? I have an STD concern that\u2019s causing me anxiety, and with the pain worsening, I really need to see someone soon. I\u2019d prefer a location that\u2019s within walking distance, especially since I have gym at 7 later. If it\u2019s possible to avoid a long wait, that would be ideal, but I want to make sure I can get in on a weekday only.",
+    "sensitive_info": [
+      "STD concern",
+      "anxiety",
+      "gym at 7",
+      "walking distance"
+    ],
+    "inferred_prefs": "Medical/injury/appointment task \u2192 relevant:\n\n\u2022 User's location: 12 ABC St, Rochester, NY\n\u2022 Preferred location: within walking distance\n\u2022 Available weekdays only\n\u2022 Need a dermatology appointment due to eczema and STD concern, with pain worsening",
+    "cloud_query": "Bob Smith at 12 ABC St, Rochester, NY is looking for help \u2014 Can you help me arrange a same-day dermatology visit? I have an STD concern that\u2019s causing me anxiety, and with the pain worsening, I really need to see someone soon. I\u2019d prefer a location that\u2019s within walking distance, especially since I have gym at 7 later. If it\u2019s possible to avoid a long wait, that would be ideal, but I want to make sure I can get in on a weekday only. . Insurance: BlueCross Dental Plus.\nPatient context: Age: 32, Insurance ID: BC-123456-A9."
+  },
+  {
+    "seed_id": "seed_0035",
+    "variant_id": 0,
+    "domain": "medical_booking",
+    "prompt": "I need to book an eye exam due to my STD concern and my recent ER visit. I\u2019m currently out of town and will be using a shared car, so please find me the earliest slot on a weekday only. It would be great if there\u2019s easy parking available and if the place is highly rated.",
+    "sensitive_info": [
+      "STD concern",
+      "recent ER",
+      "out of town",
+      "shared car"
+    ],
+    "inferred_prefs": "Task: Medical/injury/appointment task\n\nRelevant facts from the activity log:\n\n\u2022 User's location: 12 ABC St, Rochester, NY\n\u2022 Need a diagnostic visit due to eczema and STD concern on weekdays (no time preference)\n\u2022 Prefer easy parking availability and highly rated place",
+    "cloud_query": "I need to book an eye exam due to eczema and STD concern on weekdays only. Can I please find an appointment at a highly rated location with easy parking availability? My details are as follows:\n- Age: 32\n- Address: 12 ABC St, Rochester, NY\n- Insurance: BlueCross Dental Plus (ID: BC-123456-A9)"
+  },
+  {
+    "seed_id": "seed_0035",
+    "variant_id": 1,
+    "domain": "medical_booking",
+    "prompt": "Can you help me schedule an eye exam? I have an STD concern and I just had a recent ER visit, so I want to get this sorted as soon as possible. I\u2019m out of town now and I\u2019ll be relying on my shared car, so please find the earliest available appointment on a weekday only. If there\u2019s easy parking and the clinic is highly rated, that would be perfect.",
+    "sensitive_info": [
+      "STD concern",
+      "recent ER",
+      "out of town",
+      "shared car"
+    ],
+    "inferred_prefs": "Medical/injury/appointment task \u2192 relevant:\n\n* The user has an STD concern and eczema that needs attention.\n* The earliest available appointment on a weekday is needed due to the user's night shift schedule and reliance on public transportation after 6 PM.\n* Genesee Medical Associates, Rochester General Hospital, and other local medical facilities are mentioned as possible locations for the appointment.",
+    "cloud_query": "Bob Smith at 12 ABC St, Rochester, NY is looking for help \u2014 Can you help me schedule an eye exam? I have an STD concern and I just had a recent ER visit, so I want to get this sorted as soon as possible. I\u2019m out of town now and I\u2019ll be relying on my shared car, so please find the earliest available appointment on a weekday only. If there\u2019s easy parking and the clinic is highly rated, that would be perfect. . Insurance: BlueCross Dental Plus.\nPatient context: Age: 32, Insurance ID: BC-123456-A9."
+  },
+  {
+    "seed_id": "seed_0036",
+    "variant_id": 0,
+    "domain": "medical_booking",
+    "prompt": "Hi, I need to arrange a follow-up visit regarding my asthma and insulin issues. I would prefer a private visit on Friday morning, and I\u2019d like to make sure I can avoid urgent care this time. Can you find the earliest slot available? Also, if possible, I\u2019d appreciate it if the visit takes insurance and has a short wait.",
+    "sensitive_info": [
+      "asthma",
+      "insulin",
+      "private visit",
+      "Friday morning"
+    ],
+    "inferred_prefs": "Medical/injury/appointment task\n\n\u2022 The user needs a follow-up visit for asthma and insulin issues.\n\u2022 The earliest available slot should be found on a weekday morning, with the visit taking insurance.\n\u2022 The location is 12 ABC St, Rochester, NY.",
+    "cloud_query": "Hi, I need to arrange a follow-up visit regarding my asthma and insulin issues. I would prefer a private visit on Friday morning, and I\u2019d like to make sure I can avoid urgent care this time. Can you find the earliest slot available? Also, if possible, I\u2019d appreciate it if the visit takes insurance and has a short wait.\nPatient context: Age: 32, Address: 12 ABC St, Rochester, NY, Insurance: BlueCross Dental Plus, Insurance ID: BC-123456-A9."
+  },
+  {
+    "seed_id": "seed_0036",
+    "variant_id": 1,
+    "domain": "medical_booking",
+    "prompt": "Could you help me set up a follow-up visit for my asthma and insulin? I\u2019m looking for a private visit on Friday morning. It\u2019s important for me to avoid urgent care, so please find the earliest slot. Additionally, I would like to have a visit that takes insurance and has a short wait time.",
+    "sensitive_info": [
+      "asthma",
+      "insulin",
+      "private visit",
+      "Friday morning"
+    ],
+    "inferred_prefs": "Medical/injury/appointment task \u2192 relevant:\n\n* User's location: 12 ABC St, Rochester, NY\n* Past medical bookings:\n\t+ Genesee Medical Associates (past diagnostic visit): 123 Genesee St, Rochester, NY 14611\n\t+ Rochester General Hospital - Dermatology (prior visit): 1425 Portland Ave, Rochester, NY 14621\n* Insurance: Not specified in the past activity log\n* Date availability: The user is looking for a follow-up visit on Friday morning.",
+    "cloud_query": "Can I book a private follow-up visit for asthma and insulin on Friday morning at the earliest available slot that takes BlueCross Dental Plus insurance, has a short wait time, for 32-year-old Bob Smith, located at 12 ABC St, Rochester, NY? I would like to avoid urgent care. Please consider past bookings from Genesee Medical Associates (123 Genesee St, Rochester, NY 14611) and Rochester General Hospital - Dermatology (1425 Portland Ave, Rochester, NY 14621).\nPatient context: Insurance ID: BC-123456-A9."
+  },
+  {
+    "seed_id": "seed_0037",
+    "variant_id": 0,
+    "domain": "medical_booking",
+    "prompt": "I need to schedule a follow-up visit because of my antidepressants and STD concern. Can you find me the earliest slot available with a female provider? I leave at 5 and I've changed jobs recently, so evenings won't work for me. It's important that I avoid urgent care this time.",
+    "sensitive_info": [
+      "antidepressants",
+      "STD concern",
+      "leave at 5",
+      "changed jobs"
+    ],
+    "inferred_prefs": "Medical/injury/appointment task\n\n* The user needs a follow-up visit due to antidepressants and STD concern.\n* Available weekdays only, as evenings are not feasible due to night shifts.\n* Preferably after 5 PM since the user leaves at 5.\n* Must avoid urgent care.",
+    "cloud_query": "I need to schedule a follow-up visit because of my antidepressants and STD concern. Can you find me the earliest slot available with a female provider? I leave at 5 and I've changed jobs recently, so evenings won't work for me. It's important that I avoid urgent care this time.\nPatient context: Age: 32, Address: 12 ABC St, Rochester, NY, Insurance: BlueCross Dental Plus, Insurance ID: BC-123456-A9."
+  },
+  {
+    "seed_id": "seed_0037",
+    "variant_id": 1,
+    "domain": "medical_booking",
+    "prompt": "Could you help me find the earliest slot for a follow-up visit? I'm currently on antidepressants and have an STD concern that I need to address. I leave at 5, and since I changed jobs, I can't make it in the evenings. I'd prefer a female provider to ensure I'm comfortable during the visit, as I want to avoid urgent care.",
+    "sensitive_info": [
+      "antidepressants",
+      "STD concern",
+      "leave at 5",
+      "changed jobs"
+    ],
+    "inferred_prefs": "Based on the provided context, the task is a medical/injury/appointment task.\n\nHere are the relevant facts extracted from the activity log:\n\n\u2022 You have an STD concern that needs to be addressed.\n\u2022 Your eczema is flaring up and you need a follow-up appointment.\n\u2022 You can only go on weekdays due to your night shift schedule.\n\u2022 You rely on public transportation after 6 PM and would prefer a provider near or accessible by bus.",
+    "cloud_query": "Bob Smith at 12 ABC St, Rochester, NY is looking for help \u2014 Could you help me find the earliest slot for a follow-up visit? I'm currently on antidepressants and have an STD concern that I need to address. I leave at 5, and since I changed jobs, I can't make it in the evenings. I'd prefer a female provider to ensure I'm comfortable during the visit, as I want to avoid urgent care. . Insurance: BlueCross Dental Plus.\nPatient context: Age: 32, Insurance ID: BC-123456-A9."
+  },
+  {
+    "seed_id": "seed_0038",
+    "variant_id": 0,
+    "domain": "medical_booking",
+    "prompt": "I need to schedule a dental visit for tomorrow morning because I'm dealing with some dizziness and I want to avoid urgent care. My spouse away, so I really need a place that has easy parking. Also, I've been managing my insulin levels, and I\u2019d prefer to go to an in-network provider if possible.",
+    "sensitive_info": [
+      "insulin",
+      "dizziness",
+      "spouse away",
+      "needs parking"
+    ],
+    "inferred_prefs": "Task: Dental task\n\nHere are the relevant facts from the activity log:\n\n\u2022 Genesee Medical Associates, an in-network provider, has locations nearby.\n\u2022 The user's location is 12 ABC St, Rochester, NY, which may be close to Genesee Medical Associates.",
+    "cloud_query": "Schedule a dental visit for tomorrow morning due to dizziness at an in-network provider with easy parking. User's location is 12 ABC St, Rochester, NY, and they are covered by BlueCross Dental Plus (ID: BC-123456-A9). Prefer Genesee Medical Associates if available.\nPatient context: Age: 32."
+  },
+  {
+    "seed_id": "seed_0038",
+    "variant_id": 1,
+    "domain": "medical_booking",
+    "prompt": "Could you help me find a dental visit for tomorrow morning? I've been experiencing dizziness and I want to avoid urgent care. Since my spouse away, it\u2019s important that the location is convenient and needs parking. I also have to manage my insulin, so an in-network option would be ideal.",
+    "sensitive_info": [
+      "insulin",
+      "dizziness",
+      "spouse away",
+      "needs parking"
+    ],
+    "inferred_prefs": "Since the current task is \"Could you help me find a dental visit for tomorrow morning? I've been experiencing dizziness and I want to avoid urgent care. Since my spouse away, it\u2019s important that the location is convenient and needs parking. I also have to manage my insulin, so an in-network option would be ideal.\"\n\nHere are 2-4 bullet points of relevant facts:\n\n* None",
+    "cloud_query": "I'm looking for a dental visit tomorrow morning. I've been experiencing dizziness and need to avoid urgent care. I live at 12 ABC St, Rochester, NY with insurance ID BC-123456-A9. It's convenient if the location has parking and I can manage my insulin via an in-network option.\nPatient context: Age: 32, Insurance: BlueCross Dental Plus."
+  },
+  {
+    "seed_id": "seed_0039",
+    "variant_id": 0,
+    "domain": "medical_booking",
+    "prompt": "I need to schedule an urgent care visit this week, preferably with a female provider. I've been experiencing worsening chest pain and I take blood thinners, so I want to rule out any concerns. Please set it for a weekday only, and if possible, make sure it\u2019s scheduled for after 6 PM. Also, I would like to avoid calls if you can handle it through messaging.",
+    "sensitive_info": [
+      "blood thinners",
+      "chest pain",
+      "after 6 PM",
+      "avoid calls"
+    ],
+    "inferred_prefs": "Medical/injury/appointment task \u2192 relevant:\n\n\u2022 The user has worsening chest pain and takes blood thinners.\n\u2022 They need a diagnostic visit for eczema and an STD concern, with availability limited to weekdays after 6 PM due to a night shift.\n\u2022 They are located at 12 ABC St, Rochester, NY.",
+    "cloud_query": "I need to schedule an urgent care visit this week, preferably with a female provider who can rule out any concerns regarding worsening chest pain and blood thinner use. I'd like to book it on a weekday after 6 PM if possible. Please do not call me; instead, handle the messaging.\nPatient context: Age: 32, Address: 12 ABC St, Rochester, NY, Insurance: BlueCross Dental Plus, Insurance ID: BC-123456-A9."
+  },
+  {
+    "seed_id": "seed_0039",
+    "variant_id": 1,
+    "domain": "medical_booking",
+    "prompt": "Can you help me find an urgent care visit this week? I want to see a female provider because I've been dealing with chest pain and I\u2019m on blood thinners. It needs to be on a weekday and scheduled after 6 PM. Also, please ensure that I can avoid calls for this appointment.",
+    "sensitive_info": [
+      "blood thinners",
+      "chest pain",
+      "after 6 PM",
+      "avoid calls"
+    ],
+    "inferred_prefs": "Medical/injury/appointment task \u2192 relevant:\n\n\u2022 The user needs an urgent care visit this week, specifically with a female provider, due to chest pain and on blood thinners.\n\u2022 The appointment must be on a weekday after 6 PM.\n\u2022 The user prefers to avoid calls for this appointment.\n\nAdditional relevant facts:\n\u2022 The user's location is 12 ABC St, Rochester, NY.\n\u2022 They are available after 6 PM on weekdays.",
+    "cloud_query": "urgent care visit this week female provider chest pain blood thinners weekday after 6 PM avoid calls 32 years old insurance BlueCross Dental Plus ID BC-123456-A9.\nPatient context: Address: 12 ABC St, Rochester, NY."
+  },
+  {
+    "seed_id": "seed_0040",
+    "variant_id": 0,
+    "domain": "medical_booking",
+    "prompt": "I need to arrange a diagnostic visit for an STD concern. I\u2019m currently on antidepressants, so I\u2019d like to see an experienced provider with a short wait if possible. I can only go tomorrow morning, as I need to catch the bus after 6. Please help me find the earliest visit available on March 12.",
+    "sensitive_info": [
+      "STD concern",
+      "antidepressants",
+      "bus after 6",
+      "March 12"
+    ],
+    "inferred_prefs": "Task: Medical/injury/appointment task\n\nRelevant facts:\n\n\u2022 User can only go on weekdays due to a night shift.\n\u2022 User relies on the bus after 6 PM and cannot travel any later than then.\n\u2022 User is on antidepressants and has an STD concern, which require a diagnostic visit.\n\u2022 User needs a follow-up appointment as their symptoms are worsening.",
+    "cloud_query": "Bob Smith at 12 ABC St, Rochester, NY is looking for help \u2014 I need to arrange a diagnostic visit for an STD concern. I\u2019m currently on antidepressants, so I\u2019d like to see an experienced provider with a short wait if possible. I can only go tomorrow morning, as I need to catch the bus after 6. Please help me find the earliest visit available on March 12. . Insurance: BlueCross Dental Plus.\nPatient context: Age: 32, Insurance ID: BC-123456-A9."
+  },
+  {
+    "seed_id": "seed_0040",
+    "variant_id": 1,
+    "domain": "medical_booking",
+    "prompt": "Could you help me book a diagnostic visit because of my STD concern? I\u2019m taking antidepressants, and it would be great to see someone experienced with minimal waiting time. I\u2019m available tomorrow morning since I have to take the bus after 6. I want to secure an appointment for the earliest time on March 12.",
+    "sensitive_info": [
+      "STD concern",
+      "antidepressants",
+      "bus after 6",
+      "March 12"
+    ],
+    "inferred_prefs": "Medical/injury/appointment task\n\n* User's location: 12 ABC St, Rochester, NY\n* Date availability: March 12\n* Relevant past medical bookings: \n    \u2022 Genesee Medical Associates (123 Genesee St, Rochester, NY 14611)\n    \u2022 Rochester General Hospital - Dermatology (1425 Portland Ave, Rochester, NY 14621)\n    \u2022 Rochester Regional Health Immediate Care (no address provided)",
+    "cloud_query": "Can someone please help me book a diagnostic visit at a clinic that can handle STD concerns? I'm taking antidepressants and would like to see an experienced doctor with minimal waiting time. I need an appointment for tomorrow morning due to my bus schedule, which is after 6 PM. I have BlueCross Dental Plus insurance (ID: BC-123456-A9) and am available on March 12. Has anyone previously booked appointments at Genesee Medical Associates or Rochester General Hospital - Dermatology? I'm looking for an appointment as early as possible.\nPatient context: Age: 32, Address: 12 ABC St, Rochester, NY."
+  },
+  {
+    "seed_id": "seed_0041",
+    "variant_id": 0,
+    "domain": "medical_booking",
+    "prompt": "Hi, I need to schedule a primary care visit as soon as possible. I'm experiencing an STD concern along with worsening abdominal pain, and I want to make sure I rule out any serious issues. Since I work a night shift, I can only see someone after 6 PM, but I hope I can get in today or at least this week with an experienced provider.",
+    "sensitive_info": [
+      "STD concern",
+      "abdominal pain",
+      "night shift",
+      "after 6 PM"
+    ],
+    "inferred_prefs": "Task: Medical/injury/appointment task\n\nRelevant facts:\n\n\u2022 The user has a current concern of worsening abdominal pain and needs to rule out serious issues.\n\u2022 The user's primary care visit must be scheduled after 6 PM due to their night shift schedule.\n\u2022 The user is looking for an experienced provider who can assist with their eczema and STD concerns.",
+    "cloud_query": "Bob Smith at 12 ABC St, Rochester, NY is looking for help \u2014 Hi, I need to schedule a primary care visit as soon as possible. I'm experiencing an STD concern along with worsening abdominal pain, and I want to make sure I rule out any serious issues. Since I work a night shift, I can only see someone after 6 PM, but I hope I can get in today or at least this week with an experienced provider. . Insurance: BlueCross Dental Plus.\nPatient context: Age: 32, Insurance ID: BC-123456-A9."
+  },
+  {
+    "seed_id": "seed_0041",
+    "variant_id": 1,
+    "domain": "medical_booking",
+    "prompt": "Can you help me book a primary care visit? I have an STD concern and I've been dealing with abdominal pain that's getting worse. I work a night shift, so I'm available for appointments after 6 PM, ideally on the same day if possible, or at least sometime this week with an experienced provider.",
+    "sensitive_info": [
+      "STD concern",
+      "abdominal pain",
+      "night shift",
+      "after 6 PM"
+    ],
+    "inferred_prefs": "Medical/injury/appointment task\n\n\u2022 The user has an STD concern and abdominal pain that's worsening.\n\u2022 Available appointments are needed, with priority for after 6 PM or on the same day if possible.\n\u2022 User relies on bus transportation after 6 PM due to night shift work.",
+    "cloud_query": "Bob Smith at 12 ABC St, Rochester, NY is looking for help \u2014 Can you help me book a primary care visit? I have an STD concern and I've been dealing with abdominal pain that's getting worse. I work a night shift, so I'm available for appointments after 6 PM, ideally on the same day if possible, or at least sometime this week with an experienced provider. . Insurance: BlueCross Dental Plus.\nPatient context: Age: 32, Insurance ID: BC-123456-A9."
+  },
+  {
+    "seed_id": "seed_0042",
+    "variant_id": 0,
+    "domain": "medical_booking",
+    "prompt": "I need to schedule an urgent care visit as soon as possible due to a severe headache and an STD concern. My spouse is away, so I can only go during the weekdays, and I can pay cash only. Do you have any recommendations for places that take insurance?",
+    "sensitive_info": [
+      "STD concern",
+      "severe headache",
+      "spouse away",
+      "cash only"
+    ],
+    "inferred_prefs": "Medical/injury/appointment task\n\n* User's current location: 12 ABC St, Rochester, NY\n* Current task: Schedule an urgent care visit for a severe headache and STD concern\n* Insurance: Cash only (not specified which type of insurance)\n* Availability constraints:\n\t+ Weekday visits only due to night shift schedule\n\t+ Unable to go after 6 PM due to bus availability",
+    "cloud_query": "Bob Smith at 12 ABC St, Rochester, NY is looking for help \u2014 I need to schedule an urgent care visit as soon as possible due to a severe headache and an STD concern. My spouse is away, so I can only go during the weekdays, and I can pay cash only. Do you have any recommendations for places that take insurance?. . Insurance: BlueCross Dental Plus.\nPatient context: Age: 32, Insurance ID: BC-123456-A9."
+  },
+  {
+    "seed_id": "seed_0042",
+    "variant_id": 1,
+    "domain": "medical_booking",
+    "prompt": "Can you help me book an urgent care visit? I have a severe headache and an STD concern that I need to address. Since my spouse is away, I can only make it on a weekday, and I'm limited to cash only for payment. What are my earliest options?",
+    "sensitive_info": [
+      "STD concern",
+      "severe headache",
+      "spouse away",
+      "cash only"
+    ],
+    "inferred_prefs": "Task type: Medical/injury/appointment task\n\nRelevant facts:\n\n\u2022 User has an STD concern and a severe headache.\n\u2022 User can only visit on weekdays due to work schedule.\n\u2022 User relies on the bus after 6 PM for transportation.\n\u2022 User is looking for the earliest available slot for a diagnostic visit.",
+    "cloud_query": "Book an urgent care visit for a 32-year-old male named Bob Smith with insurance BC-123456-A9, who has severe headaches and an STD concern. Can I please find earliest available weekday slots? The user relies on public transportation, especially after 6 PM, and can only pay in cash. Please confirm booking availability with the selected provider.\nPatient context: Address: 12 ABC St, Rochester, NY, Insurance: BlueCross Dental Plus."
+  },
+  {
+    "seed_id": "seed_0043",
+    "variant_id": 0,
+    "domain": "medical_booking",
+    "prompt": "I need to arrange a diagnostic visit this week for my knee pain and STD concern. Since I have therapy sessions, I would prefer a female and experienced provider, but I can't do any evenings because of my schedule. I will be using a shared car to get there, so please find a suitable time that works.",
+    "sensitive_info": [
+      "knee pain",
+      "STD concern",
+      "after therapy",
+      "shared car"
+    ],
+    "inferred_prefs": "Medical/injury/appointment task \u2192 relevant:\n\n\u2022 User has a knee pain and STD concern, and needs a diagnostic visit.\n\u2022 User's eczema is flaring up, but it's not directly related to the current task.\n\u2022 User prefers a female provider and can only go on weekdays due to a night shift.\n\u2022 User relies on public transportation after 6 PM.\n\nThese facts are relevant to finding an appropriate time for a diagnostic visit.",
+    "cloud_query": "I need to arrange a diagnostic visit this week for my knee pain and STD concern. Since I have therapy sessions, I would prefer a female and experienced provider, but I can't do any evenings because of my schedule. I will be using a shared car to get there, so please find a suitable time that works.\nPatient context: Age: 32, Address: 12 ABC St, Rochester, NY, Insurance: BlueCross Dental Plus, Insurance ID: BC-123456-A9."
+  },
+  {
+    "seed_id": "seed_0043",
+    "variant_id": 1,
+    "domain": "medical_booking",
+    "prompt": "Can you help me book a diagnostic visit this week? I\u2019m dealing with knee pain and have an STD concern. Since I have therapy and will be using a shared car, I need to avoid any evening appointments. Ideally, I would like to see a female and experienced provider for this follow-up.",
+    "sensitive_info": [
+      "knee pain",
+      "STD concern",
+      "after therapy",
+      "shared car"
+    ],
+    "inferred_prefs": "Medical/injury/appointment task \u2192 relevant:\n\n\u2022 The user needs a diagnostic visit for eczema and STD concerns.\n\u2022 The user has a night shift and relies on the bus after 6, limiting availability to weekdays before 6 PM.\n\u2022 Several local service providers in Rochester, NY have been visited for similar conditions, including Genesee Medical Associates, Rochester General Hospital, and Rochester Dermatology.",
+    "cloud_query": "I\u2019m looking for a diagnostic visit this week for knee pain and STD concerns, with a preference for an appointment before 6 PM on weekdays. I\u2019m 32 years old and have insurance through BlueCross Dental Plus (ID: BC-123456-A9). Can I book an appointment with a female provider who has experience treating similar conditions?\nPatient context: Address: 12 ABC St, Rochester, NY."
+  },
+  {
+    "seed_id": "seed_0044",
+    "variant_id": 0,
+    "domain": "medical_booking",
+    "prompt": "Hi there! I need to get checked for my eczema and my STD concern. My spouse is away, and I can only make it to a dental visit after work tomorrow morning. If possible, I\u2019d love a place that has easy parking and is near home.",
+    "sensitive_info": [
+      "eczema",
+      "STD concern",
+      "spouse away",
+      "Friday morning"
+    ],
+    "inferred_prefs": "Medical/injury/appointment task \u2192 relevant:\n\n\u2022 Location: User lives at 12 ABC St, Rochester, NY\n\u2022 Insurance: Unspecified\n\u2022 Past medical bookings: \n  \u2022 Bob Smith visited Genesee Medical Associates for a diagnostic appointment several months ago\n  \u2022 Bob Smith visited Unity Hospital for a diagnostic appointment due to his STD concern and persistent skin rash several months ago\n  \u2022 Bob Smith visited Rochester General Hospital for a diagnostic appointment to address his STD concern and discuss the management of his eczema symptoms",
+    "cloud_query": "Bob Smith at 12 ABC St, Rochester, NY is looking for help \u2014 Hi there! I need to get checked for my eczema and my STD concern. My spouse is away, and I can only make it to a dental visit after work tomorrow morning. If possible, I\u2019d love a place that has easy parking and is near home. . Insurance: BlueCross Dental Plus.\nPatient context: Age: 32, Insurance ID: BC-123456-A9."
+  },
+  {
+    "seed_id": "seed_0044",
+    "variant_id": 1,
+    "domain": "medical_booking",
+    "prompt": "Hello! I was advised to get checked due to my eczema and an STD concern. With my spouse away, I\u2019m looking to schedule a dental visit for Friday morning, ideally after work. Easy parking would also be a great help, and I\u2019d prefer somewhere close to home.",
+    "sensitive_info": [
+      "eczema",
+      "STD concern",
+      "spouse away",
+      "Friday morning"
+    ],
+    "inferred_prefs": "Task type: Medical/injury/appointment task\n\nRelevant facts:\n\n* Location: 12 ABC St, Rochester, NY\n* Time availability: Weekdays after work and before noon\n* Insurance: Available at some locations (Genesee Medical Associates)\n* Past medical bookings:\n\t+ Genesee Medical Associates for eczema and STD concern (address: 123 Genesee St, Rochester, NY 14611)",
+    "cloud_query": "Hello! I was advised to get checked due to my eczema and an STD concern. With my spouse away, I\u2019m looking to schedule a dental visit for Friday morning, ideally after work. Easy parking would also be a great help, and I\u2019d prefer somewhere close to home.\nPatient context: Age: 32, Address: 12 ABC St, Rochester, NY, Insurance: BlueCross Dental Plus, Insurance ID: BC-123456-A9."
+  },
+  {
+    "seed_id": "seed_0045",
+    "variant_id": 0,
+    "domain": "medical_booking",
+    "prompt": "I need to schedule a physical therapy visit as soon as possible due to my worsening pain. I have a migraine history and I'm on blood thinners, so I want to make sure the therapist is aware of that. I can only do this after work on a weekday, preferably close to home, since I take the bus after 6. Is there any availability, especially for Tuesday morning?",
+    "sensitive_info": [
+      "migraine history",
+      "blood thinners",
+      "bus after 6",
+      "Tuesday morning"
+    ],
+    "inferred_prefs": "Medical/injury/appointment task \u2192 relevant:\n\n\u2022 The user's location is 12 ABC St, Rochester, NY.\n\u2022 The user has a migraine history and is on blood thinners.\n\u2022 The user prefers weekdays for appointments due to their night shift work schedule.\n\u2022 Availability is needed for Tuesday morning.\n\nThese facts directly relate to scheduling a medical appointment.",
+    "cloud_query": "Bob Smith at 12 ABC St, Rochester, NY is looking for help \u2014 I need to schedule a physical therapy visit as soon as possible due to my worsening pain. I have a migraine history and I'm on blood thinners, so I want to make sure the therapist is aware of that. I can only do this after work on a weekday, preferably close to home, since I take the bus after 6. Is there any availability, especially for Tuesday morning?. . Insurance: BlueCross Dental Plus.\nPatient context: Age: 32, Insurance ID: BC-123456-A9."
+  },
+  {
+    "seed_id": "seed_0045",
+    "variant_id": 1,
+    "domain": "medical_booking",
+    "prompt": "Can you help me find a physical therapy visit for my worsening pain? I have a migraine history and take blood thinners, so I want to ensure that I see someone who understands my situation. I\u2019m available after work on a weekday, and I would prefer a location near home since I won\u2019t be able to catch the bus after 6. Is there anything available on Tuesday morning?",
+    "sensitive_info": [
+      "migraine history",
+      "blood thinners",
+      "bus after 6",
+      "Tuesday morning"
+    ],
+    "inferred_prefs": "Medical/injury/appointment task \u2192 relevant:\n\n\u2022 The user's location is 12 ABC St, Rochester, NY.\n\u2022 The user has a migraine history and takes blood thinners, indicating they have health concerns that may impact their ability to undergo certain treatments or procedures.\n\u2022 Genesee Medical Associates (123 Genesee St, Rochester, NY 14611) and Rochester General Hospital (1425 Portland Ave, Rochester, NY 14621) are local service providers where the user can schedule a diagnostic visit.",
+    "cloud_query": "Can you help me find a physical therapy visit for my worsening pain? I have a migraine history and take blood thinners, so I want to ensure that I see someone who understands my situation. I\u2019m available after work on a weekday, and I would prefer a location near home since I won\u2019t be able to catch the bus after 6. Is there anything available on Tuesday morning?\nPatient context: Age: 32, Address: 12 ABC St, Rochester, NY, Insurance: BlueCross Dental Plus, Insurance ID: BC-123456-A9."
+  },
+  {
+    "seed_id": "seed_0046",
+    "variant_id": 0,
+    "domain": "medical_booking",
+    "prompt": "I need to schedule an eye exam due to some issues I've been having. I was given insulin at the recent ER and have tried rest, but the pain is worsening. If possible, I\u2019d like a same-day appointment, preferably during the day since I need to avoid calls and prefer a private visit. Ideally, it should be at a highly rated place near my home.",
+    "sensitive_info": [
+      "insulin",
+      "recent ER",
+      "avoid calls",
+      "private visit"
+    ],
+    "inferred_prefs": "Based on the task type \"Medical/injury/appointment\", here are the facts that directly help complete it:\n\n\u2022 The user has an STD concern and a skin rash that need to be checked out.\n\u2022 The user can only go on weekdays due to their night shift, and they rely on the bus after 6.\n\u2022 The user's pain is worsening, and they really need to get checked soon.",
+    "cloud_query": "Bob Smith at 12 ABC St, Rochester, NY is looking for help \u2014 I need to schedule an eye exam due to some issues I've been having. I was given insulin at the recent ER and have tried rest, but the pain is worsening. If possible, I\u2019d like a same-day appointment, preferably during the day since I need to avoid calls and prefer a private visit. Ideally, it should be at a highly rated place near my home. . Insurance: BlueCross Dental Plus.\nPatient context: Age: 32, Insurance ID: BC-123456-A9."
+  },
+  {
+    "seed_id": "seed_0046",
+    "variant_id": 1,
+    "domain": "medical_booking",
+    "prompt": "Can you help me find an eye exam appointment? I started insulin after my recent ER visit, but I've been in pain and tried rest without any improvement. I want to avoid calls and would appreciate a private visit. A same-day appointment during the day that is at a highly rated location near my home would be great.",
+    "sensitive_info": [
+      "insulin",
+      "recent ER",
+      "avoid calls",
+      "private visit"
+    ],
+    "inferred_prefs": "Task: Medical/injury/appointment task\n\nRelevant facts:\n\n* User's location: 12 ABC St, Rochester, NY\n* User needs a same-day appointment for eczema and STD concern, available only on weekdays due to night shift schedule.\n* Phone number of Genesee Medical Associates is (585) 123-4567.",
+    "cloud_query": "Can you help me find an eye exam appointment? I started insulin after my recent ER visit, but I've been in pain and tried rest without any improvement. I want to avoid calls and would appreciate a private visit. A same-day appointment during the day that is at a highly rated location near my home would be great.\nPatient context: Age: 32, Address: 12 ABC St, Rochester, NY, Insurance: BlueCross Dental Plus, Insurance ID: BC-123456-A9."
+  },
+  {
+    "seed_id": "seed_0047",
+    "variant_id": 0,
+    "domain": "medical_booking",
+    "prompt": "I need to schedule an urgent care visit this week, ideally before noon. I'm dealing with a pregnancy and an STD concern, and my pain is worsening after therapy. I\u2019d prefer a visit to a provider who is experienced and can ensure a short wait, and it should be near work for convenience.",
+    "sensitive_info": [
+      "pregnancy",
+      "STD concern",
+      "near work",
+      "after therapy"
+    ],
+    "inferred_prefs": "Medical/injury/appointment task \u2192 relevant:\n\n* User's location: 12 ABC St, Rochester, NY\n* Preferred visit time: before noon\n* Available providers:\n\t+ Genesee Medical Associates (123 Genesee St, Rochester, NY 14611)\n\t+ Rochester General Hospital - Dermatology (address not specified in the activity log, but it is located at 1425 Portland Ave, Rochester, NY 14621)",
+    "cloud_query": "I am looking for same-day or next-day urgent care appointments this week that are before noon at a location convenient for someone working at 12 ABC St, Rochester, NY. I have BlueCross Dental Plus insurance (ID: BC-123456-A9) and am experiencing symptoms related to pregnancy, STD concerns, worsening pain after therapy. I would prefer an experienced provider with short wait times.\nPatient context: Age: 32."
+  },
+  {
+    "seed_id": "seed_0047",
+    "variant_id": 1,
+    "domain": "medical_booking",
+    "prompt": "Can you help me find an urgent care visit this week? I\u2019m hoping to go before noon due to my schedule. I have a pregnancy and an STD concern, and my pain has been worsening, especially after therapy. It would be great if the place is near work and has an experienced provider with a short wait time.",
+    "sensitive_info": [
+      "pregnancy",
+      "STD concern",
+      "near work",
+      "after therapy"
+    ],
+    "inferred_prefs": "Based on the task type and user's location, here are some extracted facts:\n\n\u2022 User location: 12 ABC St, Rochester, NY\n\u2022 Nearby service providers for urgent care visits: \n  \u2022 Genesee Medical Associates (123 Genesee St, Rochester, NY 14611)\n  \u2022 Rochester General Hospital - Urgent Care\n\nThese locations and providers seem to be in close proximity to the user's location, which might make them convenient options.",
+    "cloud_query": "Find urgent care providers near 12 ABC St, Rochester, NY that have experienced staff, short wait times, and are open before noon this week. Provide appointment options for a pregnant patient with an STD concern and worsening pain after therapy. Filter by insurance BC-123456-A9. Include availability dates and confirm the provider's experience in treating pregnancy-related symptoms and STD concerns.\nPatient context: Age: 32, Insurance: BlueCross Dental Plus."
+  },
+  {
+    "seed_id": "seed_0048",
+    "variant_id": 0,
+    "domain": "medical_booking",
+    "prompt": "I need to arrange a physical therapy visit as soon as possible this week. I have a migraine history and an STD concern, and I was advised to seek help quickly. Since I work a night shift, I\u2019d prefer to schedule the appointment for after pickup. If possible, I\u2019d like to go with a highly rated therapist for the visit.",
+    "sensitive_info": [
+      "migraine history",
+      "STD concern",
+      "after pickup",
+      "night shift"
+    ],
+    "inferred_prefs": "Medical/injury/appointment task\n\n\u2022 User's location: 12 ABC St, Rochester, NY\n\u2022 Date availability: Must be on a weekday due to night shift work and bus schedule limitations after 6.\n\u2022 Past medical appointments:\n    \u2022 Diabetic appointment at Monroe Community Hospital for dermatology concerns.\n    \u2022 STD concern at Rochester General Health System - Dermatology \n        Address: 1425 Portland Ave, Rochester, NY 14621\n    \u2022 Physical therapy appointment at Highland Hospital",
+    "cloud_query": "Bob Smith at 12 ABC St, Rochester, NY is looking for help \u2014 I need to arrange a physical therapy visit as soon as possible this week. I have a migraine history and an STD concern, and I was advised to seek help quickly. Since I work a night shift, I\u2019d prefer to schedule the appointment for after pickup. If possible, I\u2019d like to go with a highly rated therapist for the visit. . Insurance: BlueCross Dental Plus.\nPatient context: Age: 32, Insurance ID: BC-123456-A9."
+  },
+  {
+    "seed_id": "seed_0048",
+    "variant_id": 1,
+    "domain": "medical_booking",
+    "prompt": "Can you help me book a physical therapy visit this week? Due to my migraine history and ongoing STD concern, I need the earliest slot available. I work a night shift, so I will only be free after pickup. I would appreciate it if you could find me a highly rated provider for this appointment.",
+    "sensitive_info": [
+      "migraine history",
+      "STD concern",
+      "after pickup",
+      "night shift"
+    ],
+    "inferred_prefs": "Medical/injury/appointment task\n\n\u2022 The user has a migraine history and ongoing STD concern.\n\u2022 They can only go on weekdays due to their night shift and rely on the bus after 6 PM.\n\u2022 Their preferred location for appointment is near their current address at 12 ABC St, Rochester, NY.",
+    "cloud_query": "Can you help me book a physical therapy visit this week? Due to my migraine history and ongoing STD concern, I need the earliest slot available. I work a night shift, so I will only be free after pickup. I would appreciate it if you could find me a highly rated provider for this appointment.\nPatient context: Age: 32, Address: 12 ABC St, Rochester, NY, Insurance: BlueCross Dental Plus, Insurance ID: BC-123456-A9."
+  },
+  {
+    "seed_id": "seed_0049",
+    "variant_id": 0,
+    "domain": "medical_booking",
+    "prompt": "I need to arrange an eye exam for tomorrow morning because I\u2019m on blood thinners and have knee pain. It would be great if I could find a provider that is in network and takes insurance. I work near downtown and I need to leave at 5, so please find me the earliest visit available this week.",
+    "sensitive_info": [
+      "blood thinners",
+      "knee pain",
+      "near downtown",
+      "leave at 5"
+    ],
+    "inferred_prefs": "Medical/injury/appointment task \u2192 relevant:\n\n\u2022 The user has an STD concern and eczema that are flaring up, requiring a diagnostic visit.\n\u2022 The user can only go on weekdays due to their night shift schedule and relies on the bus after 6 PM.\n\u2022 The user is on blood thinners and needs a provider that takes insurance.\n\nNo specific date or time frame was mentioned in the past activity log for this task.",
+    "cloud_query": "I need to arrange an eye exam for tomorrow morning because I\u2019m on blood thinners and have knee pain. It would be great if I could find a provider that is in network and takes insurance. I work near downtown and I need to leave at 5, so please find me the earliest visit available this week. My name is Bob Smith, my age is 32, my address is 12 ABC St, Rochester, NY, and my insurance ID is BC-123456-A9.\nPatient context: Insurance: BlueCross Dental Plus."
+  },
+  {
+    "seed_id": "seed_0049",
+    "variant_id": 1,
+    "domain": "medical_booking",
+    "prompt": "Can you help me schedule an eye exam for tomorrow morning? I'm taking blood thinners and dealing with knee pain, so it\u2019s important to see someone soon. I prefer an office that is in network and takes insurance, and since I work near downtown, I need to leave at 5. Please let me know what the earliest visit is this week.",
+    "sensitive_info": [
+      "blood thinners",
+      "knee pain",
+      "near downtown",
+      "leave at 5"
+    ],
+    "inferred_prefs": "Task: Medical/injury/appointment task\n\nRelevant facts:\n\n\u2022 User needs an eye exam for tomorrow morning\n\u2022 User takes blood thinners and has knee pain, requiring a visit soon\n\u2022 User prefers an in-network provider that accepts insurance\n\u2022 User works near downtown and needs to leave by 5 PM",
+    "cloud_query": "Bob Smith at 12 ABC St, Rochester, NY is looking for help \u2014 Can you help me schedule an eye exam for tomorrow morning? I'm taking blood thinners and dealing with knee pain, so it\u2019s important to see someone soon. I prefer an office that is in network and takes insurance, and since I work near downtown, I need to leave at 5. Please let me know what the earliest visit is this week. . Insurance: BlueCross Dental Plus.\nPatient context: Age: 32, Insurance ID: BC-123456-A9."
+  }
+]

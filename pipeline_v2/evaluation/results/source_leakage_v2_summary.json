@@ -1,0 +1,24 @@
+{
+  "naive": {
+    "current": 0.8,
+    "profile": 0.7349999999999998,
+    "history": 0.62
+  },
+  "privscope": {
+    "current": 0.5775,
+    "profile": 0.011666666666666665,
+    "history": 0.0
+  },
+  "presidio": {
+    "current": 0.5675,
+    "profile": 0.23499999999999996,
+    "history": 0.11
+  },
+  "pep": {
+    "current": 0.6275,
+    "profile": 0.43999999999999984,
+    "history": 0.47
+  },
+  "_n_matched": 62,
+  "_n_total": 100
+}
